@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:02,420
+Pac-Man : interdit de quitter les lignes !
+
+2
+00:00:02,936 --> 00:00:04,796
+Le but du jeu : échapper aux fantômes,
+
+3
+00:00:04,816 --> 00:00:06,736
+en courant seulement sur les lignes du terrain !
+
+4
+00:00:08,191 --> 00:00:09,651
+Il faut un terrain avec des lignes,
+
+5
+00:00:09,671 --> 00:00:11,411
+et deux chasubles pour les fantômes.
+
+6
+00:00:11,431 --> 00:00:12,591
+Pour tout le groupe.
+
+7
+00:00:13,812 --> 00:00:14,916
+Tout le monde se déplace uniquement
+
+8
+00:00:14,936 --> 00:00:16,272
+sur les lignes du terrain.
+
+9
+00:00:16,792 --> 00:00:19,452
+Les fantômes, en chasuble, courent sur les lignes,
+
+10
+00:00:19,472 --> 00:00:20,872
+et essaient de toucher les Pac-Man.
+
+11
+00:00:21,527 --> 00:00:22,947
+Un Pac-Man touché va en prison,
+
+12
+00:00:22,967 --> 00:00:23,967
+dans le rond central.
+
+13
+00:00:24,763 --> 00:00:27,323
+Un Pac-Man libre peut le libérer, en le touchant !
+
+14
+00:00:28,265 --> 00:00:29,345
+Les fantômes gagnent s'ils touchent
+
+15
+00:00:29,365 --> 00:00:30,705
+tous les Pac-Man en dix minutes.
+
+16
+00:00:32,721 --> 00:00:34,061
+Les Pac-Man gagnent s'il en
+
+17
+00:00:34,081 --> 00:00:35,481
+reste au moins un debout !
+
+18
+00:00:36,741 --> 00:00:39,361
+Attention : on ne coupe jamais à travers le terrain,
+
+19
+00:00:39,381 --> 00:00:40,661
+même pour s'échapper !
+
+20
+00:00:41,861 --> 00:00:43,601
+Conseil : regarde bien les lignes,
+
+21
+00:00:43,621 --> 00:00:45,241
+pour trouver le chemin le plus sûr !
+
+22
+00:00:46,615 --> 00:00:48,755
+À retenir : on court seulement sur les lignes,
+
+23
+00:00:48,775 --> 00:00:50,055
+un touché va en prison,
+
+24
+00:00:50,195 --> 00:00:52,315
+et un Pac-Man libre peut le délivrer !
+
+25
+00:00:54,405 --> 00:00:55,565
+Enregistre cette vidéo pour
+
+26
+00:00:55,585 --> 00:00:57,165
+ta prochaine séance de sport,
+
+27
+00:00:57,265 --> 00:00:59,225
+et abonne-toi à Anim en poche !

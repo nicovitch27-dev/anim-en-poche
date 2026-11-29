@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:00,700
+Le snake :
+
+2
+00:00:00,720 --> 00:00:03,380
+touche les statues… et ton serpent grandit !
+
+3
+00:00:03,598 --> 00:00:04,418
+Le but du jeu :
+
+4
+00:00:04,438 --> 00:00:06,678
+faire grandir son serpent en accrochant les statues,
+
+5
+00:00:06,698 --> 00:00:08,458
+pour avoir le serpent le plus long !
+
+6
+00:00:09,891 --> 00:00:11,282
+Pas de matériel !
+
+7
+00:00:11,302 --> 00:00:12,442
+Deux enfants sont les serpents,
+
+8
+00:00:12,462 --> 00:00:14,062
+tous les autres sont des statues.
+
+9
+00:00:14,082 --> 00:00:15,862
+En extérieur.
+
+10
+00:00:16,982 --> 00:00:18,322
+Tous les enfants sont en statue,
+
+11
+00:00:18,342 --> 00:00:20,182
+immobiles, dans l'aire de jeu.
+
+12
+00:00:20,719 --> 00:00:22,899
+Au top départ, les deux serpents courent…
+
+13
+00:00:23,459 --> 00:00:25,119
+… et s'accrochent aux épaules d'un enfant,
+
+14
+00:00:25,139 --> 00:00:26,919
+qui devient la nouvelle tête !
+
+15
+00:00:27,534 --> 00:00:27,914
+Cette tête va s'accrocher à une autre statue,
+
+16
+00:00:27,934 --> 00:00:30,854
+et ainsi de suite : le serpent grandit !
+
+17
+00:00:31,471 --> 00:00:33,851
+Si un joueur se décroche, il redevient statue,
+
+18
+00:00:33,871 --> 00:00:35,691
+avec tous ceux qui étaient derrière lui !
+
+19
+00:00:36,369 --> 00:00:38,509
+L'équipe avec le serpent le plus long gagne !
+
+20
+00:00:39,189 --> 00:00:39,729
+Variante :
+
+21
+00:00:39,749 --> 00:00:41,029
+une statue touchée passe entre
+
+22
+00:00:41,049 --> 00:00:42,249
+les jambes de tout le serpent,
+
+23
+00:00:42,269 --> 00:00:43,749
+avant de s'accrocher en dernier !
+
+24
+00:00:44,409 --> 00:00:45,709
+Conseil : plus le serpent est long,
+
+25
+00:00:45,729 --> 00:00:47,669
+plus il faut avancer ensemble, en coordination !
+
+26
+00:00:48,945 --> 00:00:51,425
+À retenir : les statues ne bougent pas,
+
+27
+00:00:51,445 --> 00:00:54,005
+la tête s'accroche à une statue qui devient la tête,
+
+28
+00:00:54,025 --> 00:00:55,745
+et le serpent le plus long gagne !
+
+29
+00:00:57,188 --> 00:00:58,348
+Enregistre cette vidéo pour
+
+30
+00:00:58,368 --> 00:00:59,948
+ta prochaine séance de sport,
+
+31
+00:01:00,048 --> 00:01:02,008
+et abonne-toi à Anim en poche !

@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:02,500
+Factory line : passe l'objet… sans les mains !
+
+2
+00:00:02,719 --> 00:00:03,539
+Le but du jeu :
+
+3
+00:00:03,559 --> 00:00:05,659
+faire passer tous les objets d'un cerceau à l'autre,
+
+4
+00:00:05,679 --> 00:00:07,959
+uniquement avec les pieds et les jambes !
+
+5
+00:00:09,356 --> 00:00:11,736
+Il faut plusieurs objets, quatre cerceaux,
+
+6
+00:00:11,756 --> 00:00:13,336
+et deux équipes, en salle.
+
+7
+00:00:14,345 --> 00:00:16,165
+Deux cerceaux pleins dans la zone de départ,
+
+8
+00:00:16,185 --> 00:00:17,825
+deux vides dans la zone d'arrivée.
+
+9
+00:00:18,445 --> 00:00:19,625
+Les joueurs s'assoient en ligne,
+
+10
+00:00:19,645 --> 00:00:20,965
+entre les deux zones.
+
+11
+00:00:21,585 --> 00:00:22,425
+Au signal,
+
+12
+00:00:22,445 --> 00:00:24,985
+le premier saisit un objet avec ses jambes…
+
+13
+00:00:25,525 --> 00:00:28,245
+… se tourne, et le transmet au coéquipier suivant.
+
+14
+00:00:28,825 --> 00:00:31,005
+Le passage ne se fait qu'avec le bas du corps :
+
+15
+00:00:31,025 --> 00:00:32,474
+aucune main, aucun bras !
+
+16
+00:00:32,494 --> 00:00:35,594
+On peut être allongé, assis ou accroupi.
+
+17
+00:00:36,123 --> 00:00:38,423
+Le dernier dépose l'objet dans le cerceau d'arrivée.
+
+18
+00:00:38,997 --> 00:00:40,117
+L'équipe qui vide ses cerceaux
+
+19
+00:00:40,137 --> 00:00:41,637
+de départ en premier gagne !
+
+20
+00:00:42,348 --> 00:00:44,368
+Conseil : choisis des objets légers,
+
+21
+00:00:44,388 --> 00:00:46,208
+faciles à attraper avec les pieds.
+
+22
+00:00:46,743 --> 00:00:48,363
+À retenir : assis en ligne,
+
+23
+00:00:48,383 --> 00:00:49,903
+on passe les objets avec les pieds,
+
+24
+00:00:49,923 --> 00:00:51,523
+sans jamais utiliser les mains !
+
+25
+00:00:52,923 --> 00:00:54,083
+Enregistre cette vidéo pour
+
+26
+00:00:54,103 --> 00:00:55,683
+ta prochaine séance de sport,
+
+27
+00:00:55,783 --> 00:00:57,743
+et abonne-toi à Anim en poche !

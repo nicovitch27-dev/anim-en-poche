@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:04,060
+Lancer d'avion : vise la zone rouge… quatre points !
+
+2
+00:00:04,314 --> 00:00:05,154
+Le but du jeu :
+
+3
+00:00:05,174 --> 00:00:06,574
+faire atterrir son avion en papier dans
+
+4
+00:00:06,594 --> 00:00:08,294
+la zone qui rapporte le plus de points !
+
+5
+00:00:11,195 --> 00:00:13,415
+Il faut des plots pour quatre zones de couleur,
+
+6
+00:00:13,435 --> 00:00:15,155
+et un avion en papier par joueur.
+
+7
+00:00:16,163 --> 00:00:17,123
+On peut d'abord fabriquer
+
+8
+00:00:17,143 --> 00:00:18,823
+soi-même son avion en papier !
+
+9
+00:00:19,509 --> 00:00:20,429
+Quatre zones de couleur sont
+
+10
+00:00:20,449 --> 00:00:21,649
+marquées avec des plots.
+
+11
+00:00:22,317 --> 00:00:23,886
+Zone blanche : un point.
+
+12
+00:00:23,906 --> 00:00:25,026
+Verte : deux points.
+
+13
+00:00:25,121 --> 00:00:26,339
+Bleue : trois points.
+
+14
+00:00:26,359 --> 00:00:27,879
+Et rouge : quatre points !
+
+15
+00:00:28,475 --> 00:00:30,455
+Au top, le joueur lance son avion…
+
+16
+00:00:30,975 --> 00:00:32,635
+… et il marque les points de
+
+17
+00:00:32,655 --> 00:00:34,415
+la zone où l'avion atterrit !
+
+18
+00:00:35,514 --> 00:00:36,294
+Règle importante :
+
+19
+00:00:36,314 --> 00:00:37,414
+personne n'entre dans la zone
+
+20
+00:00:37,434 --> 00:00:38,974
+tant qu'un avion est en vol !
+
+21
+00:00:40,020 --> 00:00:43,240
+Trois lancers chacun, et on additionne les points !
+
+22
+00:00:49,787 --> 00:00:51,147
+Conseil : prends ton temps,
+
+23
+00:00:51,167 --> 00:00:52,447
+et vise bien avant de lancer !
+
+24
+00:00:54,676 --> 00:00:56,316
+À retenir : un avion en papier,
+
+25
+00:00:56,336 --> 00:00:57,396
+quatre zones de couleur,
+
+26
+00:00:57,416 --> 00:00:59,716
+et des points selon la zone d'atterrissage !
+
+27
+00:01:01,435 --> 00:01:02,595
+Enregistre cette vidéo pour
+
+28
+00:01:02,615 --> 00:01:04,195
+ta prochaine séance de sport,
+
+29
+00:01:04,295 --> 00:01:06,255
+et abonne-toi à Anim en poche !

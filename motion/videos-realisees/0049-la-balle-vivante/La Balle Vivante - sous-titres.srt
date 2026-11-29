@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:02,780
+La balle vivante : la balle avance de plot en plot !
+
+2
+00:00:03,022 --> 00:00:03,822
+Le but du jeu :
+
+3
+00:00:03,842 --> 00:00:05,502
+faire avancer la balle de plot en plot,
+
+4
+00:00:05,522 --> 00:00:07,482
+jusqu'au cerceau, avant l'autre équipe !
+
+5
+00:00:13,960 --> 00:00:15,320
+Il faut deux balles, huit plots,
+
+6
+00:00:15,340 --> 00:00:17,500
+des cerceaux, et deux équipes, en extérieur.
+
+7
+00:00:18,577 --> 00:00:19,657
+Chaque équipe est en file,
+
+8
+00:00:19,677 --> 00:00:21,897
+devant sa rangée de plots, avec sa balle.
+
+9
+00:00:22,460 --> 00:00:23,240
+Au top départ,
+
+10
+00:00:23,260 --> 00:00:25,160
+le premier pose la balle sur le premier plot,
+
+11
+00:00:25,180 --> 00:00:25,940
+et revient.
+
+12
+00:00:26,886 --> 00:00:28,446
+Le deuxième slalome entre les plots,
+
+13
+00:00:28,466 --> 00:00:29,966
+récupère la balle,
+
+14
+00:00:29,986 --> 00:00:32,506
+la pose sur le deuxième plot, et revient.
+
+15
+00:00:33,416 --> 00:00:35,096
+Et ainsi de suite : à chaque joueur,
+
+16
+00:00:35,116 --> 00:00:36,496
+la balle avance d'un plot !
+
+17
+00:00:41,976 --> 00:00:43,816
+Le dernier pose la balle dans le cerceau.
+
+18
+00:00:47,075 --> 00:00:47,955
+La première équipe qui y
+
+19
+00:00:47,975 --> 00:00:49,815
+parvient remporte un point !
+
+20
+00:00:52,318 --> 00:00:54,538
+Attention : on slalome bien entre chaque plot !
+
+21
+00:00:55,662 --> 00:00:58,442
+Conseil : encourage ton équipe, à chaque passage !
+
+22
+00:00:59,610 --> 00:01:02,770
+À retenir : chacun avance la balle d'un plot,
+
+23
+00:01:02,790 --> 00:01:03,670
+en slalomant,
+
+24
+00:01:03,690 --> 00:01:05,490
+et le dernier la pose dans le cerceau !
+
+25
+00:01:07,275 --> 00:01:08,435
+Enregistre cette vidéo pour
+
+26
+00:01:08,455 --> 00:01:10,035
+ta prochaine séance de sport,
+
+27
+00:01:10,135 --> 00:01:12,095
+et abonne-toi à Anim en poche !

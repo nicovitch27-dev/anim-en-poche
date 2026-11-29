@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:01,120
+Le joyau du dragon :
+
+2
+00:00:01,140 --> 00:00:03,280
+chut… le dragon garde son trésor !
+
+3
+00:00:03,557 --> 00:00:06,337
+Le but du jeu : sortir de la grotte avec le joyau,
+
+4
+00:00:06,357 --> 00:00:07,857
+sans te faire toucher par le dragon !
+
+5
+00:00:09,326 --> 00:00:11,762
+Il faut des plots, un ballon pour le joyau,
+
+6
+00:00:11,782 --> 00:00:13,546
+et plusieurs équipes, en extérieur.
+
+7
+00:00:14,466 --> 00:00:15,926
+Un cercle de plots forme la grotte,
+
+8
+00:00:15,946 --> 00:00:17,466
+avec le joyau au centre.
+
+9
+00:00:18,165 --> 00:00:19,985
+Un dragon garde le joyau.
+
+10
+00:00:21,066 --> 00:00:23,246
+Les équipes essaient de s'emparer du joyau,
+
+11
+00:00:23,266 --> 00:00:24,446
+chacune à leur tour.
+
+12
+00:00:25,065 --> 00:00:26,445
+Si le dragon touche un joueur,
+
+13
+00:00:26,465 --> 00:00:27,585
+son équipe est éliminée,
+
+14
+00:00:27,605 --> 00:00:29,825
+et l'équipe suivante prend le relais.
+
+15
+00:00:30,365 --> 00:00:32,465
+Si une équipe sort avec le joyau sans être touchée,
+
+16
+00:00:32,485 --> 00:00:33,465
+elle gagne un point !
+
+17
+00:00:34,555 --> 00:00:36,415
+Le dragon tourne le dos de temps en temps :
+
+18
+00:00:36,435 --> 00:00:38,335
+c'est le moment de s'approcher, discrètement !
+
+19
+00:00:39,500 --> 00:00:41,520
+Toutes les cinq minutes, on change de dragon.
+
+20
+00:00:42,251 --> 00:00:43,927
+Conseil : approchez-vous tout doucement,
+
+21
+00:00:43,947 --> 00:00:46,891
+discrètement, et attendez le bon moment !
+
+22
+00:00:47,617 --> 00:00:49,997
+À retenir : un dragon garde le joyau,
+
+23
+00:00:50,017 --> 00:00:51,777
+chaque équipe tente sa chance,
+
+24
+00:00:51,917 --> 00:00:54,677
+et celle qui sort sans être touchée gagne un point !
+
+25
+00:00:56,103 --> 00:00:57,263
+Enregistre cette vidéo pour
+
+26
+00:00:57,283 --> 00:00:58,863
+ta prochaine séance de sport,
+
+27
+00:00:58,963 --> 00:01:00,923
+et abonne-toi à Anim en poche !
