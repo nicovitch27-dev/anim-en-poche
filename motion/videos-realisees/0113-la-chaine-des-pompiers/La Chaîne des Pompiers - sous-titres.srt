@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:01,140
+La chaîne des pompiers :
+
+2
+00:00:01,160 --> 00:00:03,180
+de main en main… on vide la caisse !
+
+3
+00:00:03,428 --> 00:00:05,668
+Le but du jeu : vider la caisse de départ,
+
+4
+00:00:05,688 --> 00:00:07,068
+et remplir celle de l'autre bout,
+
+5
+00:00:07,088 --> 00:00:09,128
+en se passant les objets de main en main !
+
+6
+00:00:10,562 --> 00:00:12,222
+Il faut deux caisses, des balles,
+
+7
+00:00:12,242 --> 00:00:15,082
+et toute la classe, dans la cour ou sous le préau.
+
+8
+00:00:16,022 --> 00:00:17,122
+Les joueurs forment une ligne,
+
+9
+00:00:17,142 --> 00:00:19,862
+entre deux caisses : l'une pleine, l'autre vide.
+
+10
+00:00:20,568 --> 00:00:22,248
+Le premier prend un objet dans la caisse,
+
+11
+00:00:22,268 --> 00:00:23,468
+et le passe au suivant…
+
+12
+00:00:23,993 --> 00:00:25,353
+… qui le passe au suivant,
+
+13
+00:00:25,373 --> 00:00:27,633
+et ainsi de suite, tout au long de la ligne.
+
+14
+00:00:28,310 --> 00:00:30,390
+Le dernier dépose l'objet dans la caisse vide.
+
+15
+00:00:31,122 --> 00:00:31,702
+On continue,
+
+16
+00:00:31,722 --> 00:00:33,222
+jusqu'à ce que la caisse de
+
+17
+00:00:33,242 --> 00:00:34,902
+départ soit complètement vide !
+
+18
+00:00:35,637 --> 00:00:36,946
+Puis on remplit à nouveau la première caisse,
+
+19
+00:00:36,966 --> 00:00:38,737
+en repartant depuis l'autre bout.
+
+20
+00:00:39,257 --> 00:00:40,717
+Plus la chaîne trouve son rythme,
+
+21
+00:00:40,737 --> 00:00:41,937
+plus les objets vont vite !
+
+22
+00:00:42,683 --> 00:00:44,343
+Conseil : regardez votre voisin,
+
+23
+00:00:44,363 --> 00:00:46,663
+et donnez l'objet dans sa main, sans le lancer.
+
+24
+00:00:47,308 --> 00:00:48,426
+À retenir : on se met en ligne,
+
+25
+00:00:48,446 --> 00:00:49,727
+on passe les objets de main en main,
+
+26
+00:00:49,747 --> 00:00:51,448
+et on vide une caisse pour remplir l'autre !
+
+27
+00:00:54,505 --> 00:00:55,665
+Enregistre cette vidéo pour
+
+28
+00:00:55,685 --> 00:00:57,265
+ta prochaine séance de sport,
+
+29
+00:00:57,365 --> 00:00:59,325
+et abonne-toi à Anim en poche !

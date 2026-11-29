@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:02,386
+L'objet inconnu : qu'y a-t-il dans l'enveloppe ?
+
+2
+00:00:02,406 --> 00:00:03,766
+Pose les bonnes questions !
+
+3
+00:00:04,106 --> 00:00:04,926
+Le but du jeu :
+
+4
+00:00:04,946 --> 00:00:06,526
+deviner l'objet caché dans l'enveloppe,
+
+5
+00:00:06,546 --> 00:00:07,606
+en posant des questions auxquelles
+
+6
+00:00:07,626 --> 00:00:09,086
+on répond par oui ou par non !
+
+7
+00:00:10,504 --> 00:00:11,864
+Il faut une enveloppe, des mots,
+
+8
+00:00:11,884 --> 00:00:13,544
+et des équipes de quatre à six joueurs,
+
+9
+00:00:13,564 --> 00:00:14,544
+en intérieur.
+
+10
+00:00:15,603 --> 00:00:17,503
+Le meneur pige un mot dans l'enveloppe,
+
+11
+00:00:17,523 --> 00:00:18,603
+sans le révéler.
+
+12
+00:00:19,177 --> 00:00:20,557
+Les autres posent tour à tour une
+
+13
+00:00:20,577 --> 00:00:22,457
+question à réponse oui ou non :
+
+14
+00:00:22,477 --> 00:00:23,857
+est-ce que cet objet vole ?
+
+15
+00:00:25,117 --> 00:00:26,557
+Si la question est mal posée,
+
+16
+00:00:26,577 --> 00:00:27,997
+le joueur perd son tour.
+
+17
+00:00:28,657 --> 00:00:30,217
+On a droit à vingt questions, au maximum.
+
+18
+00:00:35,898 --> 00:00:38,218
+Chaque joueur ne peut deviner qu'une seule fois,
+
+19
+00:00:38,238 --> 00:00:39,260
+quand c'est son tour.
+
+20
+00:00:39,280 --> 00:00:41,100
+S'il se trompe, il est éliminé.
+
+21
+00:00:41,675 --> 00:00:42,795
+S'il a la bonne réponse,
+
+22
+00:00:42,815 --> 00:00:44,515
+il devient le nouveau meneur !
+
+23
+00:00:45,274 --> 00:00:45,714
+Variante :
+
+24
+00:00:45,734 --> 00:00:47,474
+on peut toucher l'enveloppe de l'extérieur,
+
+25
+00:00:47,494 --> 00:00:49,214
+pour sentir la forme de l'objet.
+
+26
+00:00:49,824 --> 00:00:51,464
+Conseil : commencez par des questions larges,
+
+27
+00:00:51,484 --> 00:00:52,984
+puis resserrez peu à peu.
+
+28
+00:00:55,601 --> 00:00:56,421
+À retenir :
+
+29
+00:00:56,441 --> 00:00:58,581
+on pose des questions par oui ou par non,
+
+30
+00:00:58,601 --> 00:00:59,941
+on ne devine qu'une fois,
+
+31
+00:00:59,961 --> 00:01:01,941
+et qui trouve devient le meneur !
+
+32
+00:01:03,320 --> 00:01:04,480
+Enregistre cette vidéo pour
+
+33
+00:01:04,500 --> 00:01:06,080
+ta prochaine séance de sport,
+
+34
+00:01:06,180 --> 00:01:08,140
+et abonne-toi à Anim en poche !

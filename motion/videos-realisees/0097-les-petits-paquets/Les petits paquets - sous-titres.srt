@@ -1,0 +1,139 @@
+1
+00:00:00,100 --> 00:00:01,100
+Les petits paquets :
+
+2
+00:00:01,120 --> 00:00:02,460
+la souris se cache devant un
+
+3
+00:00:02,480 --> 00:00:04,500
+paquet… et c'est un autre qui file !
+
+4
+00:00:04,760 --> 00:00:06,340
+Le but du jeu : pour la souris,
+
+5
+00:00:06,360 --> 00:00:07,500
+échapper au chat en se réfugiant
+
+6
+00:00:07,520 --> 00:00:09,100
+devant un paquet de deux joueurs !
+
+7
+00:00:10,517 --> 00:00:11,377
+Aucun matériel :
+
+8
+00:00:11,397 --> 00:00:12,917
+il faut juste un nombre pair de joueurs,
+
+9
+00:00:12,937 --> 00:00:13,877
+dans la cour.
+
+10
+00:00:14,857 --> 00:00:16,217
+Les joueurs se mettent par deux,
+
+11
+00:00:16,237 --> 00:00:17,257
+l'un devant l'autre :
+
+12
+00:00:17,277 --> 00:00:19,437
+ce sont les paquets, disposés en cercle.
+
+13
+00:00:20,059 --> 00:00:21,559
+À l'extérieur du cercle,
+
+14
+00:00:21,579 --> 00:00:23,339
+un chat poursuit une souris.
+
+15
+00:00:23,931 --> 00:00:24,771
+Pour se protéger,
+
+16
+00:00:24,791 --> 00:00:26,451
+la souris se place devant un paquet :
+
+17
+00:00:26,471 --> 00:00:28,011
+elle en devient le nez !
+
+18
+00:00:28,634 --> 00:00:30,274
+Mais le paquet ne peut pas avoir trois joueurs :
+
+19
+00:00:30,294 --> 00:00:31,114
+celui qui était à l'arrière
+
+20
+00:00:31,134 --> 00:00:32,554
+devient la nouvelle souris !
+
+21
+00:00:33,161 --> 00:00:35,161
+Le chat change donc de cible en permanence :
+
+22
+00:00:35,181 --> 00:00:37,141
+il doit poursuivre la nouvelle souris.
+
+23
+00:00:37,725 --> 00:00:38,865
+La souris court autour du cercle,
+
+24
+00:00:38,885 --> 00:00:39,785
+pour trouver un paquet avant
+
+25
+00:00:39,805 --> 00:00:41,125
+d'être attrapée par le chat.
+
+26
+00:00:41,825 --> 00:00:42,925
+Les souris changent très vite :
+
+27
+00:00:42,945 --> 00:00:44,765
+il faut toujours savoir qui est poursuivi !
+
+28
+00:00:46,065 --> 00:00:47,992
+Conseil : restez attentifs, même dans votre paquet,
+
+29
+00:00:48,012 --> 00:00:51,225
+car vous pouvez devenir la souris à tout moment.
+
+30
+00:00:51,748 --> 00:00:54,368
+À retenir : la souris se place devant un paquet,
+
+31
+00:00:54,388 --> 00:00:56,468
+le joueur de l'arrière devient la souris,
+
+32
+00:00:56,488 --> 00:00:57,768
+et le chat la poursuit !
+
+33
+00:00:59,167 --> 00:01:00,327
+Enregistre cette vidéo pour
+
+34
+00:01:00,347 --> 00:01:01,927
+ta prochaine séance de sport,
+
+35
+00:01:02,027 --> 00:01:03,987
+et abonne-toi à Anim en poche !

@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:00,560
+L'épervier :
+
+2
+00:00:00,580 --> 00:00:01,720
+traverse le terrain… sans te
+
+3
+00:00:01,740 --> 00:00:03,060
+faire attraper par la chaîne !
+
+4
+00:00:03,434 --> 00:00:04,234
+Le but du jeu :
+
+5
+00:00:04,254 --> 00:00:05,934
+traverser le terrain d'un bout à l'autre,
+
+6
+00:00:05,954 --> 00:00:07,994
+sans se faire toucher par l'épervier et sa chaîne !
+
+7
+00:00:09,454 --> 00:00:10,534
+Il faut des quilles ou des
+
+8
+00:00:10,554 --> 00:00:11,894
+fanions pour marquer les bases,
+
+9
+00:00:11,914 --> 00:00:13,374
+et toute la classe, dans la cour.
+
+10
+00:00:14,398 --> 00:00:16,424
+L'épervier se tient au centre du terrain.
+
+11
+00:00:16,444 --> 00:00:18,404
+Les autres joueurs attendent sur une base.
+
+12
+00:00:19,057 --> 00:00:21,097
+Au signal, ils doivent traverser le terrain,
+
+13
+00:00:21,117 --> 00:00:23,197
+pour rejoindre la base opposée.
+
+14
+00:00:23,784 --> 00:00:25,344
+L'épervier touche les traverseurs :
+
+15
+00:00:25,364 --> 00:00:27,184
+tout joueur touché reste sur place.
+
+16
+00:00:28,002 --> 00:00:30,222
+Les touchés forment une chaîne avec l'épervier,
+
+17
+00:00:30,242 --> 00:00:31,262
+main dans la main.
+
+18
+00:00:31,819 --> 00:00:33,779
+La chaîne grandit à chaque joueur touché :
+
+19
+00:00:33,799 --> 00:00:35,959
+elle doit arrêter les traverseurs suivants !
+
+20
+00:00:36,584 --> 00:00:38,744
+Les joueurs encore libres retraversent le terrain :
+
+21
+00:00:38,764 --> 00:00:40,684
+la chaîne doit les arrêter à leur tour.
+
+22
+00:00:41,324 --> 00:00:43,564
+Variante : les éperviers peuvent chasser seuls,
+
+23
+00:00:43,584 --> 00:00:44,624
+ou en petites chaînes.
+
+24
+00:00:45,222 --> 00:00:46,602
+Conseil : la chaîne ne se lâche pas,
+
+25
+00:00:46,622 --> 00:00:48,682
+et elle avance ensemble, pour fermer le passage.
+
+26
+00:00:49,482 --> 00:00:51,702
+À retenir : on traverse le terrain,
+
+27
+00:00:51,722 --> 00:00:53,362
+l'épervier touche les joueurs,
+
+28
+00:00:53,382 --> 00:00:55,682
+et les touchés forment une chaîne qui grandit !
+
+29
+00:00:57,054 --> 00:00:58,214
+Enregistre cette vidéo pour
+
+30
+00:00:58,234 --> 00:00:59,814
+ta prochaine séance de sport,
+
+31
+00:00:59,914 --> 00:01:01,874
+et abonne-toi à Anim en poche !

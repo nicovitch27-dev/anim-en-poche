@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:02,154
+Jacques a dit : touche ton menton !
+
+2
+00:00:02,174 --> 00:00:03,354
+… Tape du pied !
+
+3
+00:00:03,874 --> 00:00:05,254
+Oups… Jacques n'a rien dit !
+
+4
+00:00:05,496 --> 00:00:07,636
+Le but du jeu : obéir aux consignes du meneur,
+
+5
+00:00:07,656 --> 00:00:09,076
+mais seulement quand elles commencent par :
+
+6
+00:00:09,096 --> 00:00:10,576
+Jacques a dit !
+
+7
+00:00:12,269 --> 00:00:13,909
+Aucun matériel : toute la classe,
+
+8
+00:00:13,929 --> 00:00:14,949
+dans tous les lieux.
+
+9
+00:00:15,939 --> 00:00:17,439
+Les joueurs se placent face au meneur :
+
+10
+00:00:17,459 --> 00:00:18,679
+c'est lui, Jacques.
+
+11
+00:00:19,416 --> 00:00:21,276
+Le meneur donne des consignes gestuelles :
+
+12
+00:00:21,296 --> 00:00:23,289
+Jacques a dit, touche ton menton !
+
+13
+00:00:23,309 --> 00:00:25,329
+Jacques a dit, frappe des mains !
+
+14
+00:00:25,969 --> 00:00:27,509
+La consigne commence par Jacques a dit :
+
+15
+00:00:27,529 --> 00:00:29,049
+tout le monde l'exécute.
+
+16
+00:00:29,729 --> 00:00:32,324
+Mais si le meneur dit seulement : tape du pied !
+
+17
+00:00:32,344 --> 00:00:33,624
+Il ne faut pas bouger !
+
+18
+00:00:34,344 --> 00:00:36,104
+Celui qui l'exécute quand même est éliminé,
+
+19
+00:00:36,124 --> 00:00:37,984
+ou reçoit un gage : je t'ai bien eu,
+
+20
+00:00:38,004 --> 00:00:39,064
+Jacques n'a rien dit !
+
+21
+00:00:39,688 --> 00:00:41,288
+Le rythme s'accélère,
+
+22
+00:00:41,308 --> 00:00:43,048
+et le meneur fait lui-même les gestes,
+
+23
+00:00:43,068 --> 00:00:45,188
+même les pièges, pour brouiller les pistes !
+
+24
+00:00:45,783 --> 00:00:46,743
+Le dernier joueur encore en
+
+25
+00:00:46,763 --> 00:00:48,623
+jeu devient le nouveau meneur.
+
+26
+00:00:49,238 --> 00:00:52,658
+Conseil : commencez lentement, puis accélérez,
+
+27
+00:00:52,678 --> 00:00:55,398
+en alternant les vraies et les fausses consignes.
+
+28
+00:00:55,980 --> 00:00:56,700
+À retenir :
+
+29
+00:00:56,720 --> 00:00:58,500
+on obéit seulement si c'est Jacques qui l'a dit,
+
+30
+00:00:58,520 --> 00:00:59,360
+on ne bouge pas sinon,
+
+31
+00:00:59,380 --> 00:01:01,260
+et le dernier en jeu devient le meneur !
+
+32
+00:01:02,639 --> 00:01:03,799
+Enregistre cette vidéo pour
+
+33
+00:01:03,819 --> 00:01:05,399
+ta prochaine séance de sport,
+
+34
+00:01:05,499 --> 00:01:07,459
+et abonne-toi à Anim en poche !
