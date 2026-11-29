@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,580
+Un beau bonjour : bonjour !
+
+2
+00:00:01,600 --> 00:00:02,580
+Comment ça va ?
+
+3
+00:00:03,019 --> 00:00:03,979
+Très bien !
+
+4
+00:00:04,334 --> 00:00:05,794
+Et maintenant… on court !
+
+5
+00:00:06,039 --> 00:00:08,419
+Le but du jeu : faire le tour du cercle en courant,
+
+6
+00:00:08,439 --> 00:00:10,499
+et arriver le premier à la place vide,
+
+7
+00:00:10,519 --> 00:00:12,079
+après un beau bonjour !
+
+8
+00:00:13,571 --> 00:00:14,391
+Aucun matériel :
+
+9
+00:00:14,411 --> 00:00:16,431
+de dix à quarante joueurs, à l'extérieur.
+
+10
+00:00:17,509 --> 00:00:18,786
+Les joueurs forment un cercle.
+
+11
+00:00:18,806 --> 00:00:19,786
+Un volontaire fait le tour,
+
+12
+00:00:19,806 --> 00:00:21,226
+et choisit un partenaire.
+
+13
+00:00:21,786 --> 00:00:24,346
+Ils échangent un beau bonjour : bonjour !
+
+14
+00:00:24,406 --> 00:00:25,386
+Comment ça va ?
+
+15
+00:00:25,825 --> 00:00:26,785
+Très bien !
+
+16
+00:00:27,140 --> 00:00:28,300
+Que faites-vous ici ?
+
+17
+00:00:28,417 --> 00:00:29,777
+Je joue un jeu !
+
+18
+00:00:30,437 --> 00:00:31,517
+Dès la dernière réponse,
+
+19
+00:00:31,537 --> 00:00:34,137
+les deux courent autour du cercle, en sens opposés !
+
+20
+00:00:34,662 --> 00:00:36,202
+Quand ils se croisent, ils s'arrêtent,
+
+21
+00:00:36,222 --> 00:00:38,602
+et répètent tout l'échange, bien poliment.
+
+22
+00:00:39,866 --> 00:00:41,046
+Puis ils reprennent la course.
+
+23
+00:00:41,784 --> 00:00:44,024
+Le premier qui arrive à la place vide a gagné !
+
+24
+00:00:44,641 --> 00:00:46,281
+Interdit de bâcler le bonjour : poignée de main,
+
+25
+00:00:46,301 --> 00:00:47,801
+courbette, on fait les choses bien !
+
+26
+00:00:48,494 --> 00:00:51,494
+Conseil : articulez bien, mais restez rapide,
+
+27
+00:00:51,514 --> 00:00:53,034
+la course n'est pas finie !
+
+28
+00:00:53,608 --> 00:00:55,788
+À retenir : on se dit un beau bonjour,
+
+29
+00:00:55,808 --> 00:00:57,068
+on court en sens opposés,
+
+30
+00:00:57,088 --> 00:00:58,488
+on se resalue en se croisant,
+
+31
+00:00:58,508 --> 00:01:00,708
+et le premier à la place vide gagne !
+
+32
+00:01:02,224 --> 00:01:03,384
+Enregistre cette vidéo pour
+
+33
+00:01:03,404 --> 00:01:04,984
+ta prochaine séance de sport,
+
+34
+00:01:05,084 --> 00:01:07,044
+et abonne-toi à Anim en poche !

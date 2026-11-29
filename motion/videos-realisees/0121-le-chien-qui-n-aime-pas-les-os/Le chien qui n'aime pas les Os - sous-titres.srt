@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:01,400
+Mon chien n'aime pas les os !
+
+2
+00:00:01,420 --> 00:00:02,600
+Que vas-tu lui donner ?
+
+3
+00:00:02,728 --> 00:00:04,508
+Attention à la lettre O !
+
+4
+00:00:04,782 --> 00:00:07,162
+Le but du jeu : trouver des mots sans la lettre O,
+
+5
+00:00:07,182 --> 00:00:09,182
+pour faire plaisir au chien capricieux !
+
+6
+00:00:10,586 --> 00:00:12,326
+Aucun matériel : de dix à vingt joueurs,
+
+7
+00:00:12,346 --> 00:00:14,126
+en classe, ou même dans le bus.
+
+8
+00:00:15,276 --> 00:00:17,170
+L'animateur dit : mon chien n'aime pas les os.
+
+9
+00:00:17,190 --> 00:00:18,410
+Que lui donnerez-vous ?
+
+10
+00:00:19,931 --> 00:00:21,813
+Un joueur propose : un chat !
+
+11
+00:00:21,833 --> 00:00:24,833
+Pas de lettre O : oui, mon chien aimera ça !
+
+12
+00:00:25,613 --> 00:00:28,173
+Un autre propose : un crocodile !
+
+13
+00:00:28,499 --> 00:00:30,959
+Il y a des O : non, mon chien n'aimera pas ça !
+
+14
+00:00:31,551 --> 00:00:32,431
+Le renard ?
+
+15
+00:00:32,826 --> 00:00:33,566
+Oui !
+
+16
+00:00:34,247 --> 00:00:35,287
+Le lapin ?
+
+17
+00:00:35,369 --> 00:00:36,109
+Oui !
+
+18
+00:00:36,789 --> 00:00:37,709
+Le mouton ?
+
+19
+00:00:38,129 --> 00:00:38,929
+Non !
+
+20
+00:00:40,130 --> 00:00:43,170
+Chacun cherche à son tour un mot sans la lettre O.
+
+21
+00:00:44,580 --> 00:00:47,252
+Variante : nommer des fleurs sans la lettre T !
+
+22
+00:00:47,272 --> 00:00:49,112
+Ou des prénoms qui commencent par L !
+
+23
+00:00:50,000 --> 00:00:52,380
+C'est le jeu idéal pour les trajets en bus !
+
+24
+00:00:53,116 --> 00:00:53,796
+Conseil :
+
+25
+00:00:53,816 --> 00:00:55,916
+épelez le mot dans votre tête avant de le dire !
+
+26
+00:00:58,364 --> 00:01:01,224
+À retenir : on propose des mots sans la lettre O ;
+
+27
+00:01:01,244 --> 00:01:04,324
+sans O, le chien aime, avec un O, il n'aime pas !
+
+28
+00:01:05,760 --> 00:01:06,920
+Enregistre cette vidéo pour
+
+29
+00:01:06,940 --> 00:01:08,520
+ta prochaine séance de sport,
+
+30
+00:01:08,620 --> 00:01:10,580
+et abonne-toi à Anim en poche !
