@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:02,940
+Robots : bip, bip… attention au mur !
+
+2
+00:00:03,580 --> 00:00:04,460
+Le but du jeu :
+
+3
+00:00:04,480 --> 00:00:06,520
+le programmateur guide ses deux robots,
+
+4
+00:00:06,540 --> 00:00:08,800
+qui marchent tout droit, les yeux fermés !
+
+5
+00:00:12,581 --> 00:00:13,981
+Aucun matériel !
+
+6
+00:00:14,001 --> 00:00:15,621
+Des groupes de trois joueurs, en salle.
+
+7
+00:00:16,625 --> 00:00:17,925
+Par groupes de trois :
+
+8
+00:00:17,945 --> 00:00:19,705
+un programmateur, et deux robots.
+
+9
+00:00:20,387 --> 00:00:22,907
+Chaque groupe choisit le son que feront ses
+
+10
+00:00:22,927 --> 00:00:24,807
+robots quand ils rencontrent un obstacle.
+
+11
+00:00:25,638 --> 00:00:27,618
+Le programmateur pousse ses robots :
+
+12
+00:00:27,678 --> 00:00:30,158
+ils marchent en ligne droite, les yeux fermés.
+
+13
+00:00:30,770 --> 00:00:33,350
+Jusqu'à ce qu'ils soient arrêtés : par un mur,
+
+14
+00:00:33,370 --> 00:00:35,524
+un autre robot, ou la limite du terrain.
+
+15
+00:00:35,544 --> 00:00:36,964
+Ils font alors leur son de robot !
+
+16
+00:00:38,234 --> 00:00:40,254
+Le programmateur va d'un robot à l'autre,
+
+17
+00:00:40,274 --> 00:00:41,974
+pour les pousser dans une nouvelle direction.
+
+18
+00:00:42,743 --> 00:00:44,203
+Il peut ainsi guider ses robots,
+
+19
+00:00:44,223 --> 00:00:46,243
+pas à pas, jusqu'à un objectif !
+
+20
+00:00:47,343 --> 00:00:49,543
+Chaque équipe a son propre son de robot :
+
+21
+00:00:49,563 --> 00:00:50,643
+c'est encore plus drôle !
+
+22
+00:00:51,241 --> 00:00:52,841
+Conseil : délimite bien le terrain,
+
+23
+00:00:52,861 --> 00:00:54,761
+et enlève tous les obstacles dangereux.
+
+24
+00:00:55,341 --> 00:00:57,741
+À retenir : le programmateur pousse,
+
+25
+00:00:57,761 --> 00:01:00,041
+le robot marche tout droit les yeux fermés,
+
+26
+00:01:00,061 --> 00:01:02,041
+et fait son son à chaque obstacle !
+
+27
+00:01:03,711 --> 00:01:04,871
+Enregistre cette vidéo pour
+
+28
+00:01:04,891 --> 00:01:06,471
+ta prochaine séance de sport,
+
+29
+00:01:06,571 --> 00:01:08,531
+et abonne-toi à Anim en poche !
