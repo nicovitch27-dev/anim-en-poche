@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:01,000
+Puissance quatre :
+
+2
+00:00:01,020 --> 00:00:03,120
+aligne quatre joueurs de ton équipe !
+
+3
+00:00:03,346 --> 00:00:04,046
+Le but du jeu :
+
+4
+00:00:04,066 --> 00:00:05,506
+aligner quatre joueurs de son équipe,
+
+5
+00:00:05,526 --> 00:00:07,326
+en courant occuper les cerceaux de la grille !
+
+6
+00:00:09,243 --> 00:00:10,363
+Il faut vingt cerceaux,
+
+7
+00:00:10,383 --> 00:00:12,203
+et deux équipes, en extérieur.
+
+8
+00:00:13,255 --> 00:00:14,815
+Vingt cerceaux forment une grille,
+
+9
+00:00:14,835 --> 00:00:16,355
+comme un jeu de Puissance quatre.
+
+10
+00:00:17,108 --> 00:00:18,988
+L'équipe qui attaque court occuper les cerceaux,
+
+11
+00:00:19,008 --> 00:00:19,888
+pour s'aligner.
+
+12
+00:00:20,558 --> 00:00:22,218
+L'équipe qui défend essaie de bloquer,
+
+13
+00:00:22,238 --> 00:00:23,858
+en occupant les cases avant elle !
+
+14
+00:00:24,576 --> 00:00:26,616
+Un cerceau ne peut contenir qu'un seul joueur.
+
+15
+00:00:27,216 --> 00:00:28,996
+Quatre à la suite : à l'horizontale,
+
+16
+00:00:29,016 --> 00:00:30,876
+à la verticale, ou en diagonale !
+
+17
+00:00:32,756 --> 00:00:34,456
+Un point pour chaque alignement de quatre !
+
+18
+00:00:36,482 --> 00:00:37,982
+Une manche dure cinq minutes,
+
+19
+00:00:38,002 --> 00:00:39,282
+puis on échange les rôles.
+
+20
+00:00:41,170 --> 00:00:43,030
+Conseil : réfléchis vite,
+
+21
+00:00:43,050 --> 00:00:44,290
+et cours vers la bonne case !
+
+22
+00:00:46,285 --> 00:00:48,205
+À retenir : on court occuper les cerceaux,
+
+23
+00:00:48,225 --> 00:00:49,425
+un seul joueur par cerceau,
+
+24
+00:00:49,445 --> 00:00:50,905
+et on aligne quatre de son équipe !
+
+25
+00:00:53,569 --> 00:00:54,729
+Enregistre cette vidéo pour
+
+26
+00:00:54,749 --> 00:00:56,329
+ta prochaine séance de sport,
+
+27
+00:00:56,429 --> 00:00:58,389
+et abonne-toi à Anim en poche !

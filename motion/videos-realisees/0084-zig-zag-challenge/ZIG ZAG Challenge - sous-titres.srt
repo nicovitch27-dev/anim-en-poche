@@ -1,0 +1,99 @@
+1
+00:00:00,100 --> 00:00:03,760
+Zig zag challenge : slalome entre tes coéquipiers !
+
+2
+00:00:03,975 --> 00:00:06,675
+Le but du jeu : slalomer entre ses coéquipiers,
+
+3
+00:00:06,695 --> 00:00:08,195
+puis faire passer l'objet de main en main,
+
+4
+00:00:08,215 --> 00:00:09,355
+jusqu'au cerceau !
+
+5
+00:00:10,692 --> 00:00:12,592
+Il faut une coupelle, deux cerceaux,
+
+6
+00:00:12,612 --> 00:00:14,272
+et deux équipes, en extérieur.
+
+7
+00:00:15,352 --> 00:00:17,832
+Les joueurs se placent en ligne, espacés d'un mètre.
+
+8
+00:00:18,415 --> 00:00:20,515
+Le premier zigzague entre ses coéquipiers,
+
+9
+00:00:20,535 --> 00:00:22,955
+à gauche, à droite, jusqu'au bout de la ligne.
+
+10
+00:00:23,635 --> 00:00:25,875
+Il s'arrête, et l'objet passe vers l'arrière,
+
+11
+00:00:25,895 --> 00:00:27,515
+de main en main, jusqu'au dernier.
+
+12
+00:00:28,205 --> 00:00:30,385
+Puis le dernier court à son tour, en slalomant !
+
+13
+00:00:31,025 --> 00:00:32,105
+Et ainsi de suite :
+
+14
+00:00:32,125 --> 00:00:34,385
+toute l'équipe avance vers le cerceau.
+
+15
+00:00:34,964 --> 00:00:36,264
+L'équipe qui dépose l'objet dans
+
+16
+00:00:36,284 --> 00:00:37,924
+le cerceau en premier gagne !
+
+17
+00:00:38,606 --> 00:00:41,566
+Plus on slalome vite, plus l'équipe avance !
+
+18
+00:00:42,226 --> 00:00:44,126
+Conseil : restez bien espacés,
+
+19
+00:00:44,146 --> 00:00:46,006
+pour que le slalom soit facile.
+
+20
+00:00:46,705 --> 00:00:49,225
+À retenir : on slalome entre ses coéquipiers,
+
+21
+00:00:49,245 --> 00:00:50,865
+l'objet passe de main en main,
+
+22
+00:00:50,885 --> 00:00:52,245
+et on file vers le cerceau !
+
+23
+00:00:53,659 --> 00:00:54,819
+Enregistre cette vidéo pour
+
+24
+00:00:54,839 --> 00:00:56,419
+ta prochaine séance de sport,
+
+25
+00:00:56,519 --> 00:00:58,479
+et abonne-toi à Anim en poche !

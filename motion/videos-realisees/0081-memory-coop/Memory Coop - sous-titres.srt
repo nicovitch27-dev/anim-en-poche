@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:01,220
+Memory coop :
+
+2
+00:00:01,480 --> 00:00:05,940
+retourne une carte… et ton partenaire, l'autre !
+
+3
+00:00:06,785 --> 00:00:07,585
+Le but du jeu :
+
+4
+00:00:07,605 --> 00:00:09,225
+trouver des paires de cartes identiques,
+
+5
+00:00:09,245 --> 00:00:11,205
+à deux, et les rapporter dans son camp !
+
+6
+00:00:12,589 --> 00:00:13,829
+Il faut un jeu de memory,
+
+7
+00:00:13,849 --> 00:00:15,829
+et deux équipes, en extérieur.
+
+8
+00:00:16,905 --> 00:00:18,745
+Le jeu de memory est posé au sol,
+
+9
+00:00:18,765 --> 00:00:21,965
+toutes les cartes face cachée, au bout du terrain.
+
+10
+00:00:22,583 --> 00:00:24,463
+Les équipes jouent par duos.
+
+11
+00:00:25,225 --> 00:00:27,325
+Au signal, le premier duo court,
+
+12
+00:00:27,345 --> 00:00:28,865
+et chacun retourne une carte.
+
+13
+00:00:29,645 --> 00:00:31,265
+Si les cartes sont identiques,
+
+14
+00:00:31,285 --> 00:00:32,725
+ils les rapportent dans leur camp !
+
+15
+00:00:33,356 --> 00:00:35,116
+Sinon, ils les remettent face cachée,
+
+16
+00:00:35,136 --> 00:00:37,076
+à leur place, et reviennent en courant.
+
+17
+00:00:37,678 --> 00:00:39,318
+Puis c'est au duo suivant de partir.
+
+18
+00:00:40,928 --> 00:00:41,868
+Il faut bien retenir où sont
+
+19
+00:00:41,888 --> 00:00:43,188
+les cartes déjà retournées !
+
+20
+00:00:44,583 --> 00:00:45,454
+Conseil : on court vite,
+
+21
+00:00:45,474 --> 00:00:48,103
+mais on prend le temps de bien regarder les cartes !
+
+22
+00:00:48,856 --> 00:00:49,802
+À retenir : on court à deux,
+
+23
+00:00:49,822 --> 00:00:50,608
+on retourne une carte chacun,
+
+24
+00:00:50,628 --> 00:00:52,316
+et on rapporte les paires dans son camp !
+
+25
+00:00:55,005 --> 00:00:56,165
+Enregistre cette vidéo pour
+
+26
+00:00:56,185 --> 00:00:57,765
+ta prochaine séance de sport,
+
+27
+00:00:57,865 --> 00:00:59,825
+et abonne-toi à Anim en poche !
