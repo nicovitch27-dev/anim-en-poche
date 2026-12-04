@@ -51,65 +51,65 @@ Le premier fait glisser la balle
 dans le tube de son voisin…
 
 14
-00:00:23,008 --> 00:00:26,448
-… puis il court se placer au bout de la chaîne !
+00:00:23,008 --> 00:00:24,908
+Puis il court se placer au bout de la chaîne !
 
 15
-00:00:28,008 --> 00:00:31,248
+00:00:25,580 --> 00:00:28,820
 Interdit de se déplacer avec la balle dans son tube,
 
 16
-00:00:31,268 --> 00:00:33,168
+00:00:28,840 --> 00:00:30,740
 et interdit de la toucher avec les mains !
 
 17
-00:00:33,868 --> 00:00:36,288
+00:00:31,440 --> 00:00:33,860
 Le pipeline avance ainsi, joueur après joueur.
 
 18
-00:00:36,884 --> 00:00:38,404
+00:00:34,536 --> 00:00:36,056
 La première équipe qui dépose la
 
 19
-00:00:38,424 --> 00:00:40,184
+00:00:36,076 --> 00:00:37,836
 balle dans le récipient gagne !
 
 20
-00:00:40,984 --> 00:00:42,544
+00:00:38,716 --> 00:00:40,276
 Variante : on enroule la feuille,
 
 21
-00:00:42,564 --> 00:00:43,684
+00:00:40,296 --> 00:00:41,416
 pour faire un vrai tube !
 
 22
-00:00:44,333 --> 00:00:46,293
+00:00:42,145 --> 00:00:44,105
 Conseil : inclinez doucement les tubes,
 
 23
-00:00:46,313 --> 00:00:47,693
+00:00:44,125 --> 00:00:45,505
 pour que la balle ne tombe pas.
 
 24
-00:00:48,273 --> 00:00:50,037
+00:00:46,165 --> 00:00:47,929
 À retenir : la balle glisse de tube en tube,
 
 25
-00:00:50,057 --> 00:00:51,069
+00:00:47,949 --> 00:00:48,961
 on court au bout de la chaîne,
 
 26
-00:00:51,089 --> 00:00:52,373
+00:00:48,981 --> 00:00:50,265
 et on ne la touche jamais !
 
 27
-00:00:55,192 --> 00:00:56,352
+00:00:53,164 --> 00:00:54,324
 Enregistre cette vidéo pour
 
 28
-00:00:56,372 --> 00:00:57,952
+00:00:54,344 --> 00:00:55,924
 ta prochaine séance de sport,
 
 29
-00:00:58,052 --> 00:01:00,012
+00:00:56,024 --> 00:00:57,984
 et abonne-toi à Anim en poche !

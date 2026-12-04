@@ -23,85 +23,85 @@ Il faut des plots, un ballon pour le joyau,
 et plusieurs équipes, en extérieur.
 
 7
-00:00:14,466 --> 00:00:15,926
+00:00:14,466 --> 00:00:15,966
 Un cercle de plots forme la grotte,
 
 8
-00:00:15,946 --> 00:00:17,466
+00:00:15,986 --> 00:00:17,426
 avec le joyau au centre.
 
 9
-00:00:18,165 --> 00:00:19,985
+00:00:18,116 --> 00:00:19,936
 Un dragon garde le joyau.
 
 10
-00:00:21,066 --> 00:00:23,246
+00:00:21,017 --> 00:00:23,197
 Les équipes essaient de s'emparer du joyau,
 
 11
-00:00:23,266 --> 00:00:24,446
+00:00:23,217 --> 00:00:24,397
 chacune à leur tour.
 
 12
-00:00:25,065 --> 00:00:26,445
+00:00:25,016 --> 00:00:26,396
 Si le dragon touche un joueur,
 
 13
-00:00:26,465 --> 00:00:27,585
+00:00:26,416 --> 00:00:27,536
 son équipe est éliminée,
 
 14
-00:00:27,605 --> 00:00:29,825
+00:00:27,556 --> 00:00:29,776
 et l'équipe suivante prend le relais.
 
 15
-00:00:30,365 --> 00:00:32,465
+00:00:30,316 --> 00:00:32,416
 Si une équipe sort avec le joyau sans être touchée,
 
 16
-00:00:32,485 --> 00:00:33,465
+00:00:32,436 --> 00:00:33,416
 elle gagne un point !
 
 17
-00:00:34,555 --> 00:00:36,415
+00:00:34,506 --> 00:00:36,366
 Le dragon tourne le dos de temps en temps :
 
 18
-00:00:36,435 --> 00:00:38,335
+00:00:36,386 --> 00:00:38,286
 c'est le moment de s'approcher, discrètement !
 
 19
-00:00:39,500 --> 00:00:41,520
+00:00:39,451 --> 00:00:41,471
 Toutes les cinq minutes, on change de dragon.
 
 20
-00:00:42,251 --> 00:00:43,927
+00:00:42,202 --> 00:00:43,878
 Conseil : approchez-vous tout doucement,
 
 21
-00:00:43,947 --> 00:00:46,891
+00:00:43,898 --> 00:00:46,842
 discrètement, et attendez le bon moment !
 
 22
-00:00:47,617 --> 00:00:49,997
+00:00:47,568 --> 00:00:49,948
 À retenir : un dragon garde le joyau,
 
 23
-00:00:50,017 --> 00:00:51,777
+00:00:49,968 --> 00:00:51,728
 chaque équipe tente sa chance,
 
 24
-00:00:51,917 --> 00:00:54,677
+00:00:51,868 --> 00:00:54,628
 et celle qui sort sans être touchée gagne un point !
 
 25
-00:00:56,103 --> 00:00:57,263
+00:00:56,054 --> 00:00:57,214
 Enregistre cette vidéo pour
 
 26
-00:00:57,283 --> 00:00:58,863
+00:00:57,234 --> 00:00:58,814
 ta prochaine séance de sport,
 
 27
-00:00:58,963 --> 00:01:00,923
+00:00:58,914 --> 00:01:00,874
 et abonne-toi à Anim en poche !

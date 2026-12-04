@@ -1,107 +1,107 @@
 1
-00:00:00,100 --> 00:00:01,240
+00:00:00,100 --> 00:00:01,280
 Le snake des cerceaux :
 
 2
-00:00:01,260 --> 00:00:04,220
+00:00:01,300 --> 00:00:04,080
 le serpent avance… cerceau après cerceau !
 
 3
-00:00:04,857 --> 00:00:05,677
+00:00:04,710 --> 00:00:05,530
 Le but du jeu :
 
 4
-00:00:05,697 --> 00:00:07,137
+00:00:05,550 --> 00:00:06,990
 faire avancer le serpent de cerceaux,
 
 5
-00:00:07,157 --> 00:00:08,957
+00:00:07,010 --> 00:00:08,810
 et ramasser le plus d'objets au passage !
 
 6
-00:00:10,619 --> 00:00:12,819
+00:00:10,472 --> 00:00:12,672
 Il faut douze cerceaux, des objets à ramasser,
 
 7
-00:00:12,839 --> 00:00:14,679
+00:00:12,692 --> 00:00:14,532
 et deux équipes, en extérieur.
 
 8
-00:00:15,754 --> 00:00:17,763
+00:00:15,607 --> 00:00:17,616
 Six cerceaux sont alignés par équipe.
 
 9
-00:00:17,783 --> 00:00:19,123
+00:00:17,636 --> 00:00:18,976
 Les joueurs se placent dedans :
 
 10
-00:00:19,303 --> 00:00:20,803
+00:00:19,156 --> 00:00:20,656
 un cerceau reste vide.
 
 11
-00:00:21,492 --> 00:00:23,152
+00:00:21,345 --> 00:00:23,005
 Le dernier soulève le cerceau vide,
 
 12
-00:00:23,172 --> 00:00:24,412
+00:00:23,025 --> 00:00:24,265
 et le passe vers l'avant…
 
 13
-00:00:25,961 --> 00:00:27,521
-… jusqu'au premier,
+00:00:25,814 --> 00:00:26,874
+Jusqu'au premier,
 
 14
-00:00:27,541 --> 00:00:29,561
+00:00:26,894 --> 00:00:28,994
 qui le pose devant lui et saute dedans !
 
 15
-00:00:30,221 --> 00:00:32,441
+00:00:29,645 --> 00:00:31,865
 Les autres suivent : le serpent avance !
 
 16
-00:00:33,140 --> 00:00:34,580
+00:00:32,564 --> 00:00:34,004
 Chacun peut ramasser un objet,
 
 17
-00:00:34,600 --> 00:00:36,220
+00:00:34,024 --> 00:00:35,644
 sans sortir de son cerceau.
 
 18
-00:00:36,950 --> 00:00:39,150
+00:00:36,374 --> 00:00:38,574
 L'équipe qui collecte le plus d'objets gagne !
 
 19
-00:00:41,552 --> 00:00:42,552
+00:00:40,976 --> 00:00:41,976
 Il faut bien se coordonner :
 
 20
-00:00:42,572 --> 00:00:44,092
+00:00:41,996 --> 00:00:43,516
 tout le serpent bouge ensemble !
 
 21
-00:00:44,984 --> 00:00:47,004
+00:00:44,408 --> 00:00:46,428
 Conseil : passez le cerceau vite,
 
 22
-00:00:47,024 --> 00:00:48,284
+00:00:46,448 --> 00:00:47,708
 mais sans le lancer !
 
 23
-00:00:49,034 --> 00:00:51,734
+00:00:48,458 --> 00:00:51,158
 À retenir : le cerceau vide passe vers l'avant,
 
 24
-00:00:51,754 --> 00:00:54,474
+00:00:51,178 --> 00:00:53,898
 le premier saute dedans, et on ramasse des objets !
 
 25
-00:00:56,030 --> 00:00:57,190
+00:00:55,454 --> 00:00:56,614
 Enregistre cette vidéo pour
 
 26
-00:00:57,210 --> 00:00:58,790
+00:00:56,634 --> 00:00:58,214
 ta prochaine séance de sport,
 
 27
-00:00:58,890 --> 00:01:00,850
+00:00:58,314 --> 00:01:00,274
 et abonne-toi à Anim en poche !

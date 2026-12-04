@@ -1,103 +1,103 @@
 1
-00:00:00,100 --> 00:00:02,920
+00:00:00,100 --> 00:00:02,860
 Détective : un clin d'œil… et tu tombes !
 
 2
-00:00:03,579 --> 00:00:06,019
+00:00:03,540 --> 00:00:05,980
 Le but du jeu : le détective doit trouver le tueur,
 
 3
-00:00:06,039 --> 00:00:08,539
+00:00:06,000 --> 00:00:08,500
 qui élimine les joueurs d'un simple clin d'œil !
 
 4
-00:00:11,604 --> 00:00:13,004
+00:00:11,565 --> 00:00:12,965
 Aucun matériel !
 
 5
-00:00:13,024 --> 00:00:15,224
+00:00:12,985 --> 00:00:15,185
 Il faut huit à vingt joueurs, en salle.
 
 6
-00:00:16,240 --> 00:00:19,220
+00:00:16,201 --> 00:00:19,181
 Un détective est désigné, et sort de la pièce.
 
 7
-00:00:19,857 --> 00:00:22,197
+00:00:19,818 --> 00:00:22,158
 Le groupe choisit, en secret, un tueur.
 
 8
-00:00:22,777 --> 00:00:24,817
+00:00:22,738 --> 00:00:24,778
 Le détective revient au milieu du groupe.
 
 9
-00:00:26,079 --> 00:00:27,759
+00:00:26,040 --> 00:00:27,720
 Le tueur, d'un clin d'œil discret,
 
 10
-00:00:27,779 --> 00:00:29,199
+00:00:27,740 --> 00:00:29,160
 élimine les autres joueurs.
 
 11
-00:00:29,799 --> 00:00:31,519
+00:00:29,760 --> 00:00:31,480
 Les joueurs touchés par son regard s'écroulent,
 
 12
-00:00:31,539 --> 00:00:33,739
+00:00:31,500 --> 00:00:33,700
 les uns après les autres, de façon théâtrale !
 
 13
-00:00:34,565 --> 00:00:35,705
+00:00:34,526 --> 00:00:35,666
 Le détective doit trouver le
 
 14
-00:00:35,725 --> 00:00:37,125
+00:00:35,686 --> 00:00:37,086
 tueur le plus vite possible,
 
 15
-00:00:37,145 --> 00:00:38,765
+00:00:37,106 --> 00:00:38,726
 en observant bien les réactions.
 
 16
-00:00:41,449 --> 00:00:42,489
+00:00:41,410 --> 00:00:42,450
 Variante, la peste :
 
 17
-00:00:42,509 --> 00:00:43,969
+00:00:42,470 --> 00:00:43,930
 celui qui reçoit le clin d'œil s'agrippe
 
 18
-00:00:43,989 --> 00:00:45,069
+00:00:43,950 --> 00:00:45,030
 aux autres avant de s'écrouler,
 
 19
-00:00:45,089 --> 00:00:46,229
+00:00:45,050 --> 00:00:46,190
 et transmet la peste !
 
 20
-00:00:48,229 --> 00:00:49,689
+00:00:48,190 --> 00:00:49,650
 Conseil : plus le groupe est grand,
 
 21
-00:00:49,709 --> 00:00:51,589
+00:00:49,670 --> 00:00:51,550
 plus c'est difficile pour le détective !
 
 22
-00:00:52,434 --> 00:00:54,474
+00:00:52,395 --> 00:00:54,435
 À retenir : un tueur secret, un clin d'œil,
 
 23
-00:00:54,494 --> 00:00:56,914
+00:00:54,455 --> 00:00:56,875
 on s'écroule, et le détective doit le démasquer !
 
 24
-00:00:58,632 --> 00:00:59,792
+00:00:58,593 --> 00:00:59,753
 Enregistre cette vidéo pour
 
 25
-00:00:59,812 --> 00:01:01,392
+00:00:59,773 --> 00:01:01,353
 ta prochaine séance de sport,
 
 26
-00:01:01,492 --> 00:01:03,452
+00:01:01,453 --> 00:01:03,413
 et abonne-toi à Anim en poche !

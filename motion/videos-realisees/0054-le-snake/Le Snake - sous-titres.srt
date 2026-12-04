@@ -47,77 +47,77 @@ immobiles, dans l'aire de jeu.
 Au top départ, les deux serpents courent…
 
 13
-00:00:23,459 --> 00:00:25,119
-… et s'accrochent aux épaules d'un enfant,
+00:00:23,459 --> 00:00:24,859
+Et s'accrochent aux épaules d'un enfant,
 
 14
-00:00:25,139 --> 00:00:26,919
+00:00:24,879 --> 00:00:26,319
 qui devient la nouvelle tête !
 
 15
-00:00:27,534 --> 00:00:27,914
+00:00:26,935 --> 00:00:27,315
 Cette tête va s'accrocher à une autre statue,
 
 16
-00:00:27,934 --> 00:00:30,854
+00:00:27,335 --> 00:00:30,255
 et ainsi de suite : le serpent grandit !
 
 17
-00:00:31,471 --> 00:00:33,851
+00:00:30,872 --> 00:00:33,252
 Si un joueur se décroche, il redevient statue,
 
 18
-00:00:33,871 --> 00:00:35,691
+00:00:33,272 --> 00:00:35,092
 avec tous ceux qui étaient derrière lui !
 
 19
-00:00:36,369 --> 00:00:38,509
+00:00:35,770 --> 00:00:37,910
 L'équipe avec le serpent le plus long gagne !
 
 20
-00:00:39,189 --> 00:00:39,729
+00:00:38,590 --> 00:00:39,130
 Variante :
 
 21
-00:00:39,749 --> 00:00:41,029
+00:00:39,150 --> 00:00:40,430
 une statue touchée passe entre
 
 22
-00:00:41,049 --> 00:00:42,249
+00:00:40,450 --> 00:00:41,650
 les jambes de tout le serpent,
 
 23
-00:00:42,269 --> 00:00:43,749
+00:00:41,670 --> 00:00:43,150
 avant de s'accrocher en dernier !
 
 24
-00:00:44,409 --> 00:00:45,709
+00:00:43,810 --> 00:00:45,110
 Conseil : plus le serpent est long,
 
 25
-00:00:45,729 --> 00:00:47,669
+00:00:45,130 --> 00:00:47,070
 plus il faut avancer ensemble, en coordination !
 
 26
-00:00:48,945 --> 00:00:51,425
+00:00:48,346 --> 00:00:50,826
 À retenir : les statues ne bougent pas,
 
 27
-00:00:51,445 --> 00:00:54,005
+00:00:50,846 --> 00:00:53,406
 la tête s'accroche à une statue qui devient la tête,
 
 28
-00:00:54,025 --> 00:00:55,745
+00:00:53,426 --> 00:00:55,146
 et le serpent le plus long gagne !
 
 29
-00:00:57,188 --> 00:00:58,348
+00:00:56,589 --> 00:00:57,749
 Enregistre cette vidéo pour
 
 30
-00:00:58,368 --> 00:00:59,948
+00:00:57,769 --> 00:00:59,349
 ta prochaine séance de sport,
 
 31
-00:01:00,048 --> 00:01:02,008
+00:00:59,449 --> 00:01:01,409
 et abonne-toi à Anim en poche !
