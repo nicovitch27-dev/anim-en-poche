@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:02,200
+Canard, canard, canard, poule !
+
+2
+00:00:02,960 --> 00:00:04,580
+Et c'est parti pour la course !
+
+3
+00:00:04,964 --> 00:00:07,024
+Le but du jeu : quand on est la poule,
+
+4
+00:00:07,044 --> 00:00:09,564
+rattraper le meneur avant qu'il ne prenne ta place !
+
+5
+00:00:12,004 --> 00:00:13,984
+Aucun matériel : de cinq à vingt-cinq joueurs,
+
+6
+00:00:14,004 --> 00:00:15,464
+à l'extérieur, dès quatre ans.
+
+7
+00:00:16,467 --> 00:00:17,867
+Les joueurs s'assoient en cercle.
+
+8
+00:00:17,887 --> 00:00:20,347
+Un meneur se promène à l'extérieur du cercle.
+
+9
+00:00:20,957 --> 00:00:22,437
+Il touche la tête de chacun,
+
+10
+00:00:22,457 --> 00:00:25,257
+en répétant : canard, canard, canard.
+
+11
+00:00:27,603 --> 00:00:28,723
+Quand il dit poule,
+
+12
+00:00:28,743 --> 00:00:30,823
+le joueur touché se lève d'un bond,
+
+13
+00:00:30,843 --> 00:00:32,403
+et le poursuit autour du cercle !
+
+14
+00:00:34,592 --> 00:00:35,712
+Il doit le toucher avant que le
+
+15
+00:00:35,732 --> 00:00:37,672
+meneur ne s'assoie à la place libre.
+
+16
+00:00:39,984 --> 00:00:41,784
+On court toujours autour du cercle,
+
+17
+00:00:41,804 --> 00:00:43,084
+jamais à travers !
+
+18
+00:00:43,757 --> 00:00:45,237
+Si le meneur s'assoit à temps,
+
+19
+00:00:45,257 --> 00:00:47,737
+le poursuivant devient le nouveau meneur.
+
+20
+00:00:50,246 --> 00:00:52,726
+Si le meneur est touché, il refait un tour.
+
+21
+00:00:56,006 --> 00:00:58,086
+Conseil : espacez bien le cercle,
+
+22
+00:00:58,106 --> 00:00:59,386
+pour éviter les collisions.
+
+23
+00:01:00,196 --> 00:01:02,036
+À retenir : canard, canard, poule ;
+
+24
+00:01:02,056 --> 00:01:04,396
+la poule poursuit le meneur autour du cercle,
+
+25
+00:01:04,416 --> 00:01:06,876
+et si elle ne le touche pas, elle devient meneur !
+
+26
+00:01:08,276 --> 00:01:09,436
+Enregistre cette vidéo pour
+
+27
+00:01:09,456 --> 00:01:11,036
+ta prochaine séance de sport,
+
+28
+00:01:11,136 --> 00:01:13,096
+et abonne-toi à Anim en poche !

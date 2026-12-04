@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:01,340
+Salade de fruits !
+
+2
+00:00:01,399 --> 00:00:03,019
+Tout le monde change de cerceau, vite !
+
+3
+00:00:03,401 --> 00:00:04,321
+Le but du jeu :
+
+4
+00:00:04,341 --> 00:00:06,681
+changer de cerceau quand ton fruit est appelé,
+
+5
+00:00:06,701 --> 00:00:09,081
+sans te faire voler la place par le meneur !
+
+6
+00:00:10,461 --> 00:00:12,521
+Il faut des cerceaux, et un grand groupe de joueurs,
+
+7
+00:00:12,541 --> 00:00:13,941
+dedans ou dehors, dès quatre ans.
+
+8
+00:00:14,961 --> 00:00:16,341
+Chaque joueur a un cerceau,
+
+9
+00:00:16,361 --> 00:00:18,081
+sauf le meneur, qui se place au centre.
+
+10
+00:00:18,741 --> 00:00:20,081
+Chacun choisit un nom de fruit :
+
+11
+00:00:20,101 --> 00:00:21,941
+pomme, banane, ou cerise.
+
+12
+00:00:22,577 --> 00:00:24,584
+Le meneur nomme un fruit : banane !
+
+13
+00:00:24,604 --> 00:00:26,564
+Tous les joueurs bananes changent de cerceau.
+
+14
+00:00:27,264 --> 00:00:28,384
+Pendant ce temps,
+
+15
+00:00:28,404 --> 00:00:30,704
+le meneur essaie de voler un cerceau libre !
+
+16
+00:00:31,684 --> 00:00:32,884
+Le joueur qui reste sans cerceau
+
+17
+00:00:32,904 --> 00:00:34,904
+devient le nouveau meneur.
+
+18
+00:00:35,433 --> 00:00:37,390
+Et si le meneur crie : salade de fruits !
+
+19
+00:00:37,410 --> 00:00:38,850
+Tout le monde change de cerceau !
+
+20
+00:00:39,430 --> 00:00:40,370
+Il faut être rapide :
+
+21
+00:00:40,390 --> 00:00:42,510
+il y a toujours un cerceau de moins que de joueurs !
+
+22
+00:00:43,113 --> 00:00:44,333
+Conseil : écartez bien les cerceaux,
+
+23
+00:00:44,353 --> 00:00:45,873
+pour courir sans se bousculer.
+
+24
+00:00:46,446 --> 00:00:47,326
+À retenir :
+
+25
+00:00:47,346 --> 00:00:49,386
+on change de cerceau quand son fruit est appelé,
+
+26
+00:00:49,406 --> 00:00:51,286
+tout le monde change sur salade de fruits,
+
+27
+00:00:51,306 --> 00:00:53,546
+et celui qui reste sans cerceau devient meneur !
+
+28
+00:00:54,949 --> 00:00:56,109
+Enregistre cette vidéo pour
+
+29
+00:00:56,129 --> 00:00:57,709
+ta prochaine séance de sport,
+
+30
+00:00:57,809 --> 00:00:59,769
+et abonne-toi à Anim en poche !

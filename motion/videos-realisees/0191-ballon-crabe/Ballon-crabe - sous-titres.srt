@@ -1,0 +1,147 @@
+1
+00:00:00,100 --> 00:00:01,300
+Ballon-crabe !
+
+2
+00:00:02,120 --> 00:00:03,300
+Le but du jeu est d'être le
+
+3
+00:00:03,320 --> 00:00:04,840
+dernier joueur encore debout.
+
+4
+00:00:05,128 --> 00:00:06,405
+Délimite un grand terrain.
+
+5
+00:00:06,425 --> 00:00:07,745
+Les joueurs se dispersent dedans.
+
+6
+00:00:07,765 --> 00:00:11,165
+Ici, il n'y a pas d'équipe : c'est chacun pour soi !
+
+7
+00:00:11,865 --> 00:00:12,705
+On se lance le ballon,
+
+8
+00:00:12,725 --> 00:00:14,264
+pour toucher les autres joueurs.
+
+9
+00:00:14,284 --> 00:00:15,124
+Touché ?
+
+10
+00:00:22,024 --> 00:00:23,504
+Tu deviens un crabe !
+
+11
+00:00:23,524 --> 00:00:24,903
+Le ballon repart aussitôt.
+
+12
+00:00:24,923 --> 00:00:26,043
+Touchée ?
+
+13
+00:00:26,263 --> 00:00:27,363
+Un crabe de plus !
+
+14
+00:00:30,163 --> 00:00:31,643
+Le crabe se déplace à quatre pattes,
+
+15
+00:00:31,663 --> 00:00:32,497
+le ventre en l'air.
+
+16
+00:00:32,517 --> 00:00:33,837
+Et il reste toujours au sol !
+
+17
+00:00:34,598 --> 00:00:36,558
+Pour se relever, le crabe doit toucher un joueur.
+
+18
+00:00:36,578 --> 00:00:38,435
+Cas numéro un : il le touche avec la main.
+
+19
+00:00:38,455 --> 00:00:40,295
+Cas numéro deux : il attrape le ballon,
+
+20
+00:00:40,315 --> 00:00:41,352
+et le lance sur un joueur.
+
+21
+00:00:41,372 --> 00:00:42,272
+Touché !
+
+22
+00:00:42,314 --> 00:00:44,034
+Dans les deux cas, le crabe se relève :
+
+23
+00:00:44,054 --> 00:00:45,394
+il redevient humain !
+
+24
+00:00:46,834 --> 00:00:47,874
+La partie continue,
+
+25
+00:00:47,894 --> 00:00:50,222
+jusqu'à ce qu'il ne reste qu'un seul joueur debout.
+
+26
+00:00:50,242 --> 00:00:51,662
+C'est lui le gagnant !
+
+27
+00:00:53,140 --> 00:00:54,460
+Il te faut juste un ballon,
+
+28
+00:00:54,480 --> 00:00:55,780
+et un grand groupe de joueurs.
+
+29
+00:00:57,188 --> 00:00:58,967
+À retenir : c'est chacun pour soi.
+
+30
+00:00:58,987 --> 00:01:00,222
+Touché par le ballon ?
+
+31
+00:01:00,242 --> 00:01:01,722
+Tu deviens un crabe.
+
+32
+00:01:01,742 --> 00:01:03,902
+Pour te relever, touche un joueur,
+
+33
+00:01:03,922 --> 00:01:05,617
+avec la main ou le ballon.
+
+34
+00:01:05,637 --> 00:01:07,457
+Et le dernier debout a gagné !
+
+35
+00:01:08,119 --> 00:01:09,279
+Enregistre cette vidéo pour
+
+36
+00:01:09,299 --> 00:01:10,879
+ta prochaine séance de sport,
+
+37
+00:01:10,979 --> 00:01:12,939
+et abonne-toi à Anim en poche !

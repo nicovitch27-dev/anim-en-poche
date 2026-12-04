@@ -1,0 +1,127 @@
+1
+00:00:00,260 --> 00:00:01,200
+Camion de recyclage :
+
+2
+00:00:01,220 --> 00:00:02,940
+le gaspilleur change les joueurs en déchets,
+
+3
+00:00:02,960 --> 00:00:04,320
+et le camion les recycle !
+
+4
+00:00:04,574 --> 00:00:07,174
+Le but du jeu : échapper au gaspilleur !
+
+5
+00:00:07,194 --> 00:00:08,094
+Et si on est touché,
+
+6
+00:00:08,114 --> 00:00:09,714
+le camion de recyclage vient nous chercher.
+
+7
+00:00:11,238 --> 00:00:13,358
+Aucun matériel : un grand groupe de joueurs,
+
+8
+00:00:13,378 --> 00:00:15,458
+dedans ou dehors, dès quatre ans.
+
+9
+00:00:16,455 --> 00:00:17,775
+Un joueur est le gaspilleur.
+
+10
+00:00:17,795 --> 00:00:19,835
+Un autre est le camion de recyclage.
+
+11
+00:00:20,455 --> 00:00:22,595
+Une zone du terrain est l'usine de recyclage.
+
+12
+00:00:23,243 --> 00:00:24,363
+Quand le gaspilleur touche un joueur,
+
+13
+00:00:24,383 --> 00:00:25,923
+il devient un déchet : il ne bouge plus !
+
+14
+00:00:26,532 --> 00:00:29,192
+Le camion de recyclage prend le déchet par la main,
+
+15
+00:00:29,212 --> 00:00:30,612
+et l'emmène à l'usine.
+
+16
+00:00:31,217 --> 00:00:33,157
+À l'usine, le déchet est recyclé :
+
+17
+00:00:33,177 --> 00:00:35,457
+il est remis en jeu, et il repart !
+
+18
+00:00:36,222 --> 00:00:37,862
+Le camion est invincible :
+
+19
+00:00:37,942 --> 00:00:40,062
+le gaspilleur ne peut pas le toucher.
+
+20
+00:00:40,600 --> 00:00:42,080
+Le gaspilleur court partout,
+
+21
+00:00:42,100 --> 00:00:42,740
+et le camion fait des
+
+22
+00:00:42,760 --> 00:00:44,080
+allers-retours jusqu'à l'usine !
+
+23
+00:00:44,700 --> 00:00:45,440
+Conseil :
+
+24
+00:00:45,460 --> 00:00:47,480
+changez souvent de gaspilleur et de camion,
+
+25
+00:00:47,500 --> 00:00:49,660
+pour que chacun essaie les deux rôles.
+
+26
+00:00:50,234 --> 00:00:52,334
+À retenir : touché par le gaspilleur,
+
+27
+00:00:52,354 --> 00:00:53,174
+on devient déchet,
+
+28
+00:00:53,194 --> 00:00:54,794
+le camion nous emmène à l'usine,
+
+29
+00:00:54,814 --> 00:00:56,134
+et on repart recyclé !
+
+30
+00:00:57,501 --> 00:00:58,661
+Enregistre cette vidéo pour
+
+31
+00:00:58,681 --> 00:01:00,261
+ta prochaine séance de sport,
+
+32
+00:01:00,361 --> 00:01:02,321
+et abonne-toi à Anim en poche !

@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:02,540
+Circulation : vert, on roule !
+
+2
+00:00:02,560 --> 00:00:04,679
+Orange, on ralentit !
+
+3
+00:00:04,699 --> 00:00:06,159
+Rouge, on s'arrête !
+
+4
+00:00:06,779 --> 00:00:08,919
+Le but du jeu : être une voiture attentive,
+
+5
+00:00:08,939 --> 00:00:11,379
+et réagir tout de suite à chaque couleur du feu !
+
+6
+00:00:12,799 --> 00:00:14,919
+Aucun matériel : un grand groupe de joueurs,
+
+7
+00:00:14,939 --> 00:00:17,019
+dedans ou dehors, dès quatre ans.
+
+8
+00:00:18,016 --> 00:00:20,094
+Le meneur joue le feu de signalisation.
+
+9
+00:00:20,114 --> 00:00:21,074
+Les joueurs sont les voitures,
+
+10
+00:00:21,094 --> 00:00:22,454
+qui circulent librement.
+
+11
+00:00:23,033 --> 00:00:24,833
+Quand le meneur crie vert, tout le monde court !
+
+12
+00:00:26,631 --> 00:00:29,591
+Orange, ou jaune : on passe à la marche lente.
+
+13
+00:00:30,671 --> 00:00:34,371
+Rouge : arrêt net, et immobilité totale !
+
+14
+00:00:35,015 --> 00:00:36,795
+Ceux qui se trompent, ou qui bougent au rouge,
+
+15
+00:00:36,815 --> 00:00:39,135
+reculent de plusieurs pas, ou reçoivent un gage.
+
+16
+00:00:39,732 --> 00:00:40,492
+Le meneur enchaîne les
+
+17
+00:00:40,512 --> 00:00:41,512
+couleurs de plus en plus vite,
+
+18
+00:00:41,532 --> 00:00:43,312
+dans le désordre, pour piéger les distraits !
+
+19
+00:00:44,730 --> 00:00:47,330
+Variante : ajoutez marche arrière, klaxon,
+
+20
+00:00:47,350 --> 00:00:49,670
+ou panne, où l'on s'allonge par terre !
+
+21
+00:00:50,208 --> 00:00:52,628
+Conseil : prenez des volants imaginaires,
+
+22
+00:00:52,648 --> 00:00:53,988
+et faites des bruits de moteur,
+
+23
+00:00:54,008 --> 00:00:55,588
+pour embarquer les petits !
+
+24
+00:00:56,297 --> 00:00:57,977
+À retenir : vert on court,
+
+25
+00:00:57,997 --> 00:00:59,417
+orange on marche lentement,
+
+26
+00:00:59,437 --> 00:01:00,537
+rouge on s'arrête net,
+
+27
+00:01:00,557 --> 00:01:02,977
+et qui se trompe recule ou reçoit un gage !
+
+28
+00:01:04,397 --> 00:01:05,557
+Enregistre cette vidéo pour
+
+29
+00:01:05,577 --> 00:01:07,157
+ta prochaine séance de sport,
+
+30
+00:01:07,257 --> 00:01:09,217
+et abonne-toi à Anim en poche !
