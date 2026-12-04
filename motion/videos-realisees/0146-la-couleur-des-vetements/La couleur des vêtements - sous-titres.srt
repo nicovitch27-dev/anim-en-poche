@@ -1,0 +1,127 @@
+1
+00:00:00,100 --> 00:00:00,960
+Rouge !
+
+2
+00:00:01,162 --> 00:00:01,582
+Vite,
+
+3
+00:00:01,602 --> 00:00:04,462
+trouve quelqu'un qui porte la même couleur que toi !
+
+4
+00:00:04,695 --> 00:00:05,355
+Le but du jeu :
+
+5
+00:00:05,375 --> 00:00:06,835
+se mettre à deux le plus vite possible,
+
+6
+00:00:06,855 --> 00:00:08,915
+avec quelqu'un qui porte la couleur annoncée !
+
+7
+00:00:10,299 --> 00:00:12,739
+Aucun matériel : de cinq à trente joueurs,
+
+8
+00:00:12,759 --> 00:00:14,579
+à l'extérieur, dès quatre ans.
+
+9
+00:00:15,512 --> 00:00:17,952
+On joue dans un grand espace, où l'on peut courir.
+
+10
+00:00:19,071 --> 00:00:20,731
+Un joueur annonce la couleur d'un
+
+11
+00:00:20,751 --> 00:00:22,211
+vêtement porté dans le groupe :
+
+12
+00:00:22,231 --> 00:00:23,291
+rouge !
+
+13
+00:00:24,075 --> 00:00:24,855
+Tous ceux qui portent du rouge
+
+14
+00:00:24,875 --> 00:00:25,675
+doivent se mettre à deux,
+
+15
+00:00:25,695 --> 00:00:26,715
+le plus vite possible.
+
+16
+00:00:27,422 --> 00:00:28,362
+Ceux qui ne portent pas
+
+17
+00:00:28,382 --> 00:00:29,902
+cette couleur ne bougent pas.
+
+18
+00:00:30,529 --> 00:00:32,069
+Le joueur qui ne trouve pas de partenaire
+
+19
+00:00:32,089 --> 00:00:34,429
+devient celui qui annonce la couleur suivante.
+
+20
+00:00:35,029 --> 00:00:38,309
+Et le jeu s'enchaîne, de couleur en couleur : bleu !
+
+21
+00:00:40,109 --> 00:00:41,749
+Variante : entre deux annonces,
+
+22
+00:00:41,769 --> 00:00:43,469
+on se déplace en chantant,
+
+23
+00:00:43,489 --> 00:00:45,189
+en courant, ou en sautant !
+
+24
+00:00:45,796 --> 00:00:46,096
+Conseil :
+
+25
+00:00:46,116 --> 00:00:48,056
+vérifiez avant de commencer que les couleurs
+
+26
+00:00:48,076 --> 00:00:50,076
+annoncées existent bien dans le groupe.
+
+27
+00:00:50,766 --> 00:00:52,566
+À retenir : on annonce une couleur,
+
+28
+00:00:52,586 --> 00:00:54,006
+ceux qui la portent se mettent à deux,
+
+29
+00:00:54,026 --> 00:00:56,386
+et celui qui reste seul annonce la suivante !
+
+30
+00:00:57,906 --> 00:00:58,866
+Enregistre cette vidéo pour
+
+31
+00:00:58,886 --> 00:01:00,626
+ta prochaine séance de sport,
+
+32
+00:01:00,646 --> 00:01:02,526
+et abonne-toi à Anim en poche !
