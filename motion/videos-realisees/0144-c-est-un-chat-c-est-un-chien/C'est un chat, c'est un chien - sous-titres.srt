@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,092
+C'est un chien !
+
+2
+00:00:01,112 --> 00:00:02,312
+Qu'est-ce que c'est ?
+
+3
+00:00:02,452 --> 00:00:03,445
+C'est un chien !
+
+4
+00:00:03,465 --> 00:00:05,285
+Et pendant ce temps… c'est un chat !
+
+5
+00:00:05,533 --> 00:00:06,233
+Le but du jeu :
+
+6
+00:00:06,253 --> 00:00:08,113
+faire passer deux objets autour du cercle,
+
+7
+00:00:08,133 --> 00:00:10,593
+en sens opposés, sans jamais se tromper de nom !
+
+8
+00:00:12,002 --> 00:00:14,282
+Il faut deux objets, et de cinq à dix joueurs,
+
+9
+00:00:14,302 --> 00:00:16,102
+à l'intérieur, dès dix ans.
+
+10
+00:00:17,116 --> 00:00:19,196
+Le meneur passe le premier objet à sa droite,
+
+11
+00:00:19,216 --> 00:00:20,836
+en disant : c'est un chien.
+
+12
+00:00:21,370 --> 00:00:23,873
+Le receveur demande : qu'est-ce que c'est ?
+
+13
+00:00:23,893 --> 00:00:26,133
+Et le meneur répond : c'est un chien !
+
+14
+00:00:26,873 --> 00:00:28,613
+Puis le receveur le passe au suivant,
+
+15
+00:00:28,633 --> 00:00:29,213
+et à chaque fois,
+
+16
+00:00:29,233 --> 00:00:31,133
+la question remonte jusqu'au meneur.
+
+17
+00:00:31,721 --> 00:00:32,461
+En même temps,
+
+18
+00:00:32,481 --> 00:00:34,701
+le meneur passe le deuxième objet à sa gauche :
+
+19
+00:00:34,781 --> 00:00:36,021
+c'est un chat !
+
+20
+00:00:36,662 --> 00:00:38,982
+Les deux objets finissent par se croiser…
+
+21
+00:00:39,002 --> 00:00:41,362
+et c'est là que la confusion s'installe !
+
+22
+00:00:42,010 --> 00:00:43,150
+Celui qui se trompe de nom,
+
+23
+00:00:43,170 --> 00:00:45,690
+ou qui hésite, est éliminé.
+
+24
+00:00:46,270 --> 00:00:47,310
+La partie se termine quand les
+
+25
+00:00:47,330 --> 00:00:48,970
+deux objets reviennent au meneur.
+
+26
+00:00:49,504 --> 00:00:51,904
+Variante : utilisez des mots qui se ressemblent :
+
+27
+00:00:51,924 --> 00:00:54,364
+poison, poisson, pois, bois !
+
+28
+00:00:55,627 --> 00:00:57,707
+À retenir : on demande qu'est-ce que c'est,
+
+29
+00:00:57,727 --> 00:00:59,107
+la question remonte au meneur,
+
+30
+00:00:59,127 --> 00:01:00,367
+les deux objets se croisent,
+
+31
+00:01:00,387 --> 00:01:02,167
+et qui se trompe est éliminé !
+
+32
+00:01:03,563 --> 00:01:04,523
+Enregistre cette vidéo pour
+
+33
+00:01:04,543 --> 00:01:06,283
+ta prochaine séance de sport,
+
+34
+00:01:06,303 --> 00:01:08,183
+et abonne-toi à Anim en poche !

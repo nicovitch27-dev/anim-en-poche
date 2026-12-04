@@ -51,57 +51,57 @@ L'équipe qui défend essaie de bloquer,
 en occupant les cases avant elle !
 
 14
-00:00:24,576 --> 00:00:26,616
+00:00:24,576 --> 00:00:27,076
 Un cerceau ne peut contenir qu'un seul joueur.
 
 15
-00:00:27,216 --> 00:00:28,996
+00:00:27,659 --> 00:00:29,439
 Quatre à la suite : à l'horizontale,
 
 16
-00:00:29,016 --> 00:00:30,876
+00:00:29,459 --> 00:00:31,319
 à la verticale, ou en diagonale !
 
 17
-00:00:32,756 --> 00:00:34,456
+00:00:33,199 --> 00:00:34,899
 Un point pour chaque alignement de quatre !
 
 18
-00:00:36,482 --> 00:00:37,982
+00:00:36,925 --> 00:00:38,425
 Une manche dure cinq minutes,
 
 19
-00:00:38,002 --> 00:00:39,282
+00:00:38,445 --> 00:00:39,725
 puis on échange les rôles.
 
 20
-00:00:41,170 --> 00:00:43,030
+00:00:41,613 --> 00:00:43,473
 Conseil : réfléchis vite,
 
 21
-00:00:43,050 --> 00:00:44,290
+00:00:43,493 --> 00:00:44,733
 et cours vers la bonne case !
 
 22
-00:00:46,285 --> 00:00:48,205
+00:00:46,728 --> 00:00:48,648
 À retenir : on court occuper les cerceaux,
 
 23
-00:00:48,225 --> 00:00:49,425
+00:00:48,668 --> 00:00:49,868
 un seul joueur par cerceau,
 
 24
-00:00:49,445 --> 00:00:50,905
+00:00:49,888 --> 00:00:51,348
 et on aligne quatre de son équipe !
 
 25
-00:00:53,569 --> 00:00:54,729
+00:00:54,012 --> 00:00:55,172
 Enregistre cette vidéo pour
 
 26
-00:00:54,749 --> 00:00:56,329
+00:00:55,192 --> 00:00:56,772
 ta prochaine séance de sport,
 
 27
-00:00:56,429 --> 00:00:58,389
+00:00:56,872 --> 00:00:58,832
 et abonne-toi à Anim en poche !

@@ -75,45 +75,45 @@ Le nouveau joueur fait comme
 s'il sautait en parachute !
 
 20
-00:00:41,019 --> 00:00:42,019
+00:00:41,019 --> 00:00:42,259
 On joue à deux à la fois,
 
 21
-00:00:42,039 --> 00:00:43,539
+00:00:42,279 --> 00:00:43,719
 et chacun est remplacé à son tour.
 
 22
-00:00:44,159 --> 00:00:46,099
+00:00:44,318 --> 00:00:46,258
 Le jeu s'arrête quand l'animateur le décide.
 
 23
-00:00:46,705 --> 00:00:48,365
+00:00:46,864 --> 00:00:48,864
 Conseil : observez bien la position figée,
 
 24
-00:00:48,385 --> 00:00:49,605
+00:00:48,884 --> 00:00:50,324
 c'est elle qui vous donne l'idée !
 
 25
-00:00:50,245 --> 00:00:53,765
+00:00:50,964 --> 00:00:54,484
 À retenir : on improvise à deux, clac, on se fige,
 
 26
-00:00:53,785 --> 00:00:54,945
+00:00:54,504 --> 00:00:55,664
 et le remplaçant invente une
 
 27
-00:00:54,965 --> 00:00:56,085
+00:00:55,684 --> 00:00:56,804
 toute nouvelle histoire !
 
 28
-00:00:57,684 --> 00:00:58,844
+00:00:58,403 --> 00:00:59,563
 Enregistre cette vidéo pour
 
 29
-00:00:58,864 --> 00:01:00,444
+00:00:59,583 --> 00:01:01,163
 ta prochaine séance de sport,
 
 30
-00:01:00,544 --> 00:01:02,504
+00:01:01,263 --> 00:01:03,223
 et abonne-toi à Anim en poche !
