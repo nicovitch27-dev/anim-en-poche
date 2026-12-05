@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:02,480
+Tague glacée : la glace te gèle sur place,
+
+2
+00:00:02,500 --> 00:00:04,020
+et le soleil te fait fondre !
+
+3
+00:00:04,237 --> 00:00:06,917
+Le but du jeu : pour la glace, geler tout le monde ;
+
+4
+00:00:06,937 --> 00:00:09,477
+pour les autres, rester libres grâce au soleil !
+
+5
+00:00:10,886 --> 00:00:13,006
+Aucun matériel : un grand groupe de joueurs,
+
+6
+00:00:13,026 --> 00:00:15,106
+dedans ou dehors, dès quatre ans.
+
+7
+00:00:16,103 --> 00:00:18,223
+Un joueur est la glace, un autre est le soleil.
+
+8
+00:00:18,243 --> 00:00:19,803
+Tous les autres courent librement.
+
+9
+00:00:20,391 --> 00:00:21,871
+Quand la glace touche un joueur,
+
+10
+00:00:21,891 --> 00:00:24,711
+il est gelé sur place : il ne bouge plus !
+
+11
+00:00:25,712 --> 00:00:27,312
+Quand le soleil touche un joueur gelé,
+
+12
+00:00:27,332 --> 00:00:29,612
+il est dégelé, et il peut repartir.
+
+13
+00:00:30,241 --> 00:00:31,481
+Le soleil est invincible :
+
+14
+00:00:31,621 --> 00:00:33,261
+la glace ne peut pas le geler.
+
+15
+00:00:33,837 --> 00:00:34,757
+La glace court pour geler,
+
+16
+00:00:34,777 --> 00:00:36,197
+le soleil court pour délivrer !
+
+17
+00:00:36,817 --> 00:00:37,877
+La glace gagne si tous les
+
+18
+00:00:37,897 --> 00:00:39,257
+joueurs sont gelés en même temps.
+
+19
+00:00:39,851 --> 00:00:42,491
+Le soleil gagne s'il garde au moins un joueur libre.
+
+20
+00:00:43,151 --> 00:00:43,851
+Conseil :
+
+21
+00:00:43,871 --> 00:00:45,931
+changez souvent les rôles de glace et de soleil,
+
+22
+00:00:45,951 --> 00:00:47,591
+pour que tout le monde en profite.
+
+23
+00:00:48,186 --> 00:00:50,366
+À retenir : la glace gèle en touchant,
+
+24
+00:00:50,386 --> 00:00:51,806
+le soleil dégèle en touchant,
+
+25
+00:00:51,826 --> 00:00:53,526
+et la glace gagne si tout le
+
+26
+00:00:53,546 --> 00:00:54,826
+monde est gelé en même temps !
+
+27
+00:00:56,256 --> 00:00:57,416
+Enregistre cette vidéo pour
+
+28
+00:00:57,436 --> 00:00:59,016
+ta prochaine séance de sport,
+
+29
+00:00:59,116 --> 00:01:01,076
+et abonne-toi à Anim en poche !
