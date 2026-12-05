@@ -1,0 +1,127 @@
+1
+00:00:00,100 --> 00:00:01,700
+La pagaille : fais circuler les objets,
+
+2
+00:00:01,720 --> 00:00:02,840
+sans te tromper de chemin !
+
+3
+00:00:03,073 --> 00:00:03,773
+Le but du jeu :
+
+4
+00:00:03,793 --> 00:00:05,453
+faire circuler plusieurs objets en même temps,
+
+5
+00:00:05,473 --> 00:00:06,993
+toujours dans le même ordre !
+
+6
+00:00:08,386 --> 00:00:09,986
+Il faut un ballon, et des objets variés,
+
+7
+00:00:10,006 --> 00:00:11,026
+comme une quille ou un foulard,
+
+8
+00:00:11,046 --> 00:00:13,086
+pour au moins quinze joueurs, dès six ans.
+
+9
+00:00:14,006 --> 00:00:15,326
+Tout le monde est en cercle.
+
+10
+00:00:15,931 --> 00:00:17,331
+Le meneur lance le ballon
+
+11
+00:00:17,351 --> 00:00:18,691
+à un joueur en face de lui,
+
+12
+00:00:18,711 --> 00:00:20,171
+qui le lance à un autre,
+
+13
+00:00:20,191 --> 00:00:22,471
+jusqu'à ce que tout le monde l'ait reçu.
+
+14
+00:00:23,070 --> 00:00:24,710
+Chacun retient à qui il l'a envoyé :
+
+15
+00:00:24,730 --> 00:00:25,450
+c'est le chemin.
+
+16
+00:00:26,110 --> 00:00:27,430
+Le ballon repart alors en boucle,
+
+17
+00:00:27,450 --> 00:00:29,150
+toujours dans le même ordre.
+
+18
+00:00:29,715 --> 00:00:31,335
+Puis le meneur ajoute un deuxième objet,
+
+19
+00:00:31,355 --> 00:00:32,515
+qui suit le même chemin.
+
+20
+00:00:33,175 --> 00:00:34,275
+Les objets s'accumulent,
+
+21
+00:00:34,295 --> 00:00:35,755
+et circulent tous en même temps :
+
+22
+00:00:35,775 --> 00:00:37,095
+c'est la pagaille !
+
+23
+00:00:37,682 --> 00:00:40,162
+Si un objet tombe, on le remet en circulation,
+
+24
+00:00:40,182 --> 00:00:41,382
+sans arrêter le jeu.
+
+25
+00:00:42,600 --> 00:00:44,451
+Conseil : faites bien tourner le ballon seul,
+
+26
+00:00:44,471 --> 00:00:45,940
+avant d'ajouter d'autres objets.
+
+27
+00:00:46,611 --> 00:00:49,091
+À retenir : on crée un chemin avec le ballon,
+
+28
+00:00:49,111 --> 00:00:50,811
+on le suit toujours dans le même ordre,
+
+29
+00:00:50,831 --> 00:00:52,611
+et le meneur ajoute des objets !
+
+30
+00:00:54,042 --> 00:00:55,202
+Enregistre cette vidéo pour
+
+31
+00:00:55,222 --> 00:00:56,802
+ta prochaine séance de sport,
+
+32
+00:00:56,902 --> 00:00:58,862
+et abonne-toi à Anim en poche !
