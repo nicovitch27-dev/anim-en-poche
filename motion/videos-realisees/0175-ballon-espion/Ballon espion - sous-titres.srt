@@ -1,0 +1,147 @@
+1
+00:00:00,100 --> 00:00:01,400
+Ballon espion !
+
+2
+00:00:02,200 --> 00:00:03,640
+Le but du jeu est de toucher
+
+3
+00:00:03,660 --> 00:00:05,360
+l'espion caché dans l'équipe adverse.
+
+4
+00:00:05,851 --> 00:00:07,831
+Trace un terrain coupé en deux par une ligne,
+
+5
+00:00:07,851 --> 00:00:09,180
+comme au ballon chasseur.
+
+6
+00:00:09,200 --> 00:00:10,540
+Les rouges se placent d'un côté,
+
+7
+00:00:10,560 --> 00:00:11,480
+les bleus de l'autre.
+
+8
+00:00:12,138 --> 00:00:13,078
+Avant de jouer,
+
+9
+00:00:13,098 --> 00:00:15,502
+chaque équipe choisit en secret un espion.
+
+10
+00:00:15,522 --> 00:00:16,167
+Chut !
+
+11
+00:00:16,187 --> 00:00:18,177
+L'équipe adverse ne doit pas savoir qui c'est.
+
+12
+00:00:18,197 --> 00:00:19,677
+Toi, tu le sais : voici l'espion rouge,
+
+13
+00:00:19,697 --> 00:00:20,917
+et l'espion bleu !
+
+14
+00:00:21,638 --> 00:00:23,018
+On joue comme au ballon chasseur :
+
+15
+00:00:23,038 --> 00:00:24,058
+les équipes se font des passes,
+
+16
+00:00:24,078 --> 00:00:25,878
+et lancent le ballon pour toucher un adversaire.
+
+17
+00:00:25,898 --> 00:00:26,858
+Touché !
+
+18
+00:00:31,498 --> 00:00:34,158
+Mais ce n'était pas l'espion : la partie continue.
+
+19
+00:00:35,239 --> 00:00:37,179
+Attention, c'est un jeu de bluff !
+
+20
+00:00:37,524 --> 00:00:39,184
+Ton espion joue comme les autres,
+
+21
+00:00:39,204 --> 00:00:40,486
+pour ne pas se faire repérer.
+
+22
+00:00:40,506 --> 00:00:42,106
+Et toi, observe bien l'équipe adverse :
+
+23
+00:00:42,126 --> 00:00:43,406
+qui est-ce qu'elle protège ?
+
+24
+00:00:44,461 --> 00:00:46,301
+Tu as trouvé l'espion ?
+
+25
+00:00:46,381 --> 00:00:47,841
+Alors vise-le !
+
+26
+00:00:47,881 --> 00:00:48,921
+Si tu touches l'espion adverse,
+
+27
+00:00:48,941 --> 00:00:50,441
+ton équipe gagne tout de suite !
+
+28
+00:00:52,051 --> 00:00:53,851
+Il te faut juste un ballon,
+
+29
+00:00:53,871 --> 00:00:56,291
+et un grand groupe partagé en deux équipes.
+
+30
+00:00:57,847 --> 00:00:58,591
+À retenir :
+
+31
+00:00:58,611 --> 00:01:01,567
+chaque équipe choisit un espion en secret.
+
+32
+00:01:01,587 --> 00:01:03,547
+On joue comme au ballon chasseur.
+
+33
+00:01:03,567 --> 00:01:04,907
+Et si tu touches l'espion adverse,
+
+34
+00:01:04,927 --> 00:01:06,367
+ton équipe gagne !
+
+35
+00:01:06,968 --> 00:01:08,228
+Enregistre cette vidéo pour
+
+36
+00:01:08,248 --> 00:01:09,608
+ta prochaine séance de sport,
+
+37
+00:01:09,628 --> 00:01:11,668
+et abonne-toi à Anim en poche !

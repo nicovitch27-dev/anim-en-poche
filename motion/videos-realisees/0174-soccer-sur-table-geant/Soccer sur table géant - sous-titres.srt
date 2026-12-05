@@ -1,0 +1,95 @@
+1
+00:00:00,100 --> 00:00:01,920
+Soccer sur table géant !
+
+2
+00:00:02,162 --> 00:00:04,762
+Le but du jeu est de marquer dans le but adverse,
+
+3
+00:00:04,782 --> 00:00:06,082
+sans quitter ta ligne.
+
+4
+00:00:06,521 --> 00:00:07,901
+Trace des lignes en travers du terrain,
+
+5
+00:00:07,921 --> 00:00:09,204
+comme les barres d'un baby-foot.
+
+6
+00:00:09,224 --> 00:00:10,924
+Chaque joueur a sa ligne : gardien,
+
+7
+00:00:10,944 --> 00:00:12,964
+défenseurs, milieux et attaquants.
+
+8
+00:00:14,291 --> 00:00:16,597
+Tu te déplaces seulement de côté, sur ta ligne.
+
+9
+00:00:16,617 --> 00:00:18,697
+Interdit d'avancer ou de reculer !
+
+10
+00:00:21,534 --> 00:00:22,874
+Le ballon circule au sol :
+
+11
+00:00:22,894 --> 00:00:24,934
+on fait des passes, uniquement avec les pieds.
+
+12
+00:00:24,954 --> 00:00:26,634
+Les mains, c'est interdit !
+
+13
+00:00:29,494 --> 00:00:31,514
+Quand le ballon entre dans le but adverse,
+
+14
+00:00:31,534 --> 00:00:34,354
+ton équipe marque un point !
+
+15
+00:00:37,633 --> 00:00:39,373
+Il te faut un ballon, deux buts,
+
+16
+00:00:39,393 --> 00:00:40,813
+et des lignes tracées au sol.
+
+17
+00:00:42,315 --> 00:00:42,941
+À retenir :
+
+18
+00:00:42,961 --> 00:00:44,880
+chacun reste sur sa ligne et
+
+19
+00:00:44,900 --> 00:00:46,810
+se déplace seulement de côté.
+
+20
+00:00:46,830 --> 00:00:48,630
+On joue uniquement avec les pieds.
+
+21
+00:00:48,650 --> 00:00:51,470
+Et un but dans les cages adverses rapporte un point.
+
+22
+00:00:52,901 --> 00:00:54,161
+Enregistre cette vidéo pour
+
+23
+00:00:54,181 --> 00:00:55,541
+ta prochaine séance de sport,
+
+24
+00:00:55,561 --> 00:00:57,601
+et abonne-toi à Anim en poche !

@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:01,420
+Défi 5 passes !
+
+2
+00:00:02,161 --> 00:00:04,441
+Le but du jeu est de réussir cinq passes de suite,
+
+3
+00:00:04,461 --> 00:00:06,281
+sans que le ballon touche le sol.
+
+4
+00:00:07,018 --> 00:00:09,677
+Forme deux équipes, mélangées sur tout le terrain.
+
+5
+00:00:09,697 --> 00:00:11,557
+Une équipe commence avec le ballon.
+
+6
+00:00:12,146 --> 00:00:13,866
+Ton équipe doit réussir cinq passes de suite,
+
+7
+00:00:13,886 --> 00:00:15,426
+sans que le ballon touche le sol.
+
+8
+00:00:15,484 --> 00:00:17,984
+À la cinquième passe, ton équipe marque un point !
+
+9
+00:00:20,195 --> 00:00:22,255
+Attention : si le ballon tombe par terre,
+
+10
+00:00:22,275 --> 00:00:24,235
+le compteur revient à zéro !
+
+11
+00:00:26,054 --> 00:00:28,034
+Et si l'autre équipe intercepte le ballon,
+
+12
+00:00:28,074 --> 00:00:29,699
+le compteur repart aussi à zéro.
+
+13
+00:00:29,719 --> 00:00:31,559
+C'est à elle de tenter ses cinq passes !
+
+14
+00:00:33,485 --> 00:00:34,185
+Autre règle :
+
+15
+00:00:34,205 --> 00:00:35,125
+pas plus de trois secondes
+
+16
+00:00:35,145 --> 00:00:36,316
+avec le ballon dans les mains.
+
+17
+00:00:36,336 --> 00:00:38,136
+Alors passe vite !
+
+18
+00:00:40,297 --> 00:00:42,577
+Chaque série de cinq passes rapporte un point.
+
+19
+00:00:42,597 --> 00:00:45,077
+La première équipe à cinq points gagne la partie !
+
+20
+00:00:47,587 --> 00:00:49,987
+Il te faut juste un ballon, et deux équipes.
+
+21
+00:00:51,470 --> 00:00:52,450
+À retenir :
+
+22
+00:00:52,470 --> 00:00:54,820
+cinq passes de suite pour marquer un point.
+
+23
+00:00:54,840 --> 00:00:58,184
+Ballon au sol ou intercepté, on repart à zéro.
+
+24
+00:00:58,204 --> 00:00:59,816
+Pas plus de trois secondes avec le ballon.
+
+25
+00:00:59,836 --> 00:01:02,636
+Et la première équipe à cinq points gagne !
+
+26
+00:01:03,388 --> 00:01:04,648
+Enregistre cette vidéo pour
+
+27
+00:01:04,668 --> 00:01:06,028
+ta prochaine séance de sport,
+
+28
+00:01:06,048 --> 00:01:08,088
+et abonne-toi à Anim en poche !
