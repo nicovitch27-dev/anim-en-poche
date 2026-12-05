@@ -1,0 +1,143 @@
+1
+00:00:00,100 --> 00:00:01,360
+Ballon carré !
+
+2
+00:00:02,280 --> 00:00:03,460
+Le but du jeu est de monter
+
+3
+00:00:03,480 --> 00:00:05,120
+jusqu'au carré numéro un,
+
+4
+00:00:05,140 --> 00:00:05,880
+et d'y rester.
+
+5
+00:00:06,291 --> 00:00:07,191
+Trace un grand carré,
+
+6
+00:00:07,211 --> 00:00:08,271
+partagé en quatre petits carrés
+
+7
+00:00:08,291 --> 00:00:09,921
+numérotés de un à quatre.
+
+8
+00:00:09,941 --> 00:00:11,901
+Un joueur se place dans chaque carré.
+
+9
+00:00:11,921 --> 00:00:14,021
+Le carré numéro un, c'est celui du champion !
+
+10
+00:00:14,541 --> 00:00:16,381
+Un remplaçant attend à côté.
+
+11
+00:00:17,741 --> 00:00:19,761
+Le champion frappe le ballon vers le sol :
+
+12
+00:00:19,781 --> 00:00:21,720
+il rebondit dans le carré d'un autre joueur.
+
+13
+00:00:21,740 --> 00:00:23,900
+Ce joueur doit le renvoyer avant le deuxième rebond,
+
+14
+00:00:23,920 --> 00:00:24,957
+vers un autre carré.
+
+15
+00:00:24,977 --> 00:00:26,117
+Et ça continue !
+
+16
+00:00:28,721 --> 00:00:31,119
+Attention : un seul rebond dans ton carré !
+
+17
+00:00:31,139 --> 00:00:33,147
+Cas un : tu renvoies à temps, c'est bon.
+
+18
+00:00:33,167 --> 00:00:35,547
+Cas deux : le ballon rebondit deux fois,
+
+19
+00:00:35,567 --> 00:00:36,507
+c'est raté !
+
+20
+00:00:37,984 --> 00:00:39,464
+Celui qui rate sort du jeu.
+
+21
+00:00:39,484 --> 00:00:40,784
+Les autres montent d'un carré,
+
+22
+00:00:40,804 --> 00:00:42,844
+et le remplaçant entre dans le carré quatre !
+
+23
+00:00:44,358 --> 00:00:45,678
+Ton objectif :
+
+24
+00:00:45,698 --> 00:00:48,898
+monter jusqu'au carré numéro un, et y rester !
+
+25
+00:00:49,159 --> 00:00:51,259
+Si le champion rate, il sort lui aussi,
+
+26
+00:00:51,279 --> 00:00:53,299
+et le numéro deux devient le nouveau champion.
+
+27
+00:00:55,977 --> 00:00:57,357
+Il te faut juste un ballon,
+
+28
+00:00:57,377 --> 00:00:58,657
+et un petit groupe de joueurs.
+
+29
+00:01:00,096 --> 00:01:01,036
+À retenir :
+
+30
+00:01:01,056 --> 00:01:03,758
+le champion frappe le ballon vers un autre carré.
+
+31
+00:01:03,778 --> 00:01:05,738
+On le renvoie avant le deuxième rebond.
+
+32
+00:01:05,758 --> 00:01:06,778
+Celui qui rate sort,
+
+33
+00:01:06,798 --> 00:01:08,458
+et les autres montent d'un carré.
+
+34
+00:01:09,054 --> 00:01:10,314
+Enregistre cette vidéo pour
+
+35
+00:01:10,334 --> 00:01:11,694
+ta prochaine séance de sport,
+
+36
+00:01:11,714 --> 00:01:13,754
+et abonne-toi à Anim en poche !

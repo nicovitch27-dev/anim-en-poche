@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,740
+Le chien et le chat !
+
+2
+00:00:02,040 --> 00:00:04,200
+Le but du jeu est de faire rattraper
+
+3
+00:00:04,220 --> 00:00:06,500
+la balle chat par le ballon chien,
+
+4
+00:00:06,520 --> 00:00:07,780
+autour du cercle.
+
+5
+00:00:08,113 --> 00:00:08,943
+On trace un grand cercle,
+
+6
+00:00:08,963 --> 00:00:10,133
+et tout le monde se place dessus,
+
+7
+00:00:10,153 --> 00:00:11,573
+bien espacés les uns des autres.
+
+8
+00:00:13,392 --> 00:00:15,152
+Le chat démarre dans les mains d'un premier joueur,
+
+9
+00:00:15,172 --> 00:00:16,492
+et le chien attend à ses pieds.
+
+10
+00:00:17,012 --> 00:00:18,952
+Au départ, on fait passer le chat de main en main,
+
+11
+00:00:18,972 --> 00:00:22,072
+tout autour du cercle, toujours dans le même sens.
+
+12
+00:00:22,799 --> 00:00:24,599
+Quand le chat arrive à la moitié du cercle,
+
+13
+00:00:24,619 --> 00:00:25,599
+le chien part à son tour,
+
+14
+00:00:25,619 --> 00:00:27,579
+depuis le premier joueur, et dans le même sens.
+
+15
+00:00:28,257 --> 00:00:30,177
+Maintenant, c'est la course-poursuite !
+
+16
+00:00:30,252 --> 00:00:31,792
+Les deux balles tournent en même temps :
+
+17
+00:00:31,812 --> 00:00:33,552
+le chien essaie de rattraper le chat,
+
+18
+00:00:33,572 --> 00:00:35,352
+et le chat essaie de lui échapper.
+
+19
+00:00:36,585 --> 00:00:37,545
+Si un joueur tient le chien
+
+20
+00:00:37,565 --> 00:00:38,585
+et le chat en même temps,
+
+21
+00:00:38,605 --> 00:00:40,586
+le chien a rattrapé le chat : la partie s'arrête !
+
+22
+00:00:40,606 --> 00:00:42,746
+Pour la manche suivante, on change de sens.
+
+23
+00:00:43,456 --> 00:00:44,616
+Pour corser le jeu,
+
+24
+00:00:44,636 --> 00:00:46,316
+on se passe les balles avec une seule main,
+
+25
+00:00:46,336 --> 00:00:47,696
+ou bien on joue dos tourné !
+
+26
+00:00:48,468 --> 00:00:50,575
+Il te faut une petite balle : c'est le chat.
+
+27
+00:00:50,595 --> 00:00:52,146
+Un gros ballon : c'est le chien.
+
+28
+00:00:52,166 --> 00:00:53,646
+Et un grand groupe d'enfants.
+
+29
+00:00:55,105 --> 00:00:57,485
+À retenir : le chat circule de main en main,
+
+30
+00:00:57,505 --> 00:00:58,804
+toujours dans le même sens.
+
+31
+00:00:58,824 --> 00:01:00,418
+Le chien part à la moitié du tour.
+
+32
+00:01:00,438 --> 00:01:03,098
+Et quand il rattrape le chat, la partie s'arrête !
+
+33
+00:01:04,296 --> 00:01:06,336
+Enregistre cette vidéo pour ta prochaine séance,
+
+34
+00:01:06,356 --> 00:01:08,136
+et abonne-toi à Anim en poche !

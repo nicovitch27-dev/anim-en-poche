@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:01,380
+Tague canon !
+
+2
+00:00:02,040 --> 00:00:04,300
+Le but du jeu est de ramener le boulet au refuge,
+
+3
+00:00:04,320 --> 00:00:06,040
+sans te faire toucher par la tague.
+
+4
+00:00:06,466 --> 00:00:09,006
+Trace un refuge au bord du terrain :
+
+5
+00:00:09,026 --> 00:00:10,408
+tous les joueurs s'y placent.
+
+6
+00:00:10,428 --> 00:00:12,288
+Un joueur est la tague : c'est le chat.
+
+7
+00:00:12,408 --> 00:00:13,508
+Il prend le boulet.
+
+8
+00:00:14,723 --> 00:00:15,557
+Boum !
+
+9
+00:00:15,577 --> 00:00:17,768
+La tague lance le boulet au loin, comme un canon.
+
+10
+00:00:17,788 --> 00:00:19,208
+Tous les joueurs sortent du refuge,
+
+11
+00:00:19,228 --> 00:00:20,248
+et courent l'attraper !
+
+12
+00:00:21,573 --> 00:00:22,633
+Celui qui attrape le boulet
+
+13
+00:00:22,653 --> 00:00:23,798
+doit le ramener au refuge.
+
+14
+00:00:23,818 --> 00:00:24,998
+Vite, cours !
+
+15
+00:00:25,133 --> 00:00:26,713
+Il est arrivé : bravo, c'est réussi !
+
+16
+00:00:28,353 --> 00:00:28,933
+Attention :
+
+17
+00:00:28,953 --> 00:00:29,933
+la tague essaie de toucher les
+
+18
+00:00:29,953 --> 00:00:31,153
+joueurs en dehors du refuge.
+
+19
+00:00:31,240 --> 00:00:32,960
+Cas numéro un : il est dans le refuge,
+
+20
+00:00:32,980 --> 00:00:34,315
+la tague ne peut pas le toucher.
+
+21
+00:00:34,335 --> 00:00:36,256
+Cas numéro deux : elle est encore dehors.
+
+22
+00:00:36,276 --> 00:00:37,176
+Touchée !
+
+23
+00:00:39,304 --> 00:00:41,324
+Il te faut juste un ballon, qui sera le boulet,
+
+24
+00:00:41,344 --> 00:00:42,764
+et un grand groupe de joueurs.
+
+25
+00:00:44,190 --> 00:00:46,790
+À retenir : la tague lance le boulet au loin.
+
+26
+00:00:46,810 --> 00:00:48,310
+Tout le monde court l'attraper.
+
+27
+00:00:48,510 --> 00:00:50,130
+Celui qui l'a le ramène au refuge.
+
+28
+00:00:50,290 --> 00:00:52,190
+Et hors du refuge, attention à la tague !
+
+29
+00:00:53,196 --> 00:00:54,356
+Enregistre cette vidéo pour
+
+30
+00:00:54,376 --> 00:00:55,956
+ta prochaine séance de sport,
+
+31
+00:00:56,056 --> 00:00:58,016
+et abonne-toi à Anim en poche !

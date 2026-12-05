@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:01,660
+La bataille des continents !
+
+2
+00:00:01,994 --> 00:00:03,994
+Le but du jeu est de réunir toutes
+
+3
+00:00:04,014 --> 00:00:05,594
+les couleurs dans son équipe.
+
+4
+00:00:05,955 --> 00:00:07,735
+Forme quatre équipes.
+
+5
+00:00:07,774 --> 00:00:09,814
+Chaque équipe a sa couleur de foulard,
+
+6
+00:00:09,834 --> 00:00:11,774
+et son terrain : c'est son continent !
+
+7
+00:00:12,450 --> 00:00:13,670
+Le joueur qui a le ballon le lance
+
+8
+00:00:13,690 --> 00:00:15,310
+sur un joueur d'un autre continent.
+
+9
+00:00:15,390 --> 00:00:16,350
+Touché !
+
+10
+00:00:20,990 --> 00:00:22,570
+Il prend la couleur du tireur,
+
+11
+00:00:22,590 --> 00:00:24,030
+et rejoint son équipe.
+
+12
+00:00:25,492 --> 00:00:26,612
+Si le ballon ne touche personne,
+
+13
+00:00:26,632 --> 00:00:28,412
+c'est raté : tout le monde garde sa couleur.
+
+14
+00:00:31,109 --> 00:00:32,469
+Quand un continent est vide,
+
+15
+00:00:32,489 --> 00:00:35,129
+l'équipe la plus nombreuse vient l'occuper !
+
+16
+00:00:37,829 --> 00:00:39,829
+La partie continue jusqu'à ce qu'une seule
+
+17
+00:00:39,849 --> 00:00:41,329
+équipe ait réuni toutes les couleurs :
+
+18
+00:00:41,349 --> 00:00:42,589
+c'est elle qui gagne !
+
+19
+00:00:44,460 --> 00:00:45,480
+Il te faut un ballon,
+
+20
+00:00:45,500 --> 00:00:47,580
+et des foulards de quatre couleurs : un par joueur.
+
+21
+00:00:49,000 --> 00:00:49,560
+À retenir :
+
+22
+00:00:49,580 --> 00:00:52,171
+on lance le ballon sur les autres continents.
+
+23
+00:00:52,191 --> 00:00:54,246
+Touché, on change de couleur et d'équipe.
+
+24
+00:00:54,266 --> 00:00:55,646
+Un continent vide est occupé
+
+25
+00:00:55,666 --> 00:00:57,066
+par l'équipe la plus nombreuse.
+
+26
+00:00:57,686 --> 00:00:58,946
+Enregistre cette vidéo pour
+
+27
+00:00:58,966 --> 00:01:00,326
+ta prochaine séance de sport,
+
+28
+00:01:00,346 --> 00:01:02,386
+et abonne-toi à Anim en poche !

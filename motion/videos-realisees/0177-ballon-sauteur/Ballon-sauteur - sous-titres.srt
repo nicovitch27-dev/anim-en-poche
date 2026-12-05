@@ -1,0 +1,135 @@
+1
+00:00:00,100 --> 00:00:01,300
+Ballon-sauteur !
+
+2
+00:00:02,046 --> 00:00:04,386
+Le but du jeu est de sauter à chaque passe,
+
+3
+00:00:04,406 --> 00:00:06,166
+pour lancer et pour attraper le ballon.
+
+4
+00:00:06,510 --> 00:00:07,896
+Trace un grand cercle.
+
+5
+00:00:07,916 --> 00:00:08,936
+Les joueurs se placent dessus,
+
+6
+00:00:08,956 --> 00:00:11,716
+tournés vers le centre, et se font des passes.
+
+7
+00:00:12,656 --> 00:00:13,756
+La règle spéciale :
+
+8
+00:00:13,776 --> 00:00:16,192
+pas de pied au sol quand tu touches le ballon !
+
+9
+00:00:16,212 --> 00:00:17,252
+Tu dois sauter pour lancer,
+
+10
+00:00:17,272 --> 00:00:18,572
+et tu dois sauter pour attraper.
+
+11
+00:00:19,189 --> 00:00:20,729
+Cas numéro un : elle saute,
+
+12
+00:00:20,889 --> 00:00:22,344
+et lance le ballon en l'air.
+
+13
+00:00:22,364 --> 00:00:23,744
+Bravo, c'est réussi !
+
+14
+00:00:23,864 --> 00:00:26,144
+Cas numéro deux : il lance les pieds au sol.
+
+15
+00:00:26,164 --> 00:00:27,744
+Raté, il doit s'accroupir !
+
+16
+00:00:28,792 --> 00:00:30,424
+Pareil pour attraper.
+
+17
+00:00:30,444 --> 00:00:31,204
+Il saute,
+
+18
+00:00:31,224 --> 00:00:33,197
+et attrape le ballon en plein vol : bravo !
+
+19
+00:00:33,217 --> 00:00:34,597
+Mais elle l'attrape sans sauter,
+
+20
+00:00:34,617 --> 00:00:35,685
+les pieds par terre.
+
+21
+00:00:35,705 --> 00:00:37,085
+Raté, elle s'accroupit !
+
+22
+00:00:38,125 --> 00:00:40,025
+Attention, il faut sauter au bon moment,
+
+23
+00:00:40,045 --> 00:00:41,920
+pile quand le ballon part ou quand il arrive.
+
+24
+00:00:41,940 --> 00:00:44,146
+Si tu sautes trop tôt, tu retombes avant le ballon.
+
+25
+00:00:44,166 --> 00:00:45,706
+Et hop, accroupi !
+
+26
+00:00:47,106 --> 00:00:48,486
+Il te faut juste un ballon,
+
+27
+00:00:48,506 --> 00:00:49,786
+et un petit groupe de joueurs.
+
+28
+00:00:51,225 --> 00:00:53,643
+À retenir : on se fait des passes en cercle.
+
+29
+00:00:53,663 --> 00:00:55,746
+On saute pour lancer, et on saute pour attraper.
+
+30
+00:00:55,766 --> 00:00:56,766
+Les pieds au sol ?
+
+31
+00:00:58,063 --> 00:00:59,203
+On s'accroupit !
+
+32
+00:01:00,063 --> 00:01:01,323
+Enregistre cette vidéo pour
+
+33
+00:01:01,343 --> 00:01:02,703
+ta prochaine séance de sport,
+
+34
+00:01:02,723 --> 00:01:04,763
+et abonne-toi à Anim en poche !
