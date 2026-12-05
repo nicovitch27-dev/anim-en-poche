@@ -272,6 +272,10 @@ def main():
                 traceback.print_exc()
                 resultats[nom] = {"ok": False, "erreur": str(e)[:400]}
 
+        if horiz is None and pl.get("youtube"):
+            # Beaucoup de dossiers n'ont que la version verticale : on publie le Short seul, sans erreur.
+            print("ℹ️ youtube : pas de version horizontale pour cette vidéo, seul le Short est publié.")
+            pl["youtube"] = False
         lancer("youtube", pl["youtube"], youtube.publier, horiz, cov_h, meta_, CONFIG)
         if resultats.get("youtube", {}).get("ok"):
             try:
