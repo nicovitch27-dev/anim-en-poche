@@ -1,0 +1,111 @@
+1
+00:00:00,100 --> 00:00:02,280
+Approche au numéro : cache ton numéro,
+
+2
+00:00:02,300 --> 00:00:04,040
+et approche la base des gardiens !
+
+3
+00:00:04,280 --> 00:00:05,120
+Le but du jeu :
+
+4
+00:00:05,140 --> 00:00:06,700
+arriver jusqu'à la base des gardiens,
+
+5
+00:00:06,720 --> 00:00:08,080
+sans qu'ils lisent ton numéro !
+
+6
+00:00:09,626 --> 00:00:11,386
+Il faut des bandeaux en carton avec des numéros,
+
+7
+00:00:11,406 --> 00:00:13,606
+et au moins quinze joueurs, dehors, dès huit ans.
+
+8
+00:00:14,587 --> 00:00:15,927
+Chaque attaquant porte un bandeau,
+
+9
+00:00:15,947 --> 00:00:17,487
+avec un numéro sur le front.
+
+10
+00:00:18,111 --> 00:00:21,111
+Les gardiens restent au centre, autour de leur base.
+
+11
+00:00:21,804 --> 00:00:23,604
+Les attaquants essaient d'approcher la base.
+
+12
+00:00:24,291 --> 00:00:24,971
+Ils se faufilent,
+
+13
+00:00:24,991 --> 00:00:26,831
+pour que leur numéro ne soit jamais lisible.
+
+14
+00:00:27,409 --> 00:00:29,369
+Si un gardien lit le numéro d'un attaquant,
+
+15
+00:00:29,389 --> 00:00:31,049
+et le crie à voix haute,
+
+16
+00:00:31,069 --> 00:00:32,349
+celui-ci retourne au départ.
+
+17
+00:00:33,271 --> 00:00:35,531
+Les attaquants qui atteignent la base ont réussi !
+
+18
+00:00:36,573 --> 00:00:38,053
+Astuce : baisse la tête,
+
+19
+00:00:38,073 --> 00:00:39,833
+ou cache-toi derrière un arbre !
+
+20
+00:00:40,637 --> 00:00:42,297
+Conseil : écrivez les numéros en gros,
+
+21
+00:00:42,317 --> 00:00:44,057
+pour que les gardiens puissent vraiment les lire.
+
+22
+00:00:44,903 --> 00:00:45,683
+À retenir :
+
+23
+00:00:45,703 --> 00:00:48,263
+on approche la base en cachant son numéro,
+
+24
+00:00:48,283 --> 00:00:50,143
+et si un gardien le lit à voix haute,
+
+25
+00:00:50,163 --> 00:00:51,363
+on repart au départ !
+
+26
+00:00:53,163 --> 00:00:54,323
+Enregistre cette vidéo pour
+
+27
+00:00:54,343 --> 00:00:55,923
+ta prochaine séance de sport,
+
+28
+00:00:56,023 --> 00:00:57,983
+et abonne-toi à Anim en poche !
