@@ -231,7 +231,9 @@ def textes(titre, lien, config, info=None):
         _couper(resume, 220) if resume else "",
         "📌 Enregistre-la pour ta prochaine animation !",
         "Fiche complète gratuite sur animenpoche.fr (lien en bio)",
-        _hashtags(info, 6, extra=[_large(info)]),
+        # Hashtags les plus portés par les vidéos mises en avant du créneau (relevé TikTok du 13/12, 363 vidéos)
+        _hashtags(info, 6, extra=[_large(info), "animateur", "bafa", "animation",
+                                  (TAGS_FAMILLE.get(info.get("slug_famille")) or ["jeuxenfants"])[0], "centredeloisirs"]),
     ) if x)
 
     # ---------- Instagram (Reel) ----------
