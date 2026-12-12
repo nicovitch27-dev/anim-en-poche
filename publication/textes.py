@@ -149,9 +149,11 @@ def _couper(texte, n):
     return texte[: n - 1].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
 
 
-def textes(titre, lien, config):
-    """Les textes de chaque réseau pour un jeu. Les clés sont les noms de plateformes de config.json."""
-    info = infos_fiche(lien, config.get("familles", {}))
+def textes(titre, lien, config, info=None):
+    """Les textes de chaque réseau pour un jeu. Les clés sont les noms de plateformes de config.json.
+    info : données de la fiche déjà connues (fiches.json) ; sinon la fiche est lue sur le site."""
+    if info is None:
+        info = infos_fiche(lien, config.get("familles", {}))
     fam = _singulier(info["famille"]) if info.get("famille") else "jeu"
     age = _age_court(info.get("age"))
     resume = info.get("resume", "")

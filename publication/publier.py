@@ -29,6 +29,9 @@ from textes import textes  # noqa: E402
 
 CONFIG = json.loads((ICI / "config.json").read_text())
 REGISTRE = ICI / "publications.json"
+# Fiches des vidéos, lues d'avance depuis un ordinateur (le site refuse GitHub Actions) :
+# titre de la vidéo → {"lien": adresse de la fiche, "info": données de la fiche}. Refaite par fiches_maj.py.
+FICHES = json.loads((ICI / "fiches.json").read_text()) if (ICI / "fiches.json").exists() else {}
 PARIS = ZoneInfo("Europe/Paris")
 
 
@@ -140,19 +143,34 @@ def _slug(s):
 ARTICLE_RE = re.compile(r"^(la|le|les|l|un|une|des)-")
 
 
-def lien_fiche(titre):
-    """Adresse de la fiche du jeu du même nom (même règle d'adresse que le site), lue dans le plan du site ;
-    à défaut, la page des vidéos."""
-    try:
-        plan = requests.get(f"{CONFIG['site']}/sitemap.xml", timeout=60).text
-        # depuis le 09/12/2026, sitemap.xml est un index qui renvoie vers sitemap-jeux.xml, etc.
-        for sous in re.findall(r"<sitemap>\s*<loc>([^<]+)</loc>", plan):
-            plan += requests.get(sous, timeout=60).text
-    except requests.RequestException:
+_PLAN = {}
+
+
+def _fiches_du_plan():
+    """Adresses des fiches lues dans le plan du site (une seule lecture par lancement ; vide si le site refuse)."""
+    if "fiches" not in _PLAN:
+        fiches = {}
+        try:
+            plan = requests.get(f"{CONFIG['site']}/sitemap.xml", timeout=60).text
+            # depuis le 09/12/2026, sitemap.xml est un index qui renvoie vers sitemap-jeux.xml, etc.
+            for sous in re.findall(r"<sitemap>\s*<loc>([^<]+)</loc>", plan):
+                plan += requests.get(sous, timeout=60).text
+            for u in re.findall(r"<loc>([^<]+/jeux/[^/<]+/[^/<]+)</loc>", plan):
+                fiches.setdefault(u.rsplit("/", 1)[1], u)
+        except requests.RequestException:
+            pass
+        _PLAN["fiches"] = fiches
+    return _PLAN["fiches"]
+
+
+def lien_fiche(titre, direct=False):
+    """Adresse de la fiche du jeu du même nom (même règle d'adresse que le site) : celle de fiches.json,
+    sinon celle du plan du site ; à défaut, la page des vidéos."""
+    if not direct and FICHES.get(titre, {}).get("lien"):
+        return FICHES[titre]["lien"]
+    fiches = _fiches_du_plan()
+    if not fiches:
         return CONFIG["lien_site"]
-    fiches = {}
-    for u in re.findall(r"<loc>([^<]+/jeux/[^/<]+/[^/<]+)</loc>", plan):
-        fiches.setdefault(u.rsplit("/", 1)[1], u)
     s = _slug(titre)
     if s in fiches:
         return fiches[s]
@@ -173,7 +191,7 @@ def metadonnees(titre):
     )
     base = {"titre": long if len(long) <= 100 else titre[:100], "description": description, "lien": lien}
     try:
-        base["reseaux"] = textes(titre, lien, CONFIG)  # textes propres à chaque réseau, tirés de la fiche
+        base["reseaux"] = textes(titre, lien, CONFIG, FICHES.get(titre, {}).get("info"))  # textes propres à chaque réseau, tirés de la fiche
     except Exception:  # la fiche illisible ne bloque pas la publication : on garde le texte commun
         traceback.print_exc()
         base["reseaux"] = {}
