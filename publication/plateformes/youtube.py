@@ -26,6 +26,7 @@ def publier(video, couverture, meta, config):
             "categoryId": config["youtube_categorie"],
             "defaultLanguage": "fr",
             "defaultAudioLanguage": "fr",
+            **({"tags": meta["tags"][:15]} if meta.get("tags") else {}),
         },
         "status": {"privacyStatus": config["youtube_confidentialite"], "selfDeclaredMadeForKids": False},
     }

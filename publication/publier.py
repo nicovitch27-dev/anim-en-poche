@@ -25,6 +25,7 @@ ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 from plateformes import discord, meta, pinterest, tiktok, youtube  # noqa: E402
 from miniature import generer_miniature  # noqa: E402
+from textes import textes  # noqa: E402
 
 CONFIG = json.loads((ICI / "config.json").read_text())
 REGISTRE = ICI / "publications.json"
@@ -144,6 +145,9 @@ def lien_fiche(titre):
     à défaut, la page des vidéos."""
     try:
         plan = requests.get(f"{CONFIG['site']}/sitemap.xml", timeout=60).text
+        # depuis le 09/12/2026, sitemap.xml est un index qui renvoie vers sitemap-jeux.xml, etc.
+        for sous in re.findall(r"<sitemap>\s*<loc>([^<]+)</loc>", plan):
+            plan += requests.get(sous, timeout=60).text
     except requests.RequestException:
         return CONFIG["lien_site"]
     fiches = {}
@@ -167,7 +171,18 @@ def metadonnees(titre):
         f"📄 Fiche complète gratuite, avec variantes et conseils d'animateur : {lien}\n\n"
         f"{CONFIG['pied']}\n\n{CONFIG['hashtags']}"
     )
-    return {"titre": long if len(long) <= 100 else titre[:100], "description": description, "lien": lien}
+    base = {"titre": long if len(long) <= 100 else titre[:100], "description": description, "lien": lien}
+    try:
+        base["reseaux"] = textes(titre, lien, CONFIG)  # textes propres à chaque réseau, tirés de la fiche
+    except Exception:  # la fiche illisible ne bloque pas la publication : on garde le texte commun
+        traceback.print_exc()
+        base["reseaux"] = {}
+    return base
+
+
+def pour(meta_, reseau):
+    """Titre, description et lien pour un réseau donné (texte commun si la fiche n'a pas pu être lue)."""
+    return {**meta_, **meta_.get("reseaux", {}).get(reseau, {})}
 
 
 def playlist_de(meta_):
@@ -239,6 +254,8 @@ def main():
     meta_ = metadonnees(choix["titre"])
     print(f"Vidéo de {creneau}h : {choix['dossier']} — {meta_['titre']}  ({restantes} restantes)")
     print(meta_["description"])
+    for nom, t in meta_.get("reseaux", {}).items():
+        print(f"\n----- {nom} -----\nTitre : {t['titre']}\n{t['description']}")
     if args.essai:
         print("\nMode essai : rien n'est publié.")
         return 0
@@ -276,7 +293,7 @@ def main():
             # Beaucoup de dossiers n'ont que la version verticale : on publie le Short seul, sans erreur.
             print("ℹ️ youtube : pas de version horizontale pour cette vidéo, seul le Short est publié.")
             pl["youtube"] = False
-        lancer("youtube", pl["youtube"], youtube.publier, horiz, cov_h, meta_, CONFIG)
+        lancer("youtube", pl["youtube"], youtube.publier, horiz, cov_h, pour(meta_, "youtube"), CONFIG)
         if resultats.get("youtube", {}).get("ok"):
             try:
                 note = ranger_dans_playlist(resultats["youtube"]["id"], meta_)
@@ -284,12 +301,12 @@ def main():
             except Exception as e:
                 traceback.print_exc()
                 resultats["youtube"]["note"] = f"{resultats['youtube'].get('note', '')} (playlist refusée : {str(e)[:120]})".strip()
-        lancer("youtube_short", pl["youtube_short"], youtube.publier, vert, None, meta_, CONFIG)
-        lancer("tiktok", pl["tiktok"], tiktok.publier, vert, meta_)
-        lancer("instagram", pl["instagram"], meta.instagram, vert, meta_, CONFIG,
+        lancer("youtube_short", pl["youtube_short"], youtube.publier, vert, None, pour(meta_, "youtube_short"), CONFIG)
+        lancer("tiktok", pl["tiktok"], tiktok.publier, vert, pour(meta_, "tiktok"))
+        lancer("instagram", pl["instagram"], meta.instagram, vert, pour(meta_, "instagram"), CONFIG,
                url_brute(choix["tiktok"]["chemin"]) if vert else None)
-        lancer("facebook", pl["facebook"], meta.facebook, vert, cov_v, duree(vert) if vert else 0, meta_, CONFIG)
-        lancer("pinterest", pl["pinterest"], pinterest.publier, vert, meta_, CONFIG,
+        lancer("facebook", pl["facebook"], meta.facebook, vert, cov_v, duree(vert) if vert else 0, pour(meta_, "facebook"), CONFIG)
+        lancer("pinterest", pl["pinterest"], pinterest.publier, vert, pour(meta_, "pinterest"), CONFIG,
                url_brute(choix["tiktok"]["chemin"]) if vert else None)
 
     reussites = [k for k, v in resultats.items() if v["ok"]]
