@@ -131,6 +131,15 @@ def _sans_materiel(info):
     return bool(re.search(r"aucun matériel|sans matériel", (info.get("materiel", "") + " " + info.get("profil", "")), re.I))
 
 
+# Hashtag large (analyse du 13/12 : les mots du métier ont peu de vues, #jeu et #challenge en ont beaucoup)
+CHALLENGE = {"jeux-de-ballon", "jeux-de-relais", "corde-a-sauter", "jeux-d-adresse", "jeux-dynamiques",
+             "jeux-de-lutte", "jeux-de-poursuite"}
+
+
+def _large(info):
+    return "challenge" if info.get("slug_famille") in CHALLENGE else "jeu"
+
+
 def _hashtags(info, n, extra=()):
     tags = list(extra) + TAGS_FAMILLE.get(info.get("slug_famille"), []) + COMMUNS
     if _sans_materiel(info):
@@ -199,7 +208,7 @@ def textes(titre, lien, config, info=None):
         "",
         config["pied"],
         "",
-        " ".join(["#" + t for t in TAGS_FAMILLE.get(info.get("slug_famille"), ["jeuxenfants"])[:1]] + ["#centredeloisirs", "#animateur"]),
+        " ".join(["#" + t for t in TAGS_FAMILLE.get(info.get("slug_famille"), ["jeuxenfants"])[:1]] + ["#" + _large(info), "#animateur"]),
     ) if x is not None)
     d_yt = re.sub(r"\n{3,}", "\n\n", d_yt).strip()
     tags_yt = [t for t in (titre, f"{fam} pour enfants", f"{fam}", "jeu pour enfants", "jeux centre de loisirs",
@@ -212,7 +221,7 @@ def textes(titre, lien, config, info=None):
         f"{titre} : {cles}. La règle en 1 minute.",
         f"📄 Fiche gratuite : {lien}",
         "",
-        _hashtags(info, 4, extra=["Shorts"]),
+        _hashtags(info, 5, extra=["Shorts", _large(info), (TAGS_FAMILLE.get(info.get("slug_famille")) or ["jeuxenfants"])[0], "animateur"]),
     ))
 
     # ---------- TikTok (légende à coller ; le texte sert à la recherche TikTok) ----------
@@ -222,7 +231,7 @@ def textes(titre, lien, config, info=None):
         _couper(resume, 220) if resume else "",
         "📌 Enregistre-la pour ta prochaine animation !",
         "Fiche complète gratuite sur animenpoche.fr (lien en bio)",
-        _hashtags(info, 6),
+        _hashtags(info, 6, extra=[_large(info)]),
     ) if x)
 
     # ---------- Instagram (Reel) ----------
@@ -237,7 +246,7 @@ def textes(titre, lien, config, info=None):
         "📌 Enregistre ce Reel pour ta prochaine animation et envoie-le à ton équipe d'anims !",
         "📄 Fiche complète gratuite : lien en bio (animenpoche.fr)",
         "",
-        _hashtags(info, 8),
+        _hashtags(info, 8, extra=[_large(info)]),
     ) if x is not None)
     d_ig = re.sub(r"\n{3,}", "\n\n", d_ig).strip()
 
