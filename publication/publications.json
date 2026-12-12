@@ -4314,6 +4314,40 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0044-elephant-palmier-singe/%C3%89l%C3%A9phant-palmier-singe%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `Éléphant-palmier-singe : jeu pour enfants, les règles en 1 minute`\n4. **Lien** : `https://animenpoche.fr/videos`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nÉléphant-palmier-singe : la règle du jeu en vidéo, prête à animer avec ton groupe en accueil de loisirs, en périscolaire, à l'école ou en colo. 📌 Enregistre-la pour ta prochaine animation !\n📄 Fiche complète gratuite, avec variantes et conseils d'animateur : https://animenpoche.fr/videos\n\n🎲 Plus de 1 600 jeux, des outils pour diriger un ACM et tout sur le BAFA / BAFD, gratuitement sur https://animenpoche.fr\n\n#centredeloisirs #animateur #BAFA #ACM #jeuxenfants #colo #periscolaire\n```"
         }
       }
+    },
+    "0045-germaine-veux-tu-voir-ma-collection-de-papillons": {
+      "date": "2026-12-12",
+      "creneau": 12,
+      "titre": "Germaine, veux-tu voir ma collection de papillons ?",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "nKnvQ3_9wVE",
+          "lien": "https://youtu.be/nKnvQ3_9wVE"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7718371005416245271",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nGermaine, veux-tu voir ma collection de papillons ? : la règle du jeu en vidéo, prête à animer avec ton groupe en accueil de loisirs, en périscolaire, à l'école ou en colo. 📌 Enregistre-la pour ta prochaine animation !\n📄 Fiche complète gratuite, avec variantes et conseils d'animateur : https://animenpoche.fr/videos\n\n🎲 Plus de 1 600 jeux, des outils pour diriger un ACM et tout sur le BAFA / BAFD, gratuitement sur https://animenpoche.fr\n\n#centredeloisirs #animateur #BAFA #ACM #jeuxenfants #colo #periscolaire\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17911872705671152",
+          "lien": "https://www.instagram.com/reel/Dg2KJJKA2QM/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2024245508950162",
+          "lien": "https://www.facebook.com/reel/2024245508950162",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0045-germaine-veux-tu-voir-ma-collection-de-papillons/Germaine%2C%20veux-tu%20voir%20ma%20collection%20de%20papillons%20%3F%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `Germaine, veux-tu voir ma collection de papillons ? : jeu pour enfants, les règles en 1 minute`\n4. **Lien** : `https://animenpoche.fr/videos`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nGermaine, veux-tu voir ma collection de papillons ? : la règle du jeu en vidéo, prête à animer avec ton groupe en accueil de loisirs, en périscolaire, à l'école ou en colo. 📌 Enregistre-la pour ta prochaine animation !\n📄 Fiche complète gratuite, avec variantes et conseils d'animateur : https://animenpoche.fr/videos\n\n🎲 Plus de 1 600 jeux, des outils pour diriger un ACM et tout sur le BAFA / BAFD, gratuitement sur https://animenpoche.fr\n\n#centredeloisirs #animateur #BAFA #ACM #jeuxenfants #colo #periscolaire\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -4393,6 +4427,12 @@
       "date": "2026-12-06",
       "titre": "8 bricolages de chevaliers et de dragons faciles 🏰",
       "id": "p_inbox_url~v2.7716146177468663831",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "egypte-1": {
+      "date": "2026-12-12",
+      "titre": "8 bricolages d'Égypte et d'Antiquité faciles 🐫",
+      "id": "p_inbox_url~v2.7718372653312411670",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
