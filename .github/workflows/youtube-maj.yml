@@ -8,6 +8,10 @@ on:
         description: "Essai à blanc (ne modifie rien)"
         type: boolean
         default: true
+      dossiers:
+        description: "Dossiers à traiter, séparés par des virgules (vide = toutes les vidéos)"
+        type: string
+        default: ""
 
 concurrency:
   group: publication
@@ -31,4 +35,4 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        run: python publication/youtube_maj.py ${{ inputs.essai && '--essai' || '' }}
+        run: python publication/youtube_maj.py ${{ inputs.essai && '--essai' || '' }} ${{ inputs.dossiers != '' && format('--dossiers {0}', inputs.dossiers) || '' }}

@@ -111,7 +111,7 @@ def ajouter_a_playlist(vid, pid, tok):
     return True
 
 
-def modifier(vid, titre, description, tok):
+def modifier(vid, titre, description, tok, tags=None):
     """Remplace le titre et la description d'une vidéo en ligne (catégorie et langue gardées)."""
     r = requests.get(f"{API}/videos", params={"part": "snippet", "id": vid},
                      headers={"Authorization": f"Bearer {tok}"}, timeout=60)
@@ -123,7 +123,7 @@ def modifier(vid, titre, description, tok):
     corps = {"id": vid, "snippet": {"title": titre, "description": description, "categoryId": sn["categoryId"],
                                     "defaultLanguage": sn.get("defaultLanguage", "fr"),
                                     "defaultAudioLanguage": sn.get("defaultAudioLanguage", "fr"),
-                                    **({"tags": sn["tags"]} if sn.get("tags") else {})}}
+                                    **({"tags": tags[:15]} if tags else {"tags": sn["tags"]} if sn.get("tags") else {})}}
     r = requests.put(f"{API}/videos?part=snippet", headers={"Authorization": f"Bearer {tok}"}, json=corps, timeout=60)
     r.raise_for_status()
     return True
