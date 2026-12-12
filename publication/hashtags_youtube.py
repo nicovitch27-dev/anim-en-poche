@@ -15,6 +15,8 @@ API = "https://www.googleapis.com/youtube/v3"
 RECHERCHES = ["jeu pour enfants animateur", "jeux centre de loisirs", "jeux colo", "BAFA",
               "jeu sans matériel enfants", "jeux de cour récréation"]
 HASHTAG = re.compile(r"#([\wÀ-ÿ]+)")
+SUJET = re.compile(r"\bjeux?\b|animat|bafa|colo\b|centre de loisirs|récré|recre|périscolaire", re.I)
+HORS = re.compile(r"comptine|chanson|film complet|dessin anim|karaok", re.I)
 
 
 def main():
@@ -29,6 +31,7 @@ def main():
         for it in r.json().get("items", []):
             ids.setdefault(it["id"]["videoId"], q)
     vids = list(ids)
+    gardees = 0
     poids_h, nb_h, poids_t, nb_t, courts = (collections.Counter() for _ in range(5))
     for i in range(0, len(vids), 50):
         r = requests.get(f"{API}/videos", headers=h, timeout=60, params={
@@ -38,6 +41,10 @@ def main():
             sn, vues = v["snippet"], int(v.get("statistics", {}).get("viewCount", 0))
             if sn.get("defaultAudioLanguage", sn.get("defaultLanguage", "fr"))[:2] not in ("fr", ""):
                 continue
+            texte = sn.get("title", "") + " " + sn.get("description", "")[:300]
+            if not SUJET.search(texte) or HORS.search(texte):
+                continue
+            gardees += 1
             tags_h = {t.lower() for t in HASHTAG.findall(sn.get("title", "") + " " + sn.get("description", ""))}
             for t in tags_h:
                 poids_h[t] += vues
@@ -51,7 +58,7 @@ def main():
         w.writerow(["hashtag", t, nb_h[t], p])
     for t, p in poids_t.most_common(150):
         w.writerow(["tag", t, nb_t[t], p])
-    print(f"# {len(vids)} vidéos analysées", file=sys.stderr)
+    print(f"# {len(vids)} vidéos trouvées, {gardees} gardées (jeux et animation)", file=sys.stderr)
 
 
 if __name__ == "__main__":
