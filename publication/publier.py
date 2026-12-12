@@ -168,6 +168,9 @@ def lien_fiche(titre, direct=False):
     sinon celle du plan du site ; à défaut, la page des vidéos."""
     if not direct and FICHES.get(titre, {}).get("lien"):
         return FICHES[titre]["lien"]
+    # titres de vidéo différents du nom de la fiche (ou fiche hors plan du site), vérifiés à la main
+    if titre in CONFIG.get("correspondances_fiches", {}):
+        return f"{CONFIG['site']}/jeux/{CONFIG['correspondances_fiches'][titre]}"
     fiches = _fiches_du_plan()
     if not fiches:
         return CONFIG["lien_site"]

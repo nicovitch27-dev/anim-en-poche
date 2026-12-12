@@ -143,10 +143,30 @@
   }
  },
  "Ballon ciel": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-ciel",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Au centre du cercle, le lanceur envoie le ballon très haut vers le ciel en criant le prénom d'un camarade. Celui-ci doit l'attraper avant le deuxième rebond. S'il réussit, il prend la place du lanceur. Un jeu d'écoute et de réaction pour tous les âges.",
+   "age": "Dès 4 ans",
+   "joueurs": "8 à 25",
+   "materiel": "1 ballon léger",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Ballon espion": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-espion",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Dans chaque équipe, un espion secret est désigné (connu de l'équipe adverse). Les équipes se font des passes normalement. L'équipe adverse doit identifier et toucher l'espion avec le ballon. Si l'espion est touché, son équipe perd un point. Jeu de bluff et d'observation.",
+   "age": "Dès 6 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "1 ballon",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 6 ans"
+  }
  },
  "Ballon marteau": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-marteau",
@@ -162,7 +182,17 @@
   }
  },
  "Ballon-ciel": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-ciel",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Au centre du cercle, le lanceur envoie le ballon très haut vers le ciel en criant le prénom d'un camarade. Celui-ci doit l'attraper avant le deuxième rebond. S'il réussit, il prend la place du lanceur. Un jeu d'écoute et de réaction pour tous les âges.",
+   "age": "Dès 4 ans",
+   "joueurs": "8 à 25",
+   "materiel": "1 ballon léger",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Ballon-crabe": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-crabe",
@@ -191,7 +221,17 @@
   }
  },
  "Ballon-sauteur": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ballon-sauteur",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "En cercle, on se fait des passes, mais avec une règle spéciale : il faut être en l'air au moment de lancer et au moment d'attraper ! Celui qui a les pieds au sol pendant la passe s'accroupit. Un jeu de passes bondissant, drôle et très physique.",
+   "age": "Dès 4 ans",
+   "joueurs": "5 à 12",
+   "materiel": "1 ballon",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Basket bac": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/basket-bac",
@@ -272,7 +312,17 @@
   }
  },
  "Camion de recyclage": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/camion-de-recyclage",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Le Gaspilleur court et touche les joueurs, qui deviennent des déchets immobiles. Les camions de recyclage, eux, vont chercher les déchets, les emmènent à l'usine en les tenant par la main et les remettent en jeu. Un jeu de poursuite avec délivrance, qui permet de parler du tri et du recyclage.",
+   "age": "Dès 4 ans",
+   "joueurs": "15 à 40",
+   "materiel": "Aucun (des plots pour l'usine de recyclage)",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite dès 4 ans, sans matériel"
+  }
  },
  "Canard, Canard, Poule !": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/canard-canard-poule",
@@ -379,7 +429,17 @@
   }
  },
  "Cogner à la porte": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/cogner-a-la-porte",
+  "info": {
+   "slug_famille": "jeux-dynamiques",
+   "famille": "Jeux dynamiques",
+   "resume": "L'équipe des maisons se tient en ligne, dos tourné, une main tendue derrière soi. Les visiteurs approchent en silence et l'un d'eux frappe dans une main : « Toc toc ! » Le joueur se retourne et poursuit le visiteur jusqu'à son camp. Un jeu de suspense et de réflexes.",
+   "age": "Dès 4 ans",
+   "joueurs": "2 équipes de 6 à 15",
+   "materiel": "Aucun",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu dynamique dès 4 ans, sans matériel"
+  }
  },
  "Colorette": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/colorette",
@@ -759,7 +819,17 @@
   }
  },
  "L'objet visible": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-calmes/l-objet-visible",
+  "info": {
+   "slug_famille": "jeux-calmes",
+   "famille": "Jeux calmes",
+   "resume": "Un objet est caché quelque part dans la pièce de façon visible mais peu évidente (au-dessus d'une porte, dans un coin peu fréquenté...). Les joueurs parcourent silencieusement la salle pour le chercher. Quand on l'a trouvé, on revient s'asseoir SANS le signaler aux autres. Pas de pointage du doigt.",
+   "age": "Dès 6 ans",
+   "joueurs": "Tout effectif",
+   "materiel": "Petit objet",
+   "duree": "5 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu calme dès 6 ans, en intérieur"
+  }
  },
  "L'ogre et les statues": {
   "lien": "https://animenpoche.fr/jeux/jeux-calmes/l-ogre-et-les-statues",
@@ -788,7 +858,17 @@
   }
  },
  "L'ours dans la ruche": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/l-ours-dans-la-ruche",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Les abeilles gardent leur ruche, un cerceau rempli de « pots de miel ». Deux ou trois ours tentent de voler le miel un pot à la fois sans se faire piquer, c'est-à-dire toucher. Un jeu de poursuite simple et très visuel, qui plaît dès 4 ans.",
+   "age": "Dès 4 ans",
+   "joueurs": "10 à 30",
+   "materiel": "1 cerceau et 5 à 10 plots ou balles (le miel)",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite dès 4 ans"
+  }
  },
  "L'Épervier": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/l-epervier",
@@ -843,7 +923,17 @@
   }
  },
  "La Balle Vivante": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/la-balle-vivante",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "La balle avance plot après plot grâce à toute l'équipe : le premier joueur la pose sur le premier plot, le deuxième slalome, la reprend et la pose sur le deuxième plot, et ainsi de suite jusqu'au cerceau d'arrivée. Un relais où chacun fait avancer le travail des autres.",
+   "age": "Tous âges",
+   "joueurs": "2 équipes de 5 à 10",
+   "materiel": "2 balles, 8 plots, 2 cerceaux",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais tous âges"
+  }
  },
  "La Boule de Laine": {
   "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/la-boule-de-laine",
@@ -898,7 +988,17 @@
   }
  },
  "La Chaîne des Pompiers": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/la-chaine-des-pompiers",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Une caisse de pompes à eau imaginaire (ou objets) est à vider en relais. Les joueurs forment une ligne. Le premier prend un objet et le passe au suivant, qui le passe au suivant... jusqu'au dernier qui dépose dans la caisse vide. Puis la caisse est remplie depuis l'autre bout.",
+   "age": "De la maternelle au CE1",
+   "joueurs": "Tout le groupe",
+   "materiel": "Caisses, Balles",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais de 3 à 7 ans"
+  }
  },
  "La Chenille (Guidée)": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-relais/la-chenille-guidee",
@@ -1057,10 +1157,30 @@
   }
  },
  "La Piraterie": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/la-piraterie",
+  "info": {
+   "slug_famille": "jeux-cooperatifs",
+   "famille": "Jeux coopératifs",
+   "resume": "Les pirates doivent traverser la mer pour atteindre le trésor, mais l'eau est pleine de requins ! Chaque équipe n'a que deux radeaux, deux tapis qu'il faut faire avancer l'un devant l'autre. Toute l'équipe doit rester dessus et atteindre l'île. Un défi de coopération et d'équilibre.",
+   "age": "Tous âges",
+   "joueurs": "2 équipes de 4 à 8",
+   "materiel": "4 tapis (ou cartons), 1 trésor",
+   "duree": "15 à 25 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu coopératif tous âges"
+  }
  },
  "La Queue du Diable": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-diable",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Un diable porte un foulard à sa ceinture (sa queue). Les autres joueurs tentent d'attraper sa queue sans se faire toucher par lui. S'ils y parviennent, ils deviennent le diable. Si le diable touche un joueur avant qu'il attrape la queue, ce joueur est éliminé 30 secondes.",
+   "age": "De la maternelle au CE1",
+   "joueurs": "Tout le groupe",
+   "materiel": "Foulards ou cordes",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite de 3 à 7 ans"
+  }
  },
  "La Toupie": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/la-toupie",
@@ -1076,7 +1196,17 @@
   }
  },
  "La bataille des continents": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Le terrain est découpé en quatre continents, un par équipe. Les joueurs se lancent le ballon d'un continent à l'autre pour toucher les adversaires. Un joueur touché rejoint l'équipe du tireur. Les continents se vident et se remplissent : qui dominera le monde ?",
+   "age": "Dès 6 ans",
+   "joueurs": "16 à 40 (4 équipes)",
+   "materiel": "1 ballon en mousse",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 6 ans"
+  }
  },
  "La boule gelée": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/la-boule-gelee",
@@ -1170,7 +1300,17 @@
   }
  },
  "La course Au Lego": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/la-course-au-lego",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Une construction en briques est cachée au bout du terrain. Le messager de chaque équipe court l'observer, revient et explique à ses coéquipiers comment la reproduire, sans toucher aux briques. Allers-retours autorisés. L'équipe dont la copie est la plus fidèle gagne.",
+   "age": "Tous âges",
+   "joueurs": "2 équipes de 4 à 8",
+   "materiel": "Beaucoup de briques de construction, Une table par équipe",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais tous âges"
+  }
  },
  "La dernière lettre": {
   "lien": "https://animenpoche.fr/jeux/jeux-d-expression/la-derniere-lettre",
@@ -1277,7 +1417,17 @@
   }
  },
  "La pêche au filet": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/la-peche-au-filet",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Deux ou trois joueurs forment le filet (main dans la main). Ils courent ensemble pour encercler les poissons (autres joueurs). Un poisson encerclé rejoint le filet. Le filet grossit. Dernier poisson libre = gagnant.",
+   "age": "Dès 4 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "Aucun",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite dès 4 ans, sans matériel"
+  }
  },
  "La queue Du Dragon": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-dragon",
@@ -1449,7 +1599,17 @@
   }
  },
  "Le Chien et le Chat": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/le-chien-et-le-chat",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Deux objets circulent en même temps en sens inverse dans le cercle : une petite balle rapide (le chat) et un gros ballon lent (le chien). La balle doit rattraper le ballon en faisant le tour complet. Si le chat rattrape le chien (même joueur tient les deux), l'équipe change de sens.",
+   "age": "Dès 4 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "1 balle, 1 ballon",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Le Co-Pilote": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-confiance/le-co-pilote",
@@ -1634,7 +1794,17 @@
   }
  },
  "Le Relais Godiche": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/le-relais-godiche",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Deux équipes face à face, chacune avec sa quille. Au signal, un joueur de chaque équipe court renverser la quille adverse et revenir à son camp. Les deux coureurs se croisent en chemin. Le premier revenu marque le point. Un relais en duel, simple et rapide.",
+   "age": "Dès 8 ans",
+   "joueurs": "2 équipes de 5 à 10",
+   "materiel": "2 quilles",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais dès 8 ans"
+  }
  },
  "Le Relais des Déménageurs": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-relais/le-relais-des-demenageurs",
@@ -1754,7 +1924,17 @@
   }
  },
  "Le chien et le chat": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/le-chien-et-le-chat",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Deux objets circulent en même temps en sens inverse dans le cercle : une petite balle rapide (le chat) et un gros ballon lent (le chien). La balle doit rattraper le ballon en faisant le tour complet. Si le chat rattrape le chien (même joueur tient les deux), l'équipe change de sens.",
+   "age": "Dès 4 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "1 balle, 1 ballon",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Le chien qui n'aime pas les Os": {
   "lien": "https://animenpoche.fr/jeux/jeux-d-expression/le-chien-qui-n-aime-pas-les-os",
@@ -1835,7 +2015,17 @@
   }
  },
  "Le linge du singe": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-calmes/le-linge-du-singe",
+  "info": {
+   "slug_famille": "jeux-calmes",
+   "famille": "Jeux calmes",
+   "resume": "Le meneur donne des consignes qui ne s'adressent qu'à certains joueurs, selon leurs vêtements : « Ceux qui portent du bleu touchent leur genou ! » Seuls les joueurs concernés doivent obéir. Il faut s'observer, réfléchir vite et ne pas se laisser entraîner par les autres.",
+   "age": "Dès 6 ans",
+   "joueurs": "5 à 30",
+   "materiel": "Aucun",
+   "duree": "5 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu calme dès 6 ans, sans matériel"
+  }
  },
  "Le monstre (Cadavre exquis)": {
   "lien": "https://animenpoche.fr/jeux/jeux-d-expression/le-monstre-cadavre-exquis",
@@ -1890,7 +2080,17 @@
   }
  },
  "Le trésor volé": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/le-tresor-vole",
+  "info": {
+   "slug_famille": "jeux-dynamiques",
+   "famille": "Jeux dynamiques",
+   "resume": "Chaque équipe place un trésor dans son camp. Les membres de l'équipe tentent de voler le trésor adverse en entrant dans son camp sans être touchés. Touché en zone adverse = prisonnier. Libérable par un coéquipier. Voler ET ramener le trésor = victoire.",
+   "age": "Dès 6 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "Sacs de sable",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu dynamique dès 6 ans"
+  }
  },
  "Le ventre qui rit": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-contact/le-ventre-qui-rit",
@@ -1984,7 +2184,17 @@
   }
  },
  "Les Crocodiles dans le Lac": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac",
+  "info": {
+   "slug_famille": "jeux-cooperatifs",
+   "famille": "Jeux coopératifs",
+   "resume": "Le groupe est assis, pieds sous la toile tendue (le lac). Un crocodile plonge sous le parachute et attrape les pieds d'un camarade, qui devient crocodile à son tour. Un jeu de confiance sous la toile.",
+   "age": "Dès 4 ans",
+   "joueurs": "Tout le groupe",
+   "materiel": "Un parachute",
+   "duree": "15 à 25 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu coopératif dès 4 ans, en intérieur"
+  }
  },
  "Les Déménageurs et les Voleurs": {
   "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/les-demenageurs-et-les-voleurs",
@@ -2000,7 +2210,17 @@
   }
  },
  "Les Dépanneurs": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/les-depanneurs",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Les coéquipiers sont bloqués dans des cerceaux dispersés sur le terrain. Le dépanneur avance en posant un cerceau devant l'autre et en sautant dedans. Chaque coéquipier rejoint devient dépanneur à son tour. Qui sauvera toute son équipe en premier ?",
+   "age": "Tous âges",
+   "joueurs": "2 équipes de 5 à 10",
+   "materiel": "Un cerceau par joueur",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais tous âges"
+  }
  },
  "Les Fourmis Blessées": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/les-fourmis-blessees",
@@ -2016,7 +2236,17 @@
   }
  },
  "Les Frères Siamois": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/les-freres-siamois",
+  "info": {
+   "slug_famille": "jeux-cooperatifs",
+   "famille": "Jeux coopératifs",
+   "resume": "Les frères siamois avancent face à face, un rouleau d'essuie-tout coincé entre leurs ventres. Ils doivent faire un slalom aller et retour sans toucher le rouleau avec les mains et sans le faire tomber. Un défi de coordination à deux, très drôle à regarder.",
+   "age": "Tous âges",
+   "joueurs": "Par deux, en équipes",
+   "materiel": "Rouleaux d'essuie-tout ou ballons, Plots",
+   "duree": "15 à 25 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu coopératif tous âges"
+  }
  },
  "Les Glaçons à Fondre": {
   "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/les-glacons-a-fondre",
@@ -2071,7 +2301,17 @@
   }
  },
  "Les Maçons Du Cœur": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/les-macons-du-c-ur",
+  "info": {
+   "slug_famille": "jeux-cooperatifs",
+   "famille": "Jeux coopératifs",
+   "resume": "Une construction de modules de motricité doit déménager : les maçons la démontent, transportent les blocs un par un sur un tapis porté à plusieurs, puis la reconstruisent à l'identique à l'autre bout de la salle. Un défi coopératif où tout le monde porte, guide et construit.",
+   "age": "Tous âges",
+   "joueurs": "Tout le groupe",
+   "materiel": "Tapis, Modules de motricité",
+   "duree": "15 à 25 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu coopératif tous âges, en intérieur"
+  }
  },
  "Les Moutons dans la bergerie": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/les-moutons-dans-la-bergerie",
@@ -2256,7 +2496,17 @@
   }
  },
  "Les couples célèbres": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-connaissance/les-couples-celebres",
+  "info": {
+   "slug_famille": "jeux-de-connaissance",
+   "famille": "Jeux de connaissance",
+   "resume": "Chaque joueur a dans le dos le nom d'une moitié d'un duo célèbre : Blanche-Neige, Astérix, Tom ou Jerry. En posant des questions auxquelles on répond par oui ou non, il découvre qui il est, puis il part à la recherche de son partenaire. Un jeu de brise-glace qui fait circuler tout le groupe.",
+   "age": "Dès 8 ans",
+   "joueurs": "16 à 40 (nombre pair)",
+   "materiel": "Des étiquettes avec des noms de personnages, Du ruban adhésif",
+   "duree": "10 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de connaissance dès 8 ans"
+  }
  },
  "Les garde-fous": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-confiance/les-garde-fous",
@@ -2519,10 +2769,30 @@
   }
  },
  "On my knees": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-contact/on-my-knees",
+  "info": {
+   "slug_famille": "jeux-de-contact",
+   "famille": "Jeux de contact",
+   "resume": "Tous les joueurs se placent en cercle très serré, chacun face au dos du suivant. Chacun fait un quart de tour en même temps (tous dans le même sens). Au signal, tout le monde s'assoit doucement sur les genoux de la personne derrière. Si la pression est bien répartie, le cercle tient debout.",
+   "age": "Tous âges",
+   "joueurs": "10 à 25",
+   "materiel": "Aucun matériel : le jeu se lance tout de suite",
+   "duree": "10 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de contact tous âges, en intérieur, sans matériel"
+  }
  },
  "Ordre alphabétix": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/ordre-alphabetix",
+  "info": {
+   "slug_famille": "jeux-dynamiques",
+   "famille": "Jeux dynamiques",
+   "resume": "Les joueurs doivent se ranger en ligne par ordre alphabétique de leur prénom, en se questionnant pour trouver leur place. L'animateur propose ensuite d'autres critères : mois de naissance, matière préférée, livre préféré…",
+   "age": "Dès 8 ans",
+   "joueurs": "10 à 40",
+   "materiel": "Aucun",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu dynamique dès 8 ans, sans matériel"
+  }
  },
  "Pac-Man": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/pac-man",
@@ -2551,7 +2821,17 @@
   }
  },
  "Partons en voyage !": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-connaissance/partons-en-voyage",
+  "info": {
+   "slug_famille": "jeux-de-connaissance",
+   "famille": "Jeux de connaissance",
+   "resume": "L'animateur propose un voyage imaginaire. Chaque joueur propose un objet à emmener. L'animateur dit oui ou non selon une règle secrète (ex : j'accepte seulement les objets dont le nom commence par la même lettre que le prénom du joueur). Les joueurs doivent découvrir la règle.",
+   "age": "Dès 8 ans",
+   "joueurs": "3 à 30",
+   "materiel": "Aucun",
+   "duree": "10 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de connaissance dès 8 ans, en intérieur, sans matériel"
+  }
  },
  "Passage du gué": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-relais/passage-du-gue",
@@ -2710,7 +2990,17 @@
   }
  },
  "Poursuite circulaire": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/poursuite-circulaire",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Trois équipes se poursuivent en cercle : les chasseurs attrapent les perdrix, les perdrix attrapent les abeilles, les abeilles attrapent les chasseurs. Chacun chasse et fuit en même temps. Un joueur touché devient statue.",
+   "age": "Dès 6 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "Dossards",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite dès 6 ans"
+  }
  },
  "Poursuite de la lune et du soleil": {
   "lien": "https://animenpoche.fr/jeux/jeux-calmes/poursuite-de-la-lune-et-du-soleil",
@@ -2739,7 +3029,17 @@
   }
  },
  "Protège ton trésor": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/protege-ton-tresor",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Un trésor (quille ou objet) est posé dans un petit cercle. Un gardien le protège en se déplaçant dans ce cercle. Les joueurs extérieurs lancent la balle pour renverser le trésor sans entrer dans le cercle. Le gardien intercepte avec le corps. Celui qui renverse devient gardien.",
+   "age": "Dès 4 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "1 ballon, 1 cône",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 4 ans"
+  }
  },
  "Puissance 4": {
   "lien": "https://animenpoche.fr/jeux/jeux-cooperatifs/puissance-4",
@@ -2833,13 +3133,43 @@
   }
  },
  "Relais Coop (Variante)": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/relais-coop-variante",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Trois joueurs courent ensemble en tenant un cerceau, font le tour d'un plot et posent le cerceau autour d'un piquet à l'arrivée. Ils reviennent chercher les 3 suivants. Une nouvelle équipe fait de même avec un nouveau cerceau. Tous les cerceaux posés = fin de course.",
+   "age": "Tous âges",
+   "joueurs": "2 équipes",
+   "materiel": "2 équipes, 10 cerceaux, 2 plots",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais tous âges, en extérieur"
+  }
  },
  "Relais tunnel": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/relais-tunnel",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Les joueurs forment une file en se tenant épaule contre épaule, jambes légèrement écartées. Le premier passe le ballon entre ses jambes au suivant, qui le passe au suivant... jusqu'au dernier. Le dernier court à la tête de file et recommence. L'équipe qui revient à la formation initiale gagne.",
+   "age": "Dès 4 ans",
+   "joueurs": "2 équipes",
+   "materiel": "2 ballons",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais dès 4 ans"
+  }
  },
  "Relais-Cravate": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/relais-cravate",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Chaque équipe a un foulard et un piquet. Le premier joueur court, noue le foulard autour du piquet et revient. Le second court, dénoue le foulard et revient. Le troisième noue, etc. L'équipe qui a effectué tous les noeuds et dénouements le plus vite gagne.",
+   "age": "De la maternelle au CE1",
+   "joueurs": "2 équipes",
+   "materiel": "Piquets, Foulards",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais de 3 à 7 ans"
+  }
  },
  "Rimons ensemble !": {
   "lien": "https://animenpoche.fr/jeux/jeux-d-expression/rimons-ensemble",
@@ -2881,7 +3211,17 @@
   }
  },
  "Salade de fruits (Cerceaux)": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/salade-de-fruits-cerceaux",
+  "info": {
+   "slug_famille": "jeux-dynamiques",
+   "famille": "Jeux dynamiques",
+   "resume": "Chaque joueur est dans un cerceau et porte un nom de fruit : pomme, banane, fraise. Le meneur, sans cerceau, crie un fruit : tous les joueurs de ce fruit changent de cerceau, et le meneur essaie d'en prendre un. Au cri de « Salade de fruits ! », tout le monde change.",
+   "age": "Dès 4 ans",
+   "joueurs": "10 à 30",
+   "materiel": "Cerceaux (un de moins que de joueurs)",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu dynamique dès 4 ans"
+  }
  },
  "Sauter à la marelle": {
   "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/sauter-a-la-marelle",
@@ -2897,7 +3237,17 @@
   }
  },
  "Simon dit: fais ceci, fais cela !": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-calmes/jacques-a-dit",
+  "info": {
+   "slug_famille": "jeux-calmes",
+   "famille": "Jeux calmes",
+   "resume": "L'animateur donne des ordres très rapidement. Les joueurs n'obéissent QUE si l'ordre est précédé de Jacques a dit. Sans cette formule, obéir = éliminé. Le rythme s'accélère pour piéger. L'animateur fait parfois le geste sans la formule pour tromper les joueurs.",
+   "age": "De la maternelle au CE1",
+   "joueurs": "Tout le groupe",
+   "materiel": "Aucun",
+   "duree": "5 à 15 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu calme de 3 à 7 ans, sans matériel"
+  }
  },
  "Soccer en cercle": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/soccer-en-cercle",
@@ -2913,10 +3263,30 @@
   }
  },
  "Soccer sur table géant": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/soccer-sur-table-geant",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "Baby-foot humain. Les joueurs sont alignés en rangées fixes (gardien, défenseurs, milieux, attaquants). Ils ne peuvent se déplacer que latéralement sur leur ligne. Un ballon circule au sol entre les lignes. Marquer un but dans les cages adverses = point. On ne peut frapper qu'avec les pieds.",
+   "age": "Dès 6 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "1 ballon, Buts",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 6 ans"
+  }
  },
  "Sorciers et chats": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/sorciers-et-chats",
+  "info": {
+   "slug_famille": "jeux-de-poursuite",
+   "famille": "Jeux de poursuite",
+   "resume": "Les sorciers touchent les joueurs libres pour les transformer en chats. Les chats ne peuvent que miauler et marcher à quatre pattes. Peut-être libérés si une sorcière (animateur) les touche. Les sorciers gagnent quand tous sont chats.",
+   "age": "Dès 4 ans",
+   "joueurs": "Grand groupe",
+   "materiel": "Aucun",
+   "duree": "10 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de poursuite dès 4 ans, sans matériel"
+  }
  },
  "Spaghetti, sauce tomate": {
   "lien": "https://animenpoche.fr/jeux/jeux-dynamiques/spaghetti-sauce-tomate",
@@ -2984,7 +3354,17 @@
   }
  },
  "Tague canon": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/tague-canon",
+  "info": {
+   "slug_famille": "jeux-de-ballon",
+   "famille": "Jeux de ballon",
+   "resume": "La tague lance le ballon, le boulet, au loin. Tous les joueurs partent le chercher. Celui qui l'attrape doit le ramener au refuge pendant que la tague essaie de toucher les joueurs hors du refuge. Un jeu de course et de stratégie autour d'un ballon.",
+   "age": "Dès 6 ans",
+   "joueurs": "10 à 25",
+   "materiel": "1 ballon",
+   "duree": "20 à 30 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de ballon dès 6 ans, en extérieur"
+  }
  },
  "Tague glacée": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-poursuite/tague-glacee",
@@ -3169,7 +3549,17 @@
   }
  },
  "ZIG ZAG Challenge": {
-  "lien": "https://animenpoche.fr/videos"
+  "lien": "https://animenpoche.fr/jeux/jeux-de-relais/zig-zag-challenge",
+  "info": {
+   "slug_famille": "jeux-de-relais",
+   "famille": "Jeux de relais",
+   "resume": "Les joueurs sont alignés en file. Le premier slalome en zigzag entre ses coéquipiers assis ou debout, puis passe un objet vers l'arrière de main en main ou en zigzag. L'objet doit atteindre le dernier. Puis le dernier redevient premier. L'équipe qui a avancé le plus vite gagne.",
+   "age": "Tous âges",
+   "joueurs": "2 équipes",
+   "materiel": "2 équipes, 1 coupelle, 2 cerceaux",
+   "duree": "15 à 20 min (durée indicative), à ajuster selon l'énergie du groupe",
+   "profil": "Jeu de relais tous âges, en extérieur"
+  }
  },
  "Ziggy Ziggy": {
   "lien": "https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy",
