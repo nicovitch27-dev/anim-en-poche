@@ -16,22 +16,24 @@ def _verif(r, etape):
     return d
 
 
-def _ig_conteneur(g, meta, config, **extra):
+def _ig_conteneur(g, meta, config, url_couverture=None, **extra):
+    # couverture = miniature illustrée du jeu si elle existe, sinon l'image à 2 s
+    couv = {"cover_url": url_couverture} if url_couverture else {"thumb_offset": str(config["seconde_couverture"] * 1000)}
     return _verif(requests.post(f"{g}/{config['ig_user_id']}/media", headers=_h(), data={
         "media_type": "REELS", "share_to_feed": "true",
         "caption": meta["description"],
-        "thumb_offset": str(config["seconde_couverture"] * 1000),  # couverture = image à 2 s
+        **couv,
         **extra,
     }, timeout=60), "création conteneur IG")
 
 
-def instagram(video, meta, config, url_publique=None):
+def instagram(video, meta, config, url_publique=None, url_couverture=None):
     g = f"https://graph.facebook.com/{config['graph_version']}"
     if url_publique:
         # Méthode classique : Instagram télécharge lui-même la vidéo publique sur GitHub
-        c = _ig_conteneur(g, meta, config, video_url=url_publique)
+        c = _ig_conteneur(g, meta, config, url_couverture, video_url=url_publique)
     else:
-        c = _ig_conteneur(g, meta, config, upload_type="resumable")
+        c = _ig_conteneur(g, meta, config, url_couverture, upload_type="resumable")
         envoi = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{config['graph_version']}/{c['id']}"
         contenu = open(video, "rb").read()
         _verif(requests.post(envoi, headers={

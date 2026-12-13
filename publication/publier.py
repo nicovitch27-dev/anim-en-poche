@@ -124,6 +124,53 @@ def miniature_youtube(titre, video, dest):
         return couverture(video, dest)
 
 
+# ---------- miniature illustrée propre à chaque jeu (publication/miniatures/<dossier>.jpg) ----------
+
+MINIATURES = ICI / "miniatures"
+SECONDES_FIN = 1  # durée de l'image de fin : courte, pour ne pas faire décrocher avant la fin
+
+
+def miniature_jeu(dossier):
+    """Miniature verticale 1080x1920 du jeu (scène Gemini + titre), ou None si elle n'est pas encore faite."""
+    f = MINIATURES / f"{dossier}.jpg"
+    return f if f.exists() else None
+
+
+def url_miniature(dossier):
+    return f"https://raw.githubusercontent.com/{CONFIG['depot']}/main/publication/miniatures/{quote(dossier)}.jpg"
+
+
+def ajouter_image_de_fin(video, image, dest):
+    """Ajoute la miniature en image fixe à la fin de la vidéo verticale (même taille, même cadence, son muet).
+    En cas d'échec, renvoie la vidéo d'origine : la publication ne doit jamais bloquer pour ça."""
+    try:
+        info = subprocess.run(
+            ["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate,sample_rate",
+             "-of", "json", str(video)], check=True, capture_output=True, text=True).stdout
+        flux = json.loads(info)["streams"]
+        v = next(x for x in flux if x["codec_type"] == "video")
+        a = next((x for x in flux if x["codec_type"] == "audio"), None)
+        w, h, fps = v["width"], v["height"], v["r_frame_rate"]
+        image_v = (f"[1:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,"
+                   f"fps={fps},format=yuv420p[fin];[0:v]setsar=1,format=yuv420p[deb]")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(video),
+               "-loop", "1", "-t", str(SECONDES_FIN), "-i", str(image)]
+        if a:
+            sr = a.get("sample_rate", "44100")
+            cmd += ["-f", "lavfi", "-t", str(SECONDES_FIN), "-i", f"anullsrc=channel_layout=stereo:sample_rate={sr}",
+                    "-filter_complex", f"{image_v};[0:a]aformat=sample_rates={sr}:channel_layouts=stereo[a0];"
+                    "[deb][a0][fin][2:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+                    "-c:a", "aac", "-b:a", "160k"]
+        else:
+            cmd += ["-filter_complex", f"{image_v};[deb][fin]concat=n=2:v=1:a=0[v]", "-map", "[v]"]
+        cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-movflags", "+faststart", str(dest)]
+        subprocess.run(cmd, check=True)
+        return dest
+    except Exception:
+        traceback.print_exc()
+        return video
+
+
 def duree(video):
     out = subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
@@ -278,6 +325,7 @@ def main():
     for nom, t in meta_.get("reseaux", {}).items():
         print(f"\n----- {nom} -----\nTitre : {t['titre']}\n{t['description']}")
     if args.essai:
+        print(f"\nMiniature illustrée : {miniature_jeu(choix['dossier']) or 'aucune (image à 2 s)'}")
         print("\nMode essai : rien n'est publié.")
         return 0
 
@@ -292,11 +340,22 @@ def main():
         if "youtube" in choix:
             horiz = telecharger(choix["youtube"]["chemin"], tmp / "horizontal.mp4")
             miniature_youtube(choix["titre"], horiz, tmp / "couverture_169.jpg")
+        mini = miniature_jeu(choix["dossier"])
+        url_video_v = url_brute(choix["tiktok"]["chemin"]) if "tiktok" in choix else None
         if "tiktok" in choix:
             vert = telecharger(choix["tiktok"]["chemin"], tmp / "vertical.mp4")
             couverture(vert, tmp / "couverture_916.jpg")
+            if mini:
+                # miniature illustrée : couverture partout + 1 s d'image de fin sur la vidéo verticale
+                (tmp / "couverture_916.jpg").write_bytes(mini.read_bytes())
+                fini = ajouter_image_de_fin(vert, mini, tmp / "vertical_fin.mp4")
+                if fini != vert:
+                    vert = fini
+                    url_video_v = None  # vidéo modifiée : Instagram la reçoit en envoi direct, pas par l'adresse GitHub
+        print(f"Miniature illustrée : {'oui' if mini else 'non (image à 2 s)'}")
         cov_h = tmp / "couverture_169.jpg" if horiz else None
         cov_v = tmp / "couverture_916.jpg" if vert else None
+        url_cov = url_miniature(choix["dossier"]) if mini else None
 
         def lancer(nom, actif, fn, *a):
             if not actif:
@@ -322,13 +381,13 @@ def main():
             except Exception as e:
                 traceback.print_exc()
                 resultats["youtube"]["note"] = f"{resultats['youtube'].get('note', '')} (playlist refusée : {str(e)[:120]})".strip()
-        lancer("youtube_short", pl["youtube_short"], youtube.publier, vert, None, pour(meta_, "youtube_short"), CONFIG)
+        lancer("youtube_short", pl["youtube_short"], youtube.publier, vert, cov_v if mini else None, pour(meta_, "youtube_short"), CONFIG)
         lancer("tiktok", pl["tiktok"], tiktok.publier, vert, pour(meta_, "tiktok"))
         lancer("instagram", pl["instagram"], meta.instagram, vert, pour(meta_, "instagram"), CONFIG,
-               url_brute(choix["tiktok"]["chemin"]) if vert else None)
+               url_video_v, url_cov)
         lancer("facebook", pl["facebook"], meta.facebook, vert, cov_v, duree(vert) if vert else 0, pour(meta_, "facebook"), CONFIG)
         lancer("pinterest", pl["pinterest"], pinterest.publier, vert, pour(meta_, "pinterest"), CONFIG,
-               url_brute(choix["tiktok"]["chemin"]) if vert else None)
+               url_brute(choix["tiktok"]["chemin"]) if vert else None, url_cov)
 
     reussites = [k for k, v in resultats.items() if v["ok"]]
     deja = choix["dossier"] in reg["publiees"]
