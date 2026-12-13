@@ -4382,6 +4382,40 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0046-poursuite-de-la-lune-et-du-soleil/Poursuite%20de%20la%20lune%20et%20du%20soleil%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `Poursuite de la lune et du soleil : jeu pour enfants, les règles en 1 minute`\n4. **Lien** : `https://animenpoche.fr/videos`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPoursuite de la lune et du soleil : la règle du jeu en vidéo, prête à animer avec ton groupe en accueil de loisirs, en périscolaire, à l'école ou en colo. 📌 Enregistre-la pour ta prochaine animation !\n📄 Fiche complète gratuite, avec variantes et conseils d'animateur : https://animenpoche.fr/videos\n\n🎲 Plus de 1 600 jeux, des outils pour diriger un ACM et tout sur le BAFA / BAFD, gratuitement sur https://animenpoche.fr\n\n#centredeloisirs #animateur #BAFA #ACM #jeuxenfants #colo #periscolaire\n```"
         }
       }
+    },
+    "0047-la-rencontre-des-couleurs": {
+      "date": "2026-12-13",
+      "creneau": 12,
+      "titre": "La rencontre des couleurs",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "Rq2_xbxzzp0",
+          "lien": "https://youtu.be/Rq2_xbxzzp0"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7718742015554652182",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu calme à tester avec ton groupe 👇\n« La rencontre des couleurs » : jeu calme pour enfants, tous âges.\nChaque joueur porte un foulard de couleur. Musique libre. Quand elle s'arrête, les joueurs doivent se regrouper selon leur couleur de foulard. Les groupes de couleurs identiques posent leurs foulards côte à côte au sol…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcalmes #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18151926769608758",
+          "lien": "https://www.instagram.com/reel/Dg4u7NDC4YD/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1803834370683762",
+          "lien": "https://www.facebook.com/reel/1803834370683762",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0047-la-rencontre-des-couleurs/La%20rencontre%20des%20couleurs%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `La rencontre des couleurs : jeu calme pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-calmes/la-rencontre-des-couleurs`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa rencontre des couleurs, jeu calme pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur porte un foulard de couleur. Musique libre. Quand elle s'arrête, les joueurs doivent se regrouper selon leur couleur de foulard. Les groupes de couleurs identiques posent leurs foulards côte à côte au sol pour former un grand tapis coloré. Score selon la rapidité de constitution. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
+        }
+      }
     }
   },
   "carrousels": {
