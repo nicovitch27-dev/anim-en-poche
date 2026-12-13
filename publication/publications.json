@@ -4416,6 +4416,40 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0047-la-rencontre-des-couleurs/La%20rencontre%20des%20couleurs%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `La rencontre des couleurs : jeu calme pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-calmes/la-rencontre-des-couleurs`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa rencontre des couleurs, jeu calme pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur porte un foulard de couleur. Musique libre. Quand elle s'arrête, les joueurs doivent se regrouper selon leur couleur de foulard. Les groupes de couleurs identiques posent leurs foulards côte à côte au sol pour former un grand tapis coloré. Score selon la rapidité de constitution. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
         }
       }
+    },
+    "0048-relais-aventure": {
+      "date": "2026-12-13",
+      "creneau": 18,
+      "titre": "Relais Aventure",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "j9LvxXxmnyk",
+          "lien": "https://youtu.be/j9LvxXxmnyk"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7718834819882403862",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« Relais Aventure » : jeu de relais pour enfants, tous âges.\nCourse en relais. Chaque joueur doit sauter par-dessus une rivière (deux lignes parallèles), puis faire passer un cerceau par-dessus son corps (de la tête aux pieds en l'inclinant), et revenir. Il passe ensuite le…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17876276493644738",
+          "lien": "https://www.instagram.com/reel/Dg5YIi7y5oO/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1143520261808080",
+          "lien": "https://www.facebook.com/reel/1143520261808080",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0048-relais-aventure/Relais%20Aventure%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `Relais Aventure : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/relais-aventure`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nRelais Aventure, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Course en relais. Chaque joueur doit sauter par-dessus une rivière (deux lignes parallèles), puis faire passer un cerceau par-dessus son corps (de la tête aux pieds en l'inclinant), et revenir. Il passe ensuite le relais au suivant. L'équipe complète la plus rapide gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
