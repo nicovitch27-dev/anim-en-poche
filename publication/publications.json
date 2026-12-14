@@ -4469,8 +4469,9 @@
           "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« La Balle Vivante » : jeu de relais pour enfants, tous âges.\nLa balle avance plot après plot grâce à toute l'équipe : le premier joueur la pose sur le premier plot, le deuxième slalome, la reprend et la pose sur le deuxième plot, et ainsi de suite jusqu'au cerceau d'arrivée. Un…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
         },
         "instagram": {
-          "ok": false,
-          "erreur": "envoi IG : {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': '{\"success\":false,\"error\":{\"message\":\"unknown error\"}}'}}"
+          "ok": true,
+          "id": "18118848863609755",
+          "lien": "https://www.instagram.com/reel/Dg8LIXFhiLE/"
         },
         "facebook": {
           "ok": true,
