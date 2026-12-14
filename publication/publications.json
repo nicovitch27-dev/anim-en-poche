@@ -4484,6 +4484,40 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0049-la-balle-vivante/La%20Balle%20Vivante%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0049-la-balle-vivante.jpg\n3. **Titre** : `La Balle Vivante : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/la-balle-vivante`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Balle Vivante, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. La balle avance plot après plot grâce à toute l'équipe : le premier joueur la pose sur le premier plot, le deuxième slalome, la reprend et la pose sur le deuxième plot, et ainsi de suite jusqu'au cerceau d'arrivée. Un relais où chacun fait avancer le travail des autres. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0051-lancer-d-avion": {
+      "date": "2026-12-14",
+      "creneau": 18,
+      "titre": "Lancer D'avion",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "13WwtVzOXbM",
+          "lien": "https://youtu.be/13WwtVzOXbM",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719205999412414486",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu calme à tester avec ton groupe 👇\n« Lancer D'avion » : jeu calme pour enfants, tous âges.\nChaque joueur fabrique un avion en papier. Des zones de couleurs concentriques sont tracées au sol (valeur : centre = 10 pts, extérieur = 1 pt). Les joueurs se placent à une ligne de lancer et envoient leur avion.…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcalmes #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": false,
+          "erreur": "envoi IG : {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': '{\"success\":false,\"error\":{\"message\":\"unknown error\"}}'}}"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2415580732519106",
+          "lien": "https://www.facebook.com/reel/2415580732519106",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0051-lancer-d-avion/Lancer%20D%27avion%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0051-lancer-d-avion.jpg\n3. **Titre** : `Lancer D'avion : jeu calme pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-calmes/lancer-d-avion`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLancer D'avion, jeu calme pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur fabrique un avion en papier. Des zones de couleurs concentriques sont tracées au sol (valeur : centre = 10 pts, extérieur = 1 pt). Les joueurs se placent à une ligne de lancer et envoient leur avion. Score selon la zone d'atterrissage. 3 lancers chacun. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
