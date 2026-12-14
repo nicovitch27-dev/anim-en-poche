@@ -4450,6 +4450,40 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0048-relais-aventure/Relais%20Aventure%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n3. **Titre** : `Relais Aventure : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/relais-aventure`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nRelais Aventure, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Course en relais. Chaque joueur doit sauter par-dessus une rivière (deux lignes parallèles), puis faire passer un cerceau par-dessus son corps (de la tête aux pieds en l'inclinant), et revenir. Il passe ensuite le relais au suivant. L'équipe complète la plus rapide gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0049-la-balle-vivante": {
+      "date": "2026-12-14",
+      "creneau": 12,
+      "titre": "La Balle Vivante",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "xNJSH-AuIdA",
+          "lien": "https://youtu.be/xNJSH-AuIdA",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719113337610586134",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« La Balle Vivante » : jeu de relais pour enfants, tous âges.\nLa balle avance plot après plot grâce à toute l'équipe : le premier joueur la pose sur le premier plot, le deuxième slalome, la reprend et la pose sur le deuxième plot, et ainsi de suite jusqu'au cerceau d'arrivée. Un…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": false,
+          "erreur": "envoi IG : {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': '{\"success\":false,\"error\":{\"message\":\"unknown error\"}}'}}"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1189597743456266",
+          "lien": "https://www.facebook.com/reel/1189597743456266",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0049-la-balle-vivante/La%20Balle%20Vivante%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0049-la-balle-vivante.jpg\n3. **Titre** : `La Balle Vivante : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/la-balle-vivante`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Balle Vivante, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. La balle avance plot après plot grâce à toute l'équipe : le premier joueur la pose sur le premier plot, le deuxième slalome, la reprend et la pose sur le deuxième plot, et ainsi de suite jusqu'au cerceau d'arrivée. Un relais où chacun fait avancer le travail des autres. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -4535,6 +4569,12 @@
       "date": "2026-12-12",
       "titre": "8 bricolages d'Égypte et d'Antiquité faciles 🐫",
       "id": "p_inbox_url~v2.7718372653312411670",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "noel-2": {
+      "date": "2026-12-14",
+      "titre": "8 autres bricolages de Noël 🎄",
+      "id": "p_inbox_url~v2.7719114876282931222",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
