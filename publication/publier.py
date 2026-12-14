@@ -351,7 +351,8 @@ def main():
                 fini = ajouter_image_de_fin(vert, mini, tmp / "vertical_fin.mp4")
                 if fini != vert:
                     vert = fini
-                    url_video_v = None  # vidéo modifiée : Instagram la reçoit en envoi direct, pas par l'adresse GitHub
+                    # Instagram garde la vidéo d'origine par son adresse GitHub : l'envoi direct de la vidéo
+                    # modifiée est refusé (ProcessingFailedError, 14/12/2026). La couverture illustrée reste.
         print(f"Miniature illustrée : {'oui' if mini else 'non (image à 2 s)'}")
         cov_h = tmp / "couverture_169.jpg" if horiz else None
         cov_v = tmp / "couverture_916.jpg" if vert else None
