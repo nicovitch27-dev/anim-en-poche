@@ -4520,6 +4520,41 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0051-lancer-d-avion/Lancer%20D%27avion%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0051-lancer-d-avion.jpg\n3. **Titre** : `Lancer D'avion : jeu calme pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-calmes/lancer-d-avion`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLancer D'avion, jeu calme pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur fabrique un avion en papier. Des zones de couleurs concentriques sont tracées au sol (valeur : centre = 10 pts, extérieur = 1 pt). Les joueurs se placent à une ligne de lancer et envoient leur avion. Score selon la zone d'atterrissage. 3 lancers chacun. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0052-le-chat-couleur": {
+      "date": "2026-12-15",
+      "creneau": 12,
+      "titre": "Le Chat Couleur",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "HUGHMKwIzl0",
+          "lien": "https://youtu.be/HUGHMKwIzl0",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719484322969126934",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« Le Chat Couleur » : jeu de poursuite pour enfants, tous âges.\nUn chat poursuit les autres. Mais des zones de couleurs (cerceaux colorés, tapis, zones marquées au sol) sont définies. L'animateur crie régulièrement une couleur. Les joueurs doivent rejoindre la zone de cette couleur…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18091133600317552",
+          "lien": "https://www.instagram.com/reel/Dg94kmTgol-/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "3103348320057730",
+          "lien": "https://www.facebook.com/reel/3103348320057730",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0052-le-chat-couleur/Le%20Chat%20Couleur%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0052-le-chat-couleur.jpg\n3. **Titre** : `Le Chat Couleur : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/le-chat-couleur`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Chat Couleur, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un chat poursuit les autres. Mais des zones de couleurs (cerceaux colorés, tapis, zones marquées au sol) sont définies. L'animateur crie régulièrement une couleur. Les joueurs doivent rejoindre la zone de cette couleur avant d'être touchés. En dehors d'une zone, ils peuvent être tagués. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
+        }
+      }
     }
   },
   "carrousels": {
