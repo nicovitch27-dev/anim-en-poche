@@ -38,6 +38,15 @@ def jeton():
     raise RuntimeError(f"jeton TikTok refusé : {erreur}")
 
 
+def etat(h, pid):
+    """État d'un envoi. TikTok répond parfois vide : la vidéo est déjà partie, on redemande au tour suivant."""
+    try:
+        return requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": pid}, timeout=30).json()
+    except (requests.RequestException, ValueError) as e:
+        print(f"État TikTok illisible ({e.__class__.__name__}), nouvel essai")
+        return {}
+
+
 def publier(video, meta):
     tok, jeton_change = jeton()
     taille = os.path.getsize(video)
@@ -56,14 +65,14 @@ def publier(video, meta):
     statut = "?"
     for _ in range(30):
         time.sleep(10)
-        s = requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": pid}, timeout=30).json()
+        s = etat(h, pid)
         statut = s.get("data", {}).get("status", "?")
         if statut in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
             break
         if statut == "FAILED":
             raise RuntimeError(f"TikTok a refusé la vidéo : {s.get('data', {}).get('fail_reason')}")
-    res = {"id": pid, "note": "(brouillon envoyé dans l'appli)" if statut == "SEND_TO_USER_INBOX" else f"(statut {statut})"}
-    a_faire = [f"📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\n{meta['description']}\n```"]
+    res = {"id": pid, "note": "(brouillon envoyé dans l'appli)" if statut == "SEND_TO_USER_INBOX" else f"(vidéo reçue par TikTok, brouillon pas encore confirmé : {statut})"}
+    a_faire = [f"📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\n{meta['description']}\n```"]
     if jeton_change:
         a_faire.append("⚠️ TikTok a renvoyé un nouveau jeton : relance `outils/envoyer_secrets.py` sur le Mac.")
     res["a_faire"] = "\n".join(a_faire)
@@ -86,7 +95,7 @@ def publier_photos(urls, titre, description):
     statut = "?"
     for _ in range(30):
         time.sleep(10)
-        s = requests.post(f"{API}/post/publish/status/fetch/", headers=h, json={"publish_id": pid}, timeout=30).json()
+        s = etat(h, pid)
         statut = s.get("data", {}).get("status", "?")
         if statut in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
             break
