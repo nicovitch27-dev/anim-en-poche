@@ -4555,6 +4555,41 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0052-le-chat-couleur/Le%20Chat%20Couleur%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0052-le-chat-couleur.jpg\n3. **Titre** : `Le Chat Couleur : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/le-chat-couleur`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Chat Couleur, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un chat poursuit les autres. Mais des zones de couleurs (cerceaux colorés, tapis, zones marquées au sol) sont définies. L'animateur crie régulièrement une couleur. Les joueurs doivent rejoindre la zone de cette couleur avant d'être touchés. En dehors d'une zone, ils peuvent être tagués. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
         }
       }
+    },
+    "0053-pac-man": {
+      "date": "2026-12-15",
+      "creneau": 18,
+      "titre": "Pac-Man",
+      "resultats": {
+        "youtube_short": {
+          "ok": true,
+          "id": "FHR9HA50y5g",
+          "lien": "https://youtu.be/FHR9HA50y5g",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719577045147404310",
+          "note": "(statut PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → notification « brouillon » → colle la légende puis Publier :\n```\nUn jeu de poursuite pour les enfants à partir de 7 ans 👇\n« Pac-Man » : jeu de poursuite pour enfants, dès 7 ans.\nInspiré du jeu vidéo, ce jeu de poursuite se joue uniquement sur les lignes d'un terrain : les Pac-Man fuient, les fantômes les chassent, et personne n'a le droit de quitter les lignes. Un jeu rapide qui oblige à…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18159323662520866",
+          "lien": "https://www.instagram.com/reel/Dg-hvTuAqzO/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2688733698241829",
+          "lien": "https://www.facebook.com/reel/2688733698241829",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0053-pac-man/Pac-Man%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0053-pac-man.jpg\n3. **Titre** : `Pac-Man : jeu de poursuite pour enfants (dès 7 ans), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/pac-man`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPac-Man, jeu de poursuite pour enfants, dès 7 ans : la règle du jeu expliquée en vidéo. Inspiré du jeu vidéo, ce jeu de poursuite se joue uniquement sur les lignes d'un terrain : les Pac-Man fuient, les fantômes les chassent, et personne n'a le droit de quitter les lignes. Un jeu rapide qui oblige à réfléchir à ses trajets. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
