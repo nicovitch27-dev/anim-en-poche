@@ -4631,6 +4631,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0054-le-snake/Le%20Snake%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0054-le-snake.jpg\n3. **Titre** : `Le Snake : jeu dynamique pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-dynamiques/le-snake`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Snake, jeu dynamique pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un snake (serpent) grandit : la tête court et touche des joueurs statiques (statues). Chaque joueur touché s'accroche aux épaules du précédent. Le snake doit avancer en coordination. Plus il est long, plus il est difficile à manoeuvrer. Le snake gagne quand tous les joueurs sont rattachés. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0059-joyau-du-dragon": {
+      "date": "2026-12-16",
+      "creneau": 18,
+      "titre": "Joyau Du Dragon",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "Rn7F5VA5nTY",
+          "lien": "https://youtu.be/Rn7F5VA5nTY",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "UO-E2VP8_vU",
+          "lien": "https://youtu.be/UO-E2VP8_vU",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719948294516000790",
+          "note": "(vidéo reçue par TikTok, brouillon pas encore confirmé : PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« Joyau Du Dragon » : jeu de poursuite pour enfants, tous âges.\nUn dragon (joueur désigné) protège son joyau (objet posé dans un cercle). Les autres joueurs tentent de s'approcher discrètement du joyau et de le saisir sans être touchés par le dragon. Le dragon tourne le dos…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18103141778390585",
+          "lien": "https://www.instagram.com/reel/DhBGnGNs6KD/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1135672216130033",
+          "lien": "https://www.facebook.com/reel/1135672216130033",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0059-joyau-du-dragon/Joyau%20Du%20Dragon%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0059-joyau-du-dragon.jpg\n3. **Titre** : `Joyau Du Dragon : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/joyau-du-dragon`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nJoyau Du Dragon, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un dragon (joueur désigné) protège son joyau (objet posé dans un cercle). Les autres joueurs tentent de s'approcher discrètement du joyau et de le saisir sans être touchés par le dragon. Le dragon tourne le dos régulièrement. Celui qui capture le joyau devient le dragon. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
