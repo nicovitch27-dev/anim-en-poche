@@ -4590,6 +4590,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0053-pac-man/Pac-Man%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0053-pac-man.jpg\n3. **Titre** : `Pac-Man : jeu de poursuite pour enfants (dès 7 ans), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/pac-man`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPac-Man, jeu de poursuite pour enfants, dès 7 ans : la règle du jeu expliquée en vidéo. Inspiré du jeu vidéo, ce jeu de poursuite se joue uniquement sur les lignes d'un terrain : les Pac-Man fuient, les fantômes les chassent, et personne n'a le droit de quitter les lignes. Un jeu rapide qui oblige à réfléchir à ses trajets. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0054-le-snake": {
+      "date": "2026-12-16",
+      "creneau": 12,
+      "titre": "Le Snake",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "VvaA6TRMbcw",
+          "lien": "https://youtu.be/VvaA6TRMbcw",
+          "note": "(miniature ok) (playlist « Jeux dynamiques pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "SFh92SHK97g",
+          "lien": "https://youtu.be/SFh92SHK97g",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_file~v2.7719855617694943254",
+          "note": "(vidéo reçue par TikTok, brouillon pas encore confirmé : PROCESSING_UPLOAD)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu dynamique à tester avec ton groupe 👇\n« Le Snake » : jeu dynamique pour enfants, tous âges.\nUn snake (serpent) grandit : la tête court et touche des joueurs statiques (statues). Chaque joueur touché s'accroche aux épaules du précédent. Le snake doit avancer en coordination. Plus il est long, plus il est…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdynamiques #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17985262092068808",
+          "lien": "https://www.instagram.com/reel/DhAdch3BFoe/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1680147230154355",
+          "lien": "https://www.facebook.com/reel/1680147230154355",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0054-le-snake/Le%20Snake%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0054-le-snake.jpg\n3. **Titre** : `Le Snake : jeu dynamique pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-dynamiques/le-snake`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Snake, jeu dynamique pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un snake (serpent) grandit : la tête court et touche des joueurs statiques (statues). Chaque joueur touché s'accroche aux épaules du précédent. Le snake doit avancer en coordination. Plus il est long, plus il est difficile à manoeuvrer. Le snake gagne quand tous les joueurs sont rattachés. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
