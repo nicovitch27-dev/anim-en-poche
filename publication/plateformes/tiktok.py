@@ -61,12 +61,14 @@ def publier(video, meta):
         u = requests.put(url, data=f, timeout=900, headers={
             "Content-Type": "video/mp4", "Content-Length": str(taille),
             "Content-Range": f"bytes 0-{taille - 1}/{taille}"})
+    print(f"TikTok : fichier de {taille} octets envoyé, réponse HTTP {u.status_code} {u.headers.get('Range', '')} {u.text[:200]}")
     u.raise_for_status()
     statut = "?"
     for _ in range(30):
         time.sleep(10)
         s = etat(h, pid)
         statut = s.get("data", {}).get("status", "?")
+        print(f"TikTok état : {s.get('data')}")
         if statut in ("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
             break
         if statut == "FAILED":
