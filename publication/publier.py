@@ -24,7 +24,7 @@ import requests
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI))
 from plateformes import discord, meta, pinterest, tiktok, youtube  # noqa: E402
-from miniature import generer_miniature  # noqa: E402
+from miniature import generer_miniature, horizontale  # noqa: E402
 from textes import textes  # noqa: E402
 
 CONFIG = json.loads((ICI / "config.json").read_text())
@@ -134,6 +134,24 @@ def miniature_jeu(dossier):
     """Miniature verticale 1080x1920 du jeu (scène Gemini + titre), ou None si elle n'est pas encore faite."""
     f = MINIATURES / f"{dossier}.jpg"
     return f if f.exists() else None
+
+
+MINIATURES_169 = ICI / "miniatures_169"
+
+
+def miniature_169(dossier):
+    """Miniature horizontale 1280x720 du jeu (faite sur l'ordinateur depuis la scène Gemini), ou None."""
+    f = MINIATURES_169 / f"{dossier}.jpg"
+    return f if f.exists() else None
+
+
+def video_horizontale(vert, image_fin, dest):
+    """Version 1920x1080 de la vidéo verticale (verticale centrée sur fond flouté), ou None en cas d'échec."""
+    try:
+        return horizontale.video_169(vert, dest, image_fin)
+    except Exception:
+        traceback.print_exc()
+        return None
 
 
 def url_miniature(dossier):
@@ -326,6 +344,8 @@ def main():
         print(f"\n----- {nom} -----\nTitre : {t['titre']}\n{t['description']}")
     if args.essai:
         print(f"\nMiniature illustrée : {miniature_jeu(choix['dossier']) or 'aucune (image à 2 s)'}")
+        print(f"Vidéo YouTube : {'fichier horizontal' if 'youtube' in choix else 'fabriquée depuis la verticale (fond flouté)'}"
+              f", miniature horizontale : {miniature_169(choix['dossier']) or 'fond + nom du jeu'}")
         print("\nMode essai : rien n'est publié.")
         return 0
 
@@ -337,9 +357,9 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         horiz = vert = None
+        mini169 = miniature_169(choix["dossier"])
         if "youtube" in choix:
             horiz = telecharger(choix["youtube"]["chemin"], tmp / "horizontal.mp4")
-            miniature_youtube(choix["titre"], horiz, tmp / "couverture_169.jpg")
         mini = miniature_jeu(choix["dossier"])
         url_video_v = url_brute(choix["tiktok"]["chemin"]) if "tiktok" in choix else None
         if "tiktok" in choix:
@@ -353,6 +373,14 @@ def main():
                     vert = fini
                     # Instagram garde la vidéo d'origine par son adresse GitHub : l'envoi direct de la vidéo
                     # modifiée est refusé (ProcessingFailedError, 14/12/2026). La couverture illustrée reste.
+            if horiz is None and pl.get("youtube"):
+                # vidéo tournée en vertical seulement : version 16:9 sur fond flouté pour YouTube classique
+                horiz = video_horizontale(tmp / "vertical.mp4", mini169, tmp / "horizontal.mp4")
+        if horiz:
+            if mini169:
+                (tmp / "couverture_169.jpg").write_bytes(mini169.read_bytes())
+            else:
+                miniature_youtube(choix["titre"], horiz, tmp / "couverture_169.jpg")
         print(f"Miniature illustrée : {'oui' if mini else 'non (image à 2 s)'}")
         cov_h = tmp / "couverture_169.jpg" if horiz else None
         cov_v = tmp / "couverture_916.jpg" if vert else None
@@ -372,7 +400,7 @@ def main():
 
         if horiz is None and pl.get("youtube"):
             # Beaucoup de dossiers n'ont que la version verticale : on publie le Short seul, sans erreur.
-            print("ℹ️ youtube : pas de version horizontale pour cette vidéo, seul le Short est publié.")
+            print("ℹ️ youtube : version horizontale impossible à fabriquer, seul le Short est publié.")
             pl["youtube"] = False
         lancer("youtube", pl["youtube"], youtube.publier, horiz, cov_h, pour(meta_, "youtube"), CONFIG)
         if resultats.get("youtube", {}).get("ok"):
