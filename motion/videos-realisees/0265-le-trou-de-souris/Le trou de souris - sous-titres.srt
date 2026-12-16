@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:01,960
+Le trou de souris : file dans le couloir,
+
+2
+00:00:01,980 --> 00:00:04,200
+touche le gruyère, et ressors sans te faire manger !
+
+3
+00:00:04,863 --> 00:00:06,383
+Le but du jeu : toucher le gruyère,
+
+4
+00:00:06,403 --> 00:00:08,643
+au milieu du couloir, sans être touché par le chat !
+
+5
+00:00:10,138 --> 00:00:12,318
+Il faut des plots, et quinze joueurs ou plus,
+
+6
+00:00:12,338 --> 00:00:13,638
+dehors, dès six ans.
+
+7
+00:00:14,624 --> 00:00:16,264
+On trace un couloir d'un mètre de large :
+
+8
+00:00:16,284 --> 00:00:17,744
+c'est le trou de souris.
+
+9
+00:00:17,884 --> 00:00:19,604
+À chaque bout, une porte de plots.
+
+10
+00:00:20,224 --> 00:00:21,004
+Au milieu du couloir,
+
+11
+00:00:21,024 --> 00:00:22,584
+on pose un plot : c'est le gruyère.
+
+12
+00:00:23,286 --> 00:00:24,706
+Un joueur est le chat.
+
+13
+00:00:24,786 --> 00:00:27,026
+Il chasse uniquement à l'intérieur du couloir.
+
+14
+00:00:27,606 --> 00:00:29,186
+Les souris entrent par une porte,
+
+15
+00:00:29,206 --> 00:00:30,646
+et foncent vers le gruyère.
+
+16
+00:00:31,226 --> 00:00:33,026
+Il faut obligatoirement toucher le gruyère,
+
+17
+00:00:33,046 --> 00:00:34,506
+puis ressortir du couloir.
+
+18
+00:00:35,077 --> 00:00:36,817
+Hors du couloir, les souris sont intouchables :
+
+19
+00:00:36,837 --> 00:00:38,057
+le chat n'a pas le droit de sortir.
+
+20
+00:00:38,793 --> 00:00:39,953
+Une souris touchée dans le couloir
+
+21
+00:00:39,973 --> 00:00:41,553
+devient le chat à son tour.
+
+22
+00:00:42,199 --> 00:00:44,079
+Conseil : avec les plus petits,
+
+23
+00:00:44,099 --> 00:00:45,319
+élargissez le couloir,
+
+24
+00:00:45,339 --> 00:00:47,199
+pour que les souris aient plus de place.
+
+25
+00:00:47,943 --> 00:00:49,823
+À retenir : on entre dans le trou,
+
+26
+00:00:49,843 --> 00:00:50,983
+on touche le gruyère,
+
+27
+00:00:51,003 --> 00:00:51,743
+on ressort,
+
+28
+00:00:51,763 --> 00:00:53,763
+et le chat ne chasse que dans le couloir !
+
+29
+00:00:55,182 --> 00:00:56,342
+Enregistre cette vidéo pour
+
+30
+00:00:56,362 --> 00:00:57,942
+ta prochaine séance de sport,
+
+31
+00:00:58,042 --> 00:01:00,002
+et abonne-toi à Anim en poche !
