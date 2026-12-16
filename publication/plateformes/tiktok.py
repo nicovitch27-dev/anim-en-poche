@@ -47,22 +47,32 @@ def etat(h, pid):
         return {}
 
 
-def publier(video, meta):
+def publier(video, meta, url_video=None):
+    """url_video : adresse sur le site vérifié (GitHub Pages) d'où TikTok va chercher la vidéo lui-même.
+    Depuis le 15/12/2026, les vidéos poussées en fichier restent bloquées chez TikTok (PROCESSING_UPLOAD)."""
     tok, jeton_change = jeton()
-    taille = os.path.getsize(video)
     h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
-    r = requests.post(f"{API}/post/publish/inbox/video/init/", headers=h, json={
-        "source_info": {"source": "FILE_UPLOAD", "video_size": taille,
-                        "chunk_size": taille, "total_chunk_count": 1}}, timeout=60).json()
-    if r.get("error", {}).get("code") != "ok":
-        raise RuntimeError(f"init TikTok : {r.get('error')}")
-    pid, url = r["data"]["publish_id"], r["data"]["upload_url"]
-    with open(video, "rb") as f:
-        u = requests.put(url, data=f, timeout=900, headers={
-            "Content-Type": "video/mp4", "Content-Length": str(taille),
-            "Content-Range": f"bytes 0-{taille - 1}/{taille}"})
-    print(f"TikTok : fichier de {taille} octets envoyé, réponse HTTP {u.status_code} {u.headers.get('Range', '')} {u.text[:200]}")
-    u.raise_for_status()
+    if url_video:
+        r = requests.post(f"{API}/post/publish/inbox/video/init/", headers=h, json={
+            "source_info": {"source": "PULL_FROM_URL", "video_url": url_video}}, timeout=60).json()
+        if r.get("error", {}).get("code") != "ok":
+            raise RuntimeError(f"init TikTok (adresse) : {r.get('error')}")
+        pid = r["data"]["publish_id"]
+        print(f"TikTok : vidéo à aller chercher sur {url_video}")
+    else:
+        taille = os.path.getsize(video)
+        r = requests.post(f"{API}/post/publish/inbox/video/init/", headers=h, json={
+            "source_info": {"source": "FILE_UPLOAD", "video_size": taille,
+                            "chunk_size": taille, "total_chunk_count": 1}}, timeout=60).json()
+        if r.get("error", {}).get("code") != "ok":
+            raise RuntimeError(f"init TikTok : {r.get('error')}")
+        pid, url = r["data"]["publish_id"], r["data"]["upload_url"]
+        with open(video, "rb") as f:
+            u = requests.put(url, data=f, timeout=900, headers={
+                "Content-Type": "video/mp4", "Content-Length": str(taille),
+                "Content-Range": f"bytes 0-{taille - 1}/{taille}"})
+        print(f"TikTok : fichier de {taille} octets envoyé, réponse HTTP {u.status_code} {u.text[:200]}")
+        u.raise_for_status()
     statut = "?"
     for _ in range(30):
         time.sleep(10)

@@ -12,6 +12,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import traceback
 import unicodedata
 from datetime import datetime
@@ -187,6 +188,50 @@ def ajouter_image_de_fin(video, image, dest):
     except Exception:
         traceback.print_exc()
         return video
+
+
+PAGES_TIKTOK = "tiktok-videos"
+
+
+def deposer_sur_pages(video, dossier):
+    """Met la vidéo sur GitHub Pages (adresse vérifiée chez TikTok) pour que TikTok vienne la chercher.
+    Ne garde que les 4 dernières. Renvoie l'adresse, ou None si elle n'est pas en ligne à temps
+    (la vidéo part alors en fichier comme avant)."""
+    try:
+        racine = ICI.parent
+        dest_dir = racine / PAGES_TIKTOK
+        dest_dir.mkdir(exist_ok=True)
+        anciens = sorted(dest_dir.glob("*.mp4"), key=lambda f: f.stat().st_mtime)
+        for f in anciens[:-3]:
+            subprocess.run(["git", "-C", str(racine), "rm", "-q", "--cached", "--ignore-unmatch", str(f)], check=False)
+            f.unlink()
+        nom = re.sub(r"[^a-z0-9-]", "", dossier.lower()) + ".mp4"
+        (dest_dir / nom).write_bytes(Path(video).read_bytes())
+        g = ["git", "-C", str(racine)]
+        subprocess.run(g + ["config", "user.name", "anim-en-poche-bot"], check=True)
+        subprocess.run(g + ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+        subprocess.run(g + ["add", "-A", PAGES_TIKTOK], check=True)
+        subprocess.run(g + ["commit", "-q", "-m", f"Vidéo TikTok {dossier} sur Pages"], check=True)
+        for _ in range(3):
+            if subprocess.run(g + ["pull", "-q", "--rebase"]).returncode == 0 and \
+               subprocess.run(g + ["push", "-q"]).returncode == 0:
+                break
+            time.sleep(10)
+        url = f"{CONFIG['pages']}{PAGES_TIKTOK}/{nom}"
+        taille = Path(video).stat().st_size
+        for _ in range(40):  # GitHub Pages met 1 à 3 min à se reconstruire
+            time.sleep(15)
+            try:
+                r = requests.head(url, timeout=20)
+                if r.status_code == 200 and int(r.headers.get("Content-Length", 0)) == taille:
+                    print(f"Vidéo en ligne pour TikTok : {url}")
+                    return url
+            except requests.RequestException:
+                pass
+        print("Vidéo pas encore en ligne sur Pages : envoi en fichier")
+    except Exception:
+        traceback.print_exc()
+    return None
 
 
 def duree(video):
@@ -411,7 +456,8 @@ def main():
                 traceback.print_exc()
                 resultats["youtube"]["note"] = f"{resultats['youtube'].get('note', '')} (playlist refusée : {str(e)[:120]})".strip()
         lancer("youtube_short", pl["youtube_short"], youtube.publier, vert, cov_v if mini else None, pour(meta_, "youtube_short"), CONFIG)
-        lancer("tiktok", pl["tiktok"], tiktok.publier, vert, pour(meta_, "tiktok"))
+        url_tiktok = deposer_sur_pages(vert, choix["dossier"]) if (pl["tiktok"] and vert and not args.essai) else None
+        lancer("tiktok", pl["tiktok"], tiktok.publier, vert, pour(meta_, "tiktok"), url_tiktok)
         lancer("instagram", pl["instagram"], meta.instagram, vert, pour(meta_, "instagram"), CONFIG,
                url_video_v, url_cov)
         lancer("facebook", pl["facebook"], meta.facebook, vert, cov_v, duree(vert) if vert else 0, pour(meta_, "facebook"), CONFIG)
