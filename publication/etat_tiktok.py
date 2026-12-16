@@ -1,5 +1,6 @@
 """Demande à TikTok ce que sont devenus les derniers envois (lecture seule, rien n'est publié)."""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -12,6 +13,10 @@ reg = json.loads((Path(__file__).parent / "publications.json").read_text(encodin
 envois = [(k, v["resultats"]["tiktok"]["id"]) for k, v in reg["publiees"].items()
           if v.get("resultats", {}).get("tiktok", {}).get("id")][-8:]
 envois += [(k, v["id"]) for k, v in list(reg["carrousels"].items())[-2:]]
+# Identifiants en plus, passés à la main (ETAT_IDS="nom=id,nom=id") : envois écrasés dans le registre
+for paire in filter(None, os.environ.get("ETAT_IDS", "").split(",")):
+    nom, _, pid = paire.partition("=")
+    envois.append((nom.strip(), pid.strip()))
 tok, _ = tiktok.jeton()
 h = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8"}
 for nom, pid in envois:

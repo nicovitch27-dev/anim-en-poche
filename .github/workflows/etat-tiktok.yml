@@ -2,6 +2,11 @@ name: État des envois TikTok
 
 on:
   workflow_dispatch:
+    inputs:
+      ids:
+        description: "Identifiants en plus (nom=id,nom=id)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,4 +28,5 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          ETAT_IDS: ${{ inputs.ids }}
         run: python publication/etat_tiktok.py
