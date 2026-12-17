@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:01,700
+Chiffres dans le dos : trois tapes,
+
+2
+00:00:01,720 --> 00:00:04,080
+deux tapes, une tape… quel est le nombre ?
+
+3
+00:00:04,284 --> 00:00:05,224
+Le but du jeu :
+
+4
+00:00:05,244 --> 00:00:06,304
+faire passer un nombre
+
+5
+00:00:06,324 --> 00:00:07,924
+jusqu'au premier de la colonne,
+
+6
+00:00:07,944 --> 00:00:08,964
+sans parler !
+
+7
+00:00:10,458 --> 00:00:12,738
+Pas de matériel : des équipes, dès six ans.
+
+8
+00:00:13,738 --> 00:00:15,358
+Les équipes sont assises en colonnes,
+
+9
+00:00:15,378 --> 00:00:16,958
+tous tournés dans le même sens.
+
+10
+00:00:17,698 --> 00:00:19,878
+Le code : l'épaule gauche, ce sont les centaines,
+
+11
+00:00:19,898 --> 00:00:23,358
+la tête, les dizaines, l'épaule droite, les unités.
+
+12
+00:00:23,948 --> 00:00:25,288
+L'animateur chuchote un nombre
+
+13
+00:00:25,308 --> 00:00:26,988
+au dernier de chaque colonne :
+
+14
+00:00:27,008 --> 00:00:28,248
+trois cent vingt et un.
+
+15
+00:00:28,842 --> 00:00:30,562
+Il tape trois fois sur l'épaule gauche,
+
+16
+00:00:30,582 --> 00:00:32,902
+deux fois sur la tête, une fois sur l'épaule droite.
+
+17
+00:00:33,652 --> 00:00:34,552
+Chacun décode,
+
+18
+00:00:34,572 --> 00:00:36,632
+et retransmet vers l'avant, sans un mot.
+
+19
+00:00:37,238 --> 00:00:38,718
+Le premier annonce le nombre à voix haute :
+
+20
+00:00:38,738 --> 00:00:39,958
+trois cent vingt et un !
+
+21
+00:00:40,538 --> 00:00:41,977
+C'est le bon ?
+
+22
+00:00:41,997 --> 00:00:43,877
+Son équipe marque le point !
+
+23
+00:00:44,657 --> 00:00:47,437
+Conseil : répétez bien le code avant de commencer !
+
+24
+00:00:48,106 --> 00:00:50,146
+À retenir : un code de tapes,
+
+25
+00:00:50,166 --> 00:00:51,626
+on transmet sans parler,
+
+26
+00:00:51,646 --> 00:00:54,066
+et le premier annonce le nombre !
+
+27
+00:00:55,566 --> 00:00:56,926
+Enregistre cette vidéo pour
+
+28
+00:00:56,946 --> 00:00:58,686
+ta prochaine séance de sport,
+
+29
+00:00:58,726 --> 00:01:00,826
+et abonne-toi à Anim en poche !
