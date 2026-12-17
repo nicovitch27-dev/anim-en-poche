@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:03,556
+Places en mémoire : qui a déjà bougé ?
+
+2
+00:00:03,576 --> 00:00:05,096
+Il faut bien s'en souvenir !
+
+3
+00:00:05,390 --> 00:00:06,250
+Le but du jeu :
+
+4
+00:00:06,270 --> 00:00:07,370
+toujours aller vers un joueur
+
+5
+00:00:07,390 --> 00:00:08,950
+qui n'a encore jamais bougé !
+
+6
+00:00:10,357 --> 00:00:11,157
+Pas de matériel :
+
+7
+00:00:11,177 --> 00:00:12,897
+juste un grand groupe, dès six ans.
+
+8
+00:00:13,923 --> 00:00:16,003
+Les joueurs sont assis en cercle.
+
+9
+00:00:16,023 --> 00:00:18,103
+Un joueur, le coureur, est debout.
+
+10
+00:00:18,685 --> 00:00:21,945
+Le coureur va se placer derrière un joueur assis.
+
+11
+00:00:22,514 --> 00:00:24,454
+Ce joueur lui cède sa place,
+
+12
+00:00:24,474 --> 00:00:26,594
+et devient le coureur à son tour.
+
+13
+00:00:27,132 --> 00:00:28,892
+Le nouveau coureur doit aller derrière
+
+14
+00:00:28,912 --> 00:00:30,772
+un joueur qui n'a jamais bougé.
+
+15
+00:00:31,366 --> 00:00:32,886
+Il faut donc se souvenir de tous
+
+16
+00:00:32,906 --> 00:00:34,566
+ceux qui ont déjà changé de place !
+
+17
+00:00:35,295 --> 00:00:36,275
+Si le coureur va derrière
+
+18
+00:00:36,295 --> 00:00:37,695
+quelqu'un qui a déjà bougé,
+
+19
+00:00:37,715 --> 00:00:39,835
+c'est raté : le groupe le lui dit.
+
+20
+00:00:40,437 --> 00:00:41,437
+La partie est gagnée quand
+
+21
+00:00:41,457 --> 00:00:43,177
+tout le monde a bougé une fois,
+
+22
+00:00:43,197 --> 00:00:44,257
+sans erreur !
+
+23
+00:00:44,857 --> 00:00:47,357
+Conseil : regardez bien chaque changement,
+
+24
+00:00:47,377 --> 00:00:48,757
+et aidez-vous en équipe :
+
+25
+00:00:48,777 --> 00:00:50,397
+c'est un jeu tous ensemble !
+
+26
+00:00:51,218 --> 00:00:53,338
+À retenir : on cède sa place,
+
+27
+00:00:53,358 --> 00:00:55,638
+on va derrière un joueur qui n'a jamais bougé,
+
+28
+00:00:55,658 --> 00:00:57,078
+et on gagne tous ensemble !
+
+29
+00:00:58,662 --> 00:01:00,002
+Enregistre cette vidéo pour
+
+30
+00:01:00,022 --> 00:01:01,222
+ta prochaine séance de sport,
+
+31
+00:01:01,242 --> 00:01:03,062
+et abonne-toi à Anim en poche !
