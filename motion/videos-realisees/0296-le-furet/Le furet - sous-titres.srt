@@ -19,97 +19,97 @@ Le but du jeu : pour le joueur au centre,
 deviner qui tient le furet !
 
 6
-00:00:09,869 --> 00:00:11,849
+00:00:10,259 --> 00:00:12,239
 Il faut un petit objet, le furet,
 
 7
-00:00:11,869 --> 00:00:13,589
+00:00:12,259 --> 00:00:13,979
 et au moins dix joueurs, dès six ans.
 
 8
-00:00:14,577 --> 00:00:16,757
+00:00:14,967 --> 00:00:17,147
 Les joueurs forment un cercle,
 
 9
-00:00:16,777 --> 00:00:17,737
+00:00:17,167 --> 00:00:18,127
 les mains dans le dos.
 
 10
-00:00:18,357 --> 00:00:20,597
+00:00:18,747 --> 00:00:20,987
 Un joueur se place au centre du cercle.
 
 11
-00:00:21,144 --> 00:00:23,264
+00:00:21,534 --> 00:00:23,654
 Le furet passe discrètement de main en main,
 
 12
-00:00:23,284 --> 00:00:24,744
+00:00:23,674 --> 00:00:25,134
 dans le dos des joueurs.
 
 13
-00:00:25,364 --> 00:00:26,984
+00:00:26,214 --> 00:00:27,834
 Tout le monde fait semblant de le passer,
 
 14
-00:00:27,004 --> 00:00:28,864
+00:00:27,854 --> 00:00:29,714
 pour tromper le joueur du centre.
 
 15
-00:00:29,535 --> 00:00:30,495
+00:00:30,385 --> 00:00:31,345
 Quand il le décide,
 
 16
-00:00:30,515 --> 00:00:32,435
+00:00:31,365 --> 00:00:33,285
 le joueur du centre crie : stop !
 
 17
-00:00:34,235 --> 00:00:36,035
+00:00:35,085 --> 00:00:36,885
 et montre quelqu'un du doigt.
 
 18
-00:00:36,568 --> 00:00:37,428
+00:00:37,418 --> 00:00:38,278
 S'il a raison,
 
 19
-00:00:37,448 --> 00:00:40,008
+00:00:38,298 --> 00:00:40,858
 le joueur démasqué prend sa place au centre.
 
 20
-00:00:40,668 --> 00:00:42,628
+00:00:41,518 --> 00:00:43,478
 S'il se trompe, il reste au centre,
 
 21
-00:00:42,648 --> 00:00:43,968
+00:00:43,498 --> 00:00:44,818
 et le furet repart.
 
 22
-00:00:44,608 --> 00:00:46,988
+00:00:46,558 --> 00:00:48,938
 Conseil : regardez les visages et les épaules,
 
 23
-00:00:47,008 --> 00:00:49,168
+00:00:48,958 --> 00:00:51,118
 ils trahissent souvent qui a le furet !
 
 24
-00:00:49,695 --> 00:00:51,875
+00:00:51,645 --> 00:00:53,825
 À retenir : le furet passe dans le dos,
 
 25
-00:00:51,895 --> 00:00:53,515
+00:00:53,845 --> 00:00:55,465
 le joueur du centre crie stop,
 
 26
-00:00:53,535 --> 00:00:55,775
+00:00:55,485 --> 00:00:57,725
 et s'il trouve, ils échangent leur place !
 
 27
-00:00:57,315 --> 00:00:58,655
+00:00:59,265 --> 00:01:00,605
 Enregistre cette vidéo pour
 
 28
-00:00:58,675 --> 00:00:59,875
+00:01:00,625 --> 00:01:01,825
 ta prochaine séance de sport,
 
 29
-00:00:59,895 --> 00:01:01,715
+00:01:01,845 --> 00:01:03,665
 et abonne-toi à Anim en poche !

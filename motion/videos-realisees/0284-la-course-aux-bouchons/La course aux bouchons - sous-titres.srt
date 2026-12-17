@@ -7,101 +7,101 @@ La course aux bouchons : fais le tour du cercle,
 et attrape un bouchon avant l'autre !
 
 3
-00:00:04,519 --> 00:00:07,059
+00:00:04,859 --> 00:00:07,399
 Le but du jeu : attraper le bouchon au centre,
 
 4
-00:00:07,079 --> 00:00:08,459
+00:00:07,419 --> 00:00:08,799
 avant ton adversaire !
 
 5
-00:00:09,811 --> 00:00:10,711
+00:00:10,151 --> 00:00:11,051
 Il faut des bouchons,
 
 6
-00:00:10,731 --> 00:00:13,351
+00:00:11,071 --> 00:00:13,691
 et des équipes, dehors, dès six ans.
 
 7
-00:00:14,347 --> 00:00:16,203
+00:00:14,687 --> 00:00:16,543
 Les joueurs forment un cercle.
 
 8
-00:00:16,223 --> 00:00:17,923
+00:00:16,563 --> 00:00:18,263
 Les bouchons sont posés au centre.
 
 9
-00:00:18,623 --> 00:00:20,863
+00:00:18,963 --> 00:00:21,203
 Chaque joueur a un numéro.
 
 10
-00:00:21,583 --> 00:00:24,763
+00:00:21,923 --> 00:00:25,103
 L'animateur appelle deux numéros : trois, et sept !
 
 11
-00:00:25,586 --> 00:00:27,606
+00:00:25,926 --> 00:00:27,946
 Les deux joueurs partent en sens opposé,
 
 12
-00:00:27,626 --> 00:00:29,626
+00:00:27,966 --> 00:00:29,966
 et font le tour du cercle en courant.
 
 13
-00:00:30,217 --> 00:00:32,957
+00:00:30,557 --> 00:00:33,297
 Une fois le tour fait, ils entrent dans le cercle,
 
 14
-00:00:32,977 --> 00:00:34,537
+00:00:33,317 --> 00:00:34,877
 et plongent vers les bouchons.
 
 15
-00:00:35,117 --> 00:00:36,777
+00:00:35,457 --> 00:00:37,117
 Celui qui attrape le bouchon
 
 16
-00:00:36,797 --> 00:00:38,797
+00:00:37,137 --> 00:00:39,137
 gagne le point pour son équipe.
 
 17
-00:00:39,388 --> 00:00:41,608
+00:00:39,728 --> 00:00:41,948
 Puis les joueurs retournent à leur place,
 
 18
-00:00:41,628 --> 00:00:44,328
+00:00:41,968 --> 00:00:44,668
 et l'animateur appelle deux autres numéros.
 
 19
-00:00:44,927 --> 00:00:46,227
+00:00:46,047 --> 00:00:47,347
 Conseil : appelez tout le monde,
 
 20
-00:00:46,247 --> 00:00:48,247
+00:00:47,367 --> 00:00:49,367
 et variez les numéros, pour que chacun coure.
 
 21
-00:00:48,822 --> 00:00:51,002
+00:00:49,942 --> 00:00:52,122
 À retenir : deux numéros,
 
 22
-00:00:51,022 --> 00:00:53,582
+00:00:52,142 --> 00:00:54,702
 le tour du cercle en sens opposé,
 
 23
-00:00:53,602 --> 00:00:55,222
+00:00:54,722 --> 00:00:56,342
 et le premier qui attrape
 
 24
-00:00:55,242 --> 00:00:56,982
+00:00:56,362 --> 00:00:58,102
 le bouchon gagne le point !
 
 25
-00:00:58,417 --> 00:00:59,757
+00:00:59,537 --> 00:01:00,877
 Enregistre cette vidéo pour
 
 26
-00:00:59,777 --> 00:01:00,977
+00:01:00,897 --> 00:01:02,097
 ta prochaine séance de sport,
 
 27
-00:01:00,997 --> 00:01:02,817
+00:01:02,117 --> 00:01:03,937
 et abonne-toi à Anim en poche !
