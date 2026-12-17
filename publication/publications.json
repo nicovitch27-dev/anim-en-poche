@@ -4713,6 +4713,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0061-qui-suis-je/Qui%20Suis-je%20%3F%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0061-qui-suis-je.jpg\n3. **Titre** : `Qui Suis-je ? : jeu de connaissance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-connaissance/qui-suis-je`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nQui Suis-je ?, jeu de connaissance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur écrit sur un papier quelque chose sur lui (fait amusant, anecdote, caractéristique cachée). Les papiers sont roulés en boules. Bataille de boules de neige : on se lance les papiers. Au signal, chacun ramasse un papier et doit retrouver qui l'a écrit. Présentations joyeuses. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
         }
       }
+    },
+    "0062-dessin-mystere": {
+      "date": "2026-12-17",
+      "creneau": 18,
+      "titre": "Dessin Mystère",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "gDexmXU15lk",
+          "lien": "https://youtu.be/gDexmXU15lk",
+          "note": "(miniature ok) (playlist « Jeux de relais pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "OEwR5gAfrpk",
+          "lien": "https://youtu.be/OEwR5gAfrpk",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7720320203866982422",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« Dessin Mystère » : jeu de relais pour enfants, tous âges.\nUn joueur observe pendant 30 secondes une description d'image ou un ensemble d'objets. Il va la dicter à son partenaire qui doit la dessiner ou la reconstituer sans avoir vu l'original. En relais : plusieurs…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17997720050852860",
+          "lien": "https://www.instagram.com/reel/DhDrQ4VhcfD/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1159557980032745",
+          "lien": "https://www.facebook.com/reel/1159557980032745",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0062-dessin-mystere/Dessin%20Myst%C3%A8re%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0062-dessin-mystere.jpg\n3. **Titre** : `Dessin Mystère : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/dessin-mystere`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nDessin Mystère, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un joueur observe pendant 30 secondes une description d'image ou un ensemble d'objets. Il va la dicter à son partenaire qui doit la dessiner ou la reconstituer sans avoir vu l'original. En relais : plusieurs allers-retours. L'équipe dont la reproduction est la plus fidèle gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
