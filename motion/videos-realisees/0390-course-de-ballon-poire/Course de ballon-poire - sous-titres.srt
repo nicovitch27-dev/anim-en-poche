@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:01,320
+La course de ballon-poire :
+
+2
+00:00:01,340 --> 00:00:03,160
+tu frappes… et tu cours !
+
+3
+00:00:03,523 --> 00:00:04,283
+Le but du jeu :
+
+4
+00:00:04,303 --> 00:00:06,163
+renvoyer le ballon sans jamais le rater,
+
+5
+00:00:06,183 --> 00:00:07,843
+pour faire gagner son équipe !
+
+6
+00:00:09,294 --> 00:00:10,554
+Il faut un ballon-poire,
+
+7
+00:00:10,574 --> 00:00:12,754
+pour un grand groupe, dès huit ans.
+
+8
+00:00:13,775 --> 00:00:15,235
+Deux équipes se mettent en file,
+
+9
+00:00:15,255 --> 00:00:16,735
+de chaque côté du poteau.
+
+10
+00:00:17,299 --> 00:00:19,019
+Le premier joueur frappe le ballon…
+
+11
+00:00:19,544 --> 00:00:21,724
+… puis il court se placer au bout de sa file.
+
+12
+00:00:22,449 --> 00:00:23,669
+Le premier de l'autre équipe
+
+13
+00:00:23,689 --> 00:00:25,589
+renvoie aussitôt le ballon,
+
+14
+00:00:25,609 --> 00:00:27,149
+et court à son tour.
+
+15
+00:00:27,746 --> 00:00:28,866
+Et ainsi de suite :
+
+16
+00:00:28,926 --> 00:00:31,066
+les joueurs s'enchaînent sans arrêt.
+
+17
+00:00:32,326 --> 00:00:33,726
+Si un joueur rate le ballon,
+
+18
+00:00:33,746 --> 00:00:35,746
+son équipe prend un point de pénalité.
+
+19
+00:00:36,688 --> 00:00:37,348
+À la fin,
+
+20
+00:00:37,368 --> 00:00:39,848
+l'équipe qui a le moins de pénalités gagne !
+
+21
+00:00:40,906 --> 00:00:43,406
+Conseil : soyez prêts avant que le ballon arrive,
+
+22
+00:00:43,426 --> 00:00:44,826
+les mains devant vous !
+
+23
+00:00:45,748 --> 00:00:48,748
+À retenir : on frappe, on court au bout de la file,
+
+24
+00:00:48,768 --> 00:00:51,208
+et chaque raté donne une pénalité !
+
+25
+00:00:53,028 --> 00:00:54,388
+Enregistre cette vidéo pour
+
+26
+00:00:54,408 --> 00:00:56,148
+ta prochaine séance de sport,
+
+27
+00:00:56,188 --> 00:00:58,288
+et abonne-toi à Anim en poche !
