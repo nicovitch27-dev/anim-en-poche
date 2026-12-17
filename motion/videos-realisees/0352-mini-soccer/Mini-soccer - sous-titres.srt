@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:01,300
+Mini-soccer !
+
+2
+00:00:02,940 --> 00:00:05,700
+Le but du jeu est de renverser le cône adverse,
+
+3
+00:00:05,720 --> 00:00:06,760
+en tirant au pied.
+
+4
+00:00:07,147 --> 00:00:08,947
+Deux équipes de quatre joueurs.
+
+5
+00:00:08,967 --> 00:00:12,347
+Chaque équipe a son cône au fond de son camp,
+
+6
+00:00:12,367 --> 00:00:14,827
+et un gardien qui le protège.
+
+7
+00:00:15,438 --> 00:00:17,470
+Le jeu débute au centre.
+
+8
+00:00:17,490 --> 00:00:19,970
+Les joueurs se font des passes au pied pour avancer.
+
+9
+00:00:21,487 --> 00:00:23,115
+Attention : pas de dribble !
+
+10
+00:00:23,135 --> 00:00:25,395
+Pour avancer, on fait une passe.
+
+11
+00:00:26,913 --> 00:00:28,393
+En position de tir ?
+
+12
+00:00:28,413 --> 00:00:29,793
+Vise le cône adverse !
+
+13
+00:00:29,900 --> 00:00:31,920
+Mais le gardien peut arrêter le ballon.
+
+14
+00:00:33,307 --> 00:00:34,847
+Ce coup-ci, le tir passe :
+
+15
+00:00:34,867 --> 00:00:37,787
+cône renversé, un point pour ton équipe !
+
+16
+00:00:39,182 --> 00:00:41,642
+La première équipe à cinq points gagne la partie !
+
+17
+00:00:43,313 --> 00:00:46,093
+Variante : remplace les cônes par de vrais buts !
+
+18
+00:00:48,223 --> 00:00:50,743
+Il te faut un ballon de foot et deux cônes.
+
+19
+00:00:52,171 --> 00:00:55,051
+À retenir : deux équipes de quatre,
+
+20
+00:00:55,071 --> 00:00:56,525
+un cône dans chaque camp.
+
+21
+00:00:56,545 --> 00:00:59,387
+Pas de dribble : on se fait des passes au pied.
+
+22
+00:00:59,407 --> 00:01:01,747
+Cône renversé, un point.
+
+23
+00:01:01,767 --> 00:01:03,607
+Premier à cinq points, gagné !
+
+24
+00:01:04,266 --> 00:01:05,606
+Enregistre cette vidéo pour
+
+25
+00:01:05,626 --> 00:01:06,826
+ta prochaine séance de sport,
+
+26
+00:01:06,846 --> 00:01:08,666
+et abonne-toi à Anim en poche !
