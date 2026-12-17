@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:01,860
+La rivière aux crocodiles :
+
+2
+00:00:01,880 --> 00:00:05,120
+traverse la rivière, sans te faire croquer !
+
+3
+00:00:05,333 --> 00:00:06,213
+Le but du jeu :
+
+4
+00:00:06,233 --> 00:00:07,773
+être une des dernières gazelles
+
+5
+00:00:07,793 --> 00:00:09,973
+à traverser sans être touchée !
+
+6
+00:00:11,312 --> 00:00:12,772
+Il faut des cordes ou des
+
+7
+00:00:12,792 --> 00:00:14,592
+plots pour tracer les lignes,
+
+8
+00:00:14,612 --> 00:00:16,372
+et un groupe, dès six ans.
+
+9
+00:00:17,371 --> 00:00:19,511
+Le terrain est partagé en trois zones :
+
+10
+00:00:19,531 --> 00:00:21,651
+une rivière au centre, et deux berges.
+
+11
+00:00:22,269 --> 00:00:25,078
+Un joueur, le crocodile, se place dans la rivière.
+
+12
+00:00:25,098 --> 00:00:26,658
+Il n'a pas le droit d'en sortir.
+
+13
+00:00:27,592 --> 00:00:29,932
+Tous les autres sont les gazelles, sur une berge.
+
+14
+00:00:30,546 --> 00:00:33,086
+Au signal, les gazelles traversent la rivière,
+
+15
+00:00:33,106 --> 00:00:34,666
+pour rejoindre l'autre berge.
+
+16
+00:00:35,286 --> 00:00:38,426
+Une gazelle touchée s'arrête, et devient crocodile.
+
+17
+00:00:39,424 --> 00:00:41,336
+Attention : sortir des limites du terrain,
+
+18
+00:00:41,356 --> 00:00:43,044
+c'est aussi être pris !
+
+19
+00:00:43,644 --> 00:00:45,024
+Les traversées s'enchaînent,
+
+20
+00:00:45,044 --> 00:00:46,724
+la rivière se remplit de crocodiles,
+
+21
+00:00:46,744 --> 00:00:48,964
+et les dernières gazelles libres ont gagné !
+
+22
+00:00:49,565 --> 00:00:51,245
+Conseil : traversez tous en même temps,
+
+23
+00:00:51,265 --> 00:00:53,785
+pour que le crocodile ne sache plus qui attraper.
+
+24
+00:00:54,363 --> 00:00:56,303
+À retenir : on traverse la rivière,
+
+25
+00:00:56,323 --> 00:00:57,823
+le crocodile ne sort pas,
+
+26
+00:00:57,843 --> 00:01:00,143
+et les gazelles touchées deviennent crocodiles !
+
+27
+00:01:01,531 --> 00:01:02,871
+Enregistre cette vidéo pour
+
+28
+00:01:02,891 --> 00:01:04,091
+ta prochaine séance de sport,
+
+29
+00:01:04,111 --> 00:01:05,931
+et abonne-toi à Anim en poche !

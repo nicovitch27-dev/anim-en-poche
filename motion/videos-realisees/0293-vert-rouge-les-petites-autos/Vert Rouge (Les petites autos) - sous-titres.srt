@@ -1,0 +1,107 @@
+1
+00:00:00,100 --> 00:00:03,203
+Vert, rouge : tu es une petite auto.
+
+2
+00:00:03,223 --> 00:00:04,683
+Au rouge, on pile !
+
+3
+00:00:05,003 --> 00:00:07,223
+Le but du jeu : rouler sans toucher personne,
+
+4
+00:00:07,243 --> 00:00:08,683
+et s'arrêter net au rouge !
+
+5
+00:00:10,196 --> 00:00:12,336
+Il faut un carton vert et un carton rouge,
+
+6
+00:00:12,356 --> 00:00:14,236
+et un groupe, dès quatre ans.
+
+7
+00:00:15,222 --> 00:00:17,002
+Les joueurs sont de petites autos,
+
+8
+00:00:17,022 --> 00:00:18,462
+répartis dans la salle.
+
+9
+00:00:19,067 --> 00:00:20,907
+Carton vert : les autos roulent,
+
+10
+00:00:20,927 --> 00:00:22,787
+doucement, partout dans la salle.
+
+11
+00:00:23,326 --> 00:00:25,726
+On roule sans toucher les autres autos,
+
+12
+00:00:25,746 --> 00:00:27,906
+et attention aux virages !
+
+13
+00:00:28,531 --> 00:00:29,491
+Carton rouge :
+
+14
+00:00:29,511 --> 00:00:31,711
+les autos s'arrêtent net, sans glisser.
+
+15
+00:00:32,340 --> 00:00:34,040
+Une auto qui bouge au rouge,
+
+16
+00:00:34,060 --> 00:00:36,400
+ou qui en heurte une autre, a une pénalité.
+
+17
+00:00:37,032 --> 00:00:38,812
+Carton vert : on repart !
+
+18
+00:00:39,532 --> 00:00:41,812
+Le meneur change de carton de plus en plus vite,
+
+19
+00:00:41,832 --> 00:00:43,672
+pour surprendre les conducteurs.
+
+20
+00:00:44,205 --> 00:00:46,105
+Conseil : ajoutez un sifflet pour le rouge,
+
+21
+00:00:46,125 --> 00:00:47,765
+pour ceux qui ne regardent pas le carton.
+
+22
+00:00:48,359 --> 00:00:52,119
+À retenir : vert, on roule sans se toucher, rouge,
+
+23
+00:00:52,139 --> 00:00:52,859
+on pile,
+
+24
+00:00:52,879 --> 00:00:55,859
+et celui qui bouge au rouge a une pénalité !
+
+25
+00:00:57,266 --> 00:00:58,606
+Enregistre cette vidéo pour
+
+26
+00:00:58,626 --> 00:00:59,826
+ta prochaine séance de sport,
+
+27
+00:00:59,846 --> 00:01:01,666
+et abonne-toi à Anim en poche !
