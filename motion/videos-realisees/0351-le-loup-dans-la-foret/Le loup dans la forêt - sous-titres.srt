@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:01,560
+Le loup dans la forêt !
+
+2
+00:00:01,758 --> 00:00:04,278
+Le but du jeu est de toucher le loup avec le ballon,
+
+3
+00:00:04,298 --> 00:00:05,498
+en se faisant des passes.
+
+4
+00:00:06,006 --> 00:00:07,906
+Presque tous les joueurs sont des arbres :
+
+5
+00:00:07,926 --> 00:00:10,091
+ils se placent un peu partout dans la forêt.
+
+6
+00:00:10,111 --> 00:00:11,911
+Un seul joueur est le loup.
+
+7
+00:00:12,439 --> 00:00:14,319
+Les arbres ne se déplacent pas :
+
+8
+00:00:14,339 --> 00:00:15,719
+ils pivotent sur place.
+
+9
+00:00:15,837 --> 00:00:18,457
+Le loup, lui, court partout dans la forêt !
+
+10
+00:00:19,644 --> 00:00:20,604
+Pour toucher le loup,
+
+11
+00:00:20,624 --> 00:00:21,864
+les arbres se font des passes :
+
+12
+00:00:21,884 --> 00:00:23,484
+le ballon voyage d'arbre en arbre.
+
+13
+00:00:24,624 --> 00:00:27,398
+Attention : on touche le loup sous les épaules.
+
+14
+00:00:27,418 --> 00:00:29,345
+À la tête, c'est interdit !
+
+15
+00:00:29,365 --> 00:00:30,725
+Aux jambes : touché !
+
+16
+00:00:32,110 --> 00:00:32,890
+Bravo !
+
+17
+00:00:33,450 --> 00:00:34,810
+L'arbre qui a touché le loup
+
+18
+00:00:34,830 --> 00:00:36,010
+devient le nouveau loup,
+
+19
+00:00:36,030 --> 00:00:37,070
+et c'est reparti !
+
+20
+00:00:38,270 --> 00:00:40,230
+Variante : ajoute plus de loups,
+
+21
+00:00:40,250 --> 00:00:41,310
+et plus de ballons !
+
+22
+00:00:42,952 --> 00:00:45,112
+Il te faut juste un ballon,
+
+23
+00:00:45,132 --> 00:00:46,952
+et un grand groupe de joueurs.
+
+24
+00:00:48,419 --> 00:00:50,919
+À retenir : les arbres ne se déplacent pas,
+
+25
+00:00:50,939 --> 00:00:51,817
+ils pivotent.
+
+26
+00:00:51,837 --> 00:00:53,657
+Ils se font des passes pour toucher le loup,
+
+27
+00:00:53,677 --> 00:00:54,614
+sous les épaules.
+
+28
+00:00:54,634 --> 00:00:56,634
+Celui qui touche devient le loup !
+
+29
+00:00:57,218 --> 00:00:58,558
+Enregistre cette vidéo pour
+
+30
+00:00:58,578 --> 00:00:59,778
+ta prochaine séance de sport,
+
+31
+00:00:59,798 --> 00:01:01,618
+et abonne-toi à Anim en poche !
