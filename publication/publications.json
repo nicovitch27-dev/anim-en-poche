@@ -4672,6 +4672,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0059-joyau-du-dragon/Joyau%20Du%20Dragon%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0059-joyau-du-dragon.jpg\n3. **Titre** : `Joyau Du Dragon : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/joyau-du-dragon`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nJoyau Du Dragon, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un dragon (joueur désigné) protège son joyau (objet posé dans un cercle). Les autres joueurs tentent de s'approcher discrètement du joyau et de le saisir sans être touchés par le dragon. Le dragon tourne le dos régulièrement. Celui qui capture le joyau devient le dragon. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0061-qui-suis-je": {
+      "date": "2026-12-17",
+      "creneau": 12,
+      "titre": "Qui Suis-je ?",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "plik6pp7aQg",
+          "lien": "https://youtu.be/plik6pp7aQg",
+          "note": "(miniature ok) (playlist « Jeux de connaissance pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "j8fslKmOMc0",
+          "lien": "https://youtu.be/j8fslKmOMc0",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7720227362310260758",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de connaissance à tester avec ton groupe 👇\n« Qui Suis-je ? » : jeu de connaissance pour enfants, tous âges.\nChaque joueur écrit sur un papier quelque chose sur lui (fait amusant, anecdote, caractéristique cachée). Les papiers sont roulés en boules. Bataille de boules de neige : on se lance les papiers. Au signal, chacun…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #briseglace #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18004171113046323",
+          "lien": "https://www.instagram.com/reel/DhDCIHNueGo/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1924298445689552",
+          "lien": "https://www.facebook.com/reel/1924298445689552",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0061-qui-suis-je/Qui%20Suis-je%20%3F%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0061-qui-suis-je.jpg\n3. **Titre** : `Qui Suis-je ? : jeu de connaissance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-connaissance/qui-suis-je`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nQui Suis-je ?, jeu de connaissance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur écrit sur un papier quelque chose sur lui (fait amusant, anecdote, caractéristique cachée). Les papiers sont roulés en boules. Bataille de boules de neige : on se lance les papiers. Au signal, chacun ramasse un papier et doit retrouver qui l'a écrit. Présentations joyeuses. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
+        }
+      }
     }
   },
   "carrousels": {
