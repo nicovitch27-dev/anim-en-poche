@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:02,440
+La course-poursuite : traverse le terrain,
+
+2
+00:00:02,460 --> 00:00:03,740
+sans te faire toucher !
+
+3
+00:00:03,918 --> 00:00:06,378
+Le but du jeu : traverser sans être touché,
+
+4
+00:00:06,398 --> 00:00:08,698
+ou toucher le plus de joueurs possible !
+
+5
+00:00:10,027 --> 00:00:12,287
+Pas de matériel : juste deux équipes,
+
+6
+00:00:12,307 --> 00:00:14,067
+dehors, dès huit ans.
+
+7
+00:00:14,991 --> 00:00:16,851
+Les deux équipes forment deux lignes,
+
+8
+00:00:16,871 --> 00:00:19,151
+face à face, à environ vingt mètres.
+
+9
+00:00:19,731 --> 00:00:20,491
+Au signal,
+
+10
+00:00:20,511 --> 00:00:22,371
+les deux lignes courent l'une vers l'autre.
+
+11
+00:00:23,026 --> 00:00:24,486
+Quand les lignes se croisent,
+
+12
+00:00:24,506 --> 00:00:25,746
+l'équipe une essaie de toucher
+
+13
+00:00:25,766 --> 00:00:27,146
+les joueurs de l'équipe deux.
+
+14
+00:00:28,275 --> 00:00:30,195
+Les joueurs de l'équipe deux esquivent,
+
+15
+00:00:30,215 --> 00:00:32,335
+et filent jusqu'à la ligne d'en face.
+
+16
+00:00:33,093 --> 00:00:35,793
+Les joueurs touchés rejoignent l'équipe une.
+
+17
+00:00:36,581 --> 00:00:38,921
+Puis on recommence, dans l'autre sens.
+
+18
+00:00:39,683 --> 00:00:41,063
+Le dernier joueur de l'équipe deux
+
+19
+00:00:41,083 --> 00:00:43,463
+qui n'a jamais été touché a gagné !
+
+20
+00:00:44,077 --> 00:00:45,817
+Conseil : on touche avec la main,
+
+21
+00:00:45,837 --> 00:00:48,337
+sur le dos ou sur l'épaule, sans pousser.
+
+22
+00:00:48,935 --> 00:00:51,555
+À retenir : les lignes courent l'une vers l'autre,
+
+23
+00:00:51,575 --> 00:00:54,495
+l'équipe une touche, et les touchés la rejoignent !
+
+24
+00:00:55,884 --> 00:00:57,224
+Enregistre cette vidéo pour
+
+25
+00:00:57,244 --> 00:00:58,444
+ta prochaine séance de sport,
+
+26
+00:00:58,464 --> 00:01:00,284
+et abonne-toi à Anim en poche !
