@@ -1,0 +1,115 @@
+1
+00:00:00,100 --> 00:00:01,200
+Les puces savantes :
+
+2
+00:00:01,220 --> 00:00:03,700
+une bonne réponse… et toute la file fait un bond !
+
+3
+00:00:03,944 --> 00:00:05,944
+Le but du jeu : répondre juste,
+
+4
+00:00:05,964 --> 00:00:06,984
+pour faire avancer sa file
+
+5
+00:00:07,004 --> 00:00:08,844
+de puces jusqu'à l'arrivée !
+
+6
+00:00:10,242 --> 00:00:11,902
+Il faut une liste de questions,
+
+7
+00:00:11,922 --> 00:00:14,602
+pour des équipes de trois à cinq, dès huit ans.
+
+8
+00:00:15,592 --> 00:00:18,052
+Chaque équipe se place en file indienne,
+
+9
+00:00:18,072 --> 00:00:20,572
+chacun tient le précédent par la taille.
+
+10
+00:00:21,186 --> 00:00:22,726
+Le meneur pose une question.
+
+11
+00:00:23,476 --> 00:00:25,076
+La première puce de chaque file
+
+12
+00:00:25,096 --> 00:00:26,956
+court lui donner la réponse.
+
+13
+00:00:29,100 --> 00:00:30,060
+C'est juste ?
+
+14
+00:00:30,420 --> 00:00:31,940
+Toute la file fait un saut vers l'avant,
+
+15
+00:00:31,960 --> 00:00:32,820
+tous ensemble !
+
+16
+00:00:33,627 --> 00:00:34,987
+Réponse fausse ?
+
+17
+00:00:35,047 --> 00:00:36,067
+Pas de saut.
+
+18
+00:00:37,147 --> 00:00:39,527
+La puce qui a répondu passe en fin de file,
+
+19
+00:00:39,547 --> 00:00:41,207
+et une nouvelle question est lancée.
+
+20
+00:00:42,469 --> 00:00:43,709
+La première file qui franchit
+
+21
+00:00:43,729 --> 00:00:45,049
+la ligne d'arrivée a gagné !
+
+22
+00:00:45,631 --> 00:00:46,271
+Conseil :
+
+23
+00:00:46,291 --> 00:00:47,231
+entraînez-vous à sauter
+
+24
+00:00:47,251 --> 00:00:48,851
+ensemble avant de commencer !
+
+25
+00:00:49,501 --> 00:00:52,641
+À retenir : on répond juste, toute la file saute,
+
+26
+00:00:52,661 --> 00:00:54,581
+et on avance jusqu'à l'arrivée !
+
+27
+00:00:55,966 --> 00:00:57,326
+Enregistre cette vidéo pour
+
+28
+00:00:57,346 --> 00:00:59,086
+ta prochaine séance de sport,
+
+29
+00:00:59,126 --> 00:01:01,226
+et abonne-toi à Anim en poche !
