@@ -1,0 +1,167 @@
+1
+00:00:00,030 --> 00:00:01,330
+La chasse à courre !
+
+2
+00:00:02,080 --> 00:00:03,340
+Le but du jeu est de toucher tous
+
+3
+00:00:03,360 --> 00:00:04,760
+les lapins le plus vite possible,
+
+4
+00:00:04,780 --> 00:00:05,740
+au chronomètre.
+
+5
+00:00:05,970 --> 00:00:08,170
+Trace un grand terrain, avec un cercle à un bout :
+
+6
+00:00:08,190 --> 00:00:09,410
+c'est la tanière des lapins.
+
+7
+00:00:09,430 --> 00:00:10,945
+Ils se mettent dedans.
+
+8
+00:00:10,965 --> 00:00:12,045
+Les chasseurs, eux,
+
+9
+00:00:12,065 --> 00:00:13,785
+se dispersent sur tout le terrain.
+
+10
+00:00:14,290 --> 00:00:16,169
+L'équipe des lapins envoie un joueur.
+
+11
+00:00:16,189 --> 00:00:17,489
+Il sort de sa tanière,
+
+12
+00:00:17,509 --> 00:00:19,244
+et court où il veut sur le terrain.
+
+13
+00:00:19,264 --> 00:00:21,524
+Dès qu'il sort, le ballon est mis en jeu !
+
+14
+00:00:22,030 --> 00:00:23,110
+Les chasseurs doivent toucher
+
+15
+00:00:23,130 --> 00:00:24,948
+le lapin le plus vite possible.
+
+16
+00:00:24,968 --> 00:00:25,808
+Mais attention :
+
+17
+00:00:25,828 --> 00:00:26,868
+si tu cours avec le ballon dans
+
+18
+00:00:26,888 --> 00:00:28,408
+les mains… c'est interdit !
+
+19
+00:00:29,370 --> 00:00:30,610
+Avec le ballon, on ne bouge pas :
+
+20
+00:00:30,630 --> 00:00:31,590
+on reste sur place.
+
+21
+00:00:31,610 --> 00:00:33,010
+Alors on se fait des passes,
+
+22
+00:00:33,030 --> 00:00:34,110
+de chasseur en chasseur,
+
+23
+00:00:34,130 --> 00:00:35,570
+pour se rapprocher du lapin.
+
+24
+00:00:36,290 --> 00:00:38,782
+Le chasseur le plus proche lance le ballon… touché !
+
+25
+00:00:38,802 --> 00:00:40,807
+Le lapin est éliminé.
+
+26
+00:00:40,827 --> 00:00:42,607
+Puis le lapin suivant sort de la tanière,
+
+27
+00:00:42,627 --> 00:00:43,687
+et la chasse continue.
+
+28
+00:00:44,640 --> 00:00:46,740
+On chronomètre toute la chasse :
+
+29
+00:00:46,760 --> 00:00:49,200
+chaque lapin sort à son tour, jusqu'au dernier.
+
+30
+00:00:49,220 --> 00:00:50,500
+Quand tous les lapins sont touchés,
+
+31
+00:00:50,520 --> 00:00:51,700
+on arrête le chrono !
+
+32
+00:00:53,220 --> 00:00:55,950
+Il te faut juste un ballon, et deux équipes :
+
+33
+00:00:55,970 --> 00:00:57,710
+les chasseurs, et les lapins.
+
+34
+00:00:59,060 --> 00:01:00,900
+À retenir : un lapin sort de sa tanière,
+
+35
+00:01:00,920 --> 00:01:01,660
+et les chasseurs doivent le
+
+36
+00:01:01,680 --> 00:01:03,220
+toucher le plus vite possible.
+
+37
+00:01:03,240 --> 00:01:05,820
+Interdit de courir avec le ballon :
+
+38
+00:01:05,840 --> 00:01:06,801
+on fait des passes.
+
+39
+00:01:06,821 --> 00:01:09,381
+Et on chronomètre jusqu'au dernier lapin !
+
+40
+00:01:09,870 --> 00:01:11,160
+Enregistre cette vidéo pour
+
+41
+00:01:11,180 --> 00:01:12,740
+ta prochaine séance de sport,
+
+42
+00:01:12,760 --> 00:01:14,820
+et abonne-toi à Anim en poche !
