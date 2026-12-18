@@ -1,0 +1,135 @@
+1
+00:00:00,030 --> 00:00:01,270
+Chamboule Shoot !
+
+2
+00:00:02,050 --> 00:00:03,520
+Le but du jeu est de renverser
+
+3
+00:00:03,540 --> 00:00:05,080
+tous les plots de l'équipe adverse,
+
+4
+00:00:05,100 --> 00:00:06,240
+en tirant au pied.
+
+5
+00:00:06,500 --> 00:00:07,840
+Trace une ligne au milieu du terrain :
+
+6
+00:00:07,860 --> 00:00:08,790
+chaque équipe a son camp.
+
+7
+00:00:08,810 --> 00:00:09,970
+Au fond de chaque camp,
+
+8
+00:00:09,990 --> 00:00:11,650
+on aligne cinq plots à défendre.
+
+9
+00:00:12,750 --> 00:00:13,450
+Au signal,
+
+10
+00:00:13,470 --> 00:00:14,710
+on tire le ballon au pied pour
+
+11
+00:00:14,730 --> 00:00:16,447
+renverser les plots de l'équipe adverse.
+
+12
+00:00:16,467 --> 00:00:19,287
+Un plot touché tombe : il est renversé !
+
+13
+00:00:20,260 --> 00:00:21,430
+Pour défendre ses plots,
+
+14
+00:00:21,450 --> 00:00:24,291
+on bloque le ballon avec les pieds ou avec le corps.
+
+15
+00:00:24,311 --> 00:00:26,500
+Mais attention : les mains sont interdites !
+
+16
+00:00:27,660 --> 00:00:28,980
+Si le ballon s'arrête dans ton camp,
+
+17
+00:00:29,000 --> 00:00:31,140
+tu le récupères et tu tires depuis là.
+
+18
+00:00:31,160 --> 00:00:32,440
+Pas de temps mort !
+
+19
+00:00:34,320 --> 00:00:35,760
+La première équipe qui renverse tous
+
+20
+00:00:35,780 --> 00:00:37,560
+les plots adverses gagne la manche.
+
+21
+00:00:37,580 --> 00:00:38,580
+En temps limité,
+
+22
+00:00:38,600 --> 00:00:39,820
+c'est l'équipe qui en a renversé
+
+23
+00:00:39,840 --> 00:00:41,300
+le plus qui marque le point.
+
+24
+00:00:41,830 --> 00:00:42,630
+Variante :
+
+25
+00:00:42,650 --> 00:00:43,990
+les plots renversés peuvent être
+
+26
+00:00:44,010 --> 00:00:45,397
+renvoyés dans le camp adverse.
+
+27
+00:00:45,417 --> 00:00:47,177
+Le match peut basculer à tout moment !
+
+28
+00:00:47,810 --> 00:00:50,130
+Il te faut dix plots, deux ballons, et deux équipes.
+
+29
+00:00:51,400 --> 00:00:53,480
+À retenir : on tire au pied,
+
+30
+00:00:53,500 --> 00:00:54,580
+on défend sans les mains,
+
+31
+00:00:54,600 --> 00:00:56,600
+et on renverse tous les plots adverses.
+
+32
+00:00:57,000 --> 00:00:58,260
+Enregistre cette vidéo pour
+
+33
+00:00:58,280 --> 00:00:59,640
+ta prochaine séance de sport,
+
+34
+00:00:59,660 --> 00:01:01,700
+et abonne-toi à Anim en poche !
