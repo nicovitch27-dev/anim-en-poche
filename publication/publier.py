@@ -349,7 +349,10 @@ def main():
     args = ap.parse_args()
 
     if args.refaire_miniature:
-        return refaire_miniature(args.refaire_miniature)
+        dossiers = args.refaire_miniature.replace(",", " ").split()
+        if dossiers == ["toutes"]:
+            dossiers = [d for d in lire_registre()["publiees"] if miniature_169(d)]
+        return max(refaire_miniature(d) for d in dossiers)
 
     maintenant = datetime.now(PARIS)
     aujourdhui = maintenant.date().isoformat()
@@ -494,7 +497,8 @@ def refaire_miniature(dossier):
         print(f"Pas de vidéo YouTube enregistrée pour {dossier}")
         return 1
     with tempfile.TemporaryDirectory() as tmp:
-        image = generer_miniature.generer(entree["titre"], str(Path(tmp) / "miniature.jpg"))
+        image = miniature_169(dossier)  # nouvelle miniature illustrée si elle existe
+        image = str(image) if image else generer_miniature.generer(entree["titre"], str(Path(tmp) / "miniature.jpg"))
         note = youtube.miniature(vid, image)
     discord.envoyer(f"🖼️ Miniature YouTube de **{entree['titre']}** : {note} https://youtu.be/{vid}")
     return 0 if "ok" in note else 1
