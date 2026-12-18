@@ -1,0 +1,107 @@
+1
+00:00:00,030 --> 00:00:01,210
+La balle assise !
+
+2
+00:00:01,960 --> 00:00:03,690
+Le but du jeu est d'être le
+
+3
+00:00:03,710 --> 00:00:05,250
+dernier joueur encore debout.
+
+4
+00:00:05,470 --> 00:00:07,200
+Tous les joueurs se dispersent dans le terrain.
+
+5
+00:00:07,220 --> 00:00:10,040
+Au top départ, le ballon est lancé au milieu !
+
+6
+00:00:10,650 --> 00:00:11,910
+Un joueur récupère le ballon
+
+7
+00:00:11,930 --> 00:00:13,168
+et vise un autre joueur.
+
+8
+00:00:13,188 --> 00:00:15,230
+S'il le touche, le joueur touché s'assoit,
+
+9
+00:00:15,250 --> 00:00:16,568
+là où il a été touché.
+
+10
+00:00:17,160 --> 00:00:17,760
+Attention,
+
+11
+00:00:17,780 --> 00:00:18,780
+le tir ne compte pas si le
+
+12
+00:00:18,800 --> 00:00:20,240
+ballon est attrapé au vol,
+
+13
+00:00:20,260 --> 00:00:21,880
+s'il a rebondi par terre avant de toucher,
+
+14
+00:00:21,900 --> 00:00:23,040
+ou s'il touche la tête.
+
+15
+00:00:23,680 --> 00:00:24,900
+Un joueur assis peut se relever
+
+16
+00:00:24,920 --> 00:00:26,260
+s'il attrape le ballon au vol,
+
+17
+00:00:26,280 --> 00:00:27,142
+sans rebond.
+
+18
+00:00:27,162 --> 00:00:28,942
+Il revient alors dans la partie !
+
+19
+00:00:29,840 --> 00:00:31,427
+Petit à petit, les joueurs s'assoient.
+
+20
+00:00:31,447 --> 00:00:33,507
+Le dernier joueur encore debout a gagné !
+
+21
+00:00:34,120 --> 00:00:37,030
+Il te faut seulement un ballon, un terrain délimité,
+
+22
+00:00:37,050 --> 00:00:38,970
+et autant de joueurs que tu veux.
+
+23
+00:00:41,350 --> 00:00:43,146
+À retenir : touché, tu t'assois.
+
+24
+00:00:43,166 --> 00:00:45,413
+Tu attrapes le ballon au vol, tu te relèves.
+
+25
+00:00:45,433 --> 00:00:47,173
+Le dernier debout gagne !
+
+26
+00:00:50,370 --> 00:00:52,380
+Enregistre cette vidéo pour ta prochaine récré,
+
+27
+00:00:52,400 --> 00:00:54,320
+et abonne-toi à Anim en poche !
