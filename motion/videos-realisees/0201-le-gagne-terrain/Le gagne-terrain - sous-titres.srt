@@ -1,0 +1,135 @@
+1
+00:00:00,010 --> 00:00:01,310
+Le gagne-terrain !
+
+2
+00:00:01,970 --> 00:00:03,660
+Le but du jeu est de gagner du terrain en
+
+3
+00:00:03,680 --> 00:00:05,540
+envoyant le ballon le plus loin possible,
+
+4
+00:00:05,560 --> 00:00:07,320
+jusqu'à passer la ligne de fond adverse.
+
+5
+00:00:07,760 --> 00:00:09,020
+Trace un terrain coupé en
+
+6
+00:00:09,040 --> 00:00:10,391
+deux par une ligne au milieu.
+
+7
+00:00:10,411 --> 00:00:12,151
+Chaque équipe se place dans sa moitié,
+
+8
+00:00:12,171 --> 00:00:13,011
+face à l'autre.
+
+9
+00:00:13,500 --> 00:00:15,280
+Une équipe lance le ballon le plus
+
+10
+00:00:15,300 --> 00:00:17,115
+loin possible dans le camp adverse.
+
+11
+00:00:17,135 --> 00:00:19,515
+À la main, ou au pied, selon ta version.
+
+12
+00:00:20,540 --> 00:00:21,570
+Le ballon repart toujours de
+
+13
+00:00:21,590 --> 00:00:23,335
+l'endroit exact où il a été arrêté.
+
+14
+00:00:23,355 --> 00:00:26,012
+Cas numéro un : les rouges l'arrêtent tout de suite.
+
+15
+00:00:26,032 --> 00:00:26,972
+Ils relancent de là,
+
+16
+00:00:26,992 --> 00:00:28,981
+près de la ligne du milieu : bien joué !
+
+17
+00:00:29,001 --> 00:00:29,941
+Cas numéro deux :
+
+18
+00:00:29,961 --> 00:00:31,788
+ils le laissent rouler jusqu'au fond.
+
+19
+00:00:31,808 --> 00:00:33,028
+Ils doivent relancer de là-bas :
+
+20
+00:00:33,048 --> 00:00:34,068
+ils perdent du terrain !
+
+21
+00:00:35,150 --> 00:00:37,329
+Alors, arrête le ballon le plus tôt possible,
+
+22
+00:00:37,349 --> 00:00:39,505
+et renvoie-le le plus loin possible.
+
+23
+00:00:39,525 --> 00:00:41,325
+Si le ballon franchit la ligne de fond adverse,
+
+24
+00:00:41,345 --> 00:00:43,085
+ton équipe marque un point !
+
+25
+00:00:44,430 --> 00:00:47,030
+Il te faut un ballon, et deux équipes.
+
+26
+00:00:48,380 --> 00:00:48,911
+À retenir :
+
+27
+00:00:48,931 --> 00:00:50,841
+on lance le ballon le plus loin
+
+28
+00:00:50,861 --> 00:00:52,580
+possible dans le camp adverse.
+
+29
+00:00:52,600 --> 00:00:54,692
+Il repart de l'endroit où il est arrêté.
+
+30
+00:00:54,712 --> 00:00:55,789
+Alors arrête-le vite !
+
+31
+00:00:55,809 --> 00:00:58,309
+Et s'il passe la ligne de fond, c'est un point !
+
+32
+00:00:58,930 --> 00:01:00,180
+Enregistre cette vidéo pour
+
+33
+00:01:00,200 --> 00:01:01,560
+ta prochaine séance de sport,
+
+34
+00:01:01,580 --> 00:01:03,620
+et abonne-toi à Anim en poche !
