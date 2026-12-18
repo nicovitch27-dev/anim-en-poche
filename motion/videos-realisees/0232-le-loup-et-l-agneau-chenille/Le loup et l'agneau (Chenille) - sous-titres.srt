@@ -1,0 +1,107 @@
+1
+00:00:00,030 --> 00:00:01,510
+Le loup et l'agneau !
+
+2
+00:00:02,060 --> 00:00:03,100
+Le but du jeu est de toucher
+
+3
+00:00:03,120 --> 00:00:04,120
+l'agneau au bout de la chenille,
+
+4
+00:00:04,140 --> 00:00:05,220
+ou de le protéger.
+
+5
+00:00:05,990 --> 00:00:07,965
+Trace un grand cercle.
+
+6
+00:00:07,985 --> 00:00:09,885
+Six joueurs forment une chenille au centre,
+
+7
+00:00:09,905 --> 00:00:11,160
+en se tenant par la taille.
+
+8
+00:00:11,180 --> 00:00:13,740
+Les autres se placent autour : ce sont les loups.
+
+9
+00:00:14,170 --> 00:00:15,960
+Le premier de la chenille, c'est le berger.
+
+10
+00:00:15,980 --> 00:00:17,360
+Le tout dernier, c'est l'agneau :
+
+11
+00:00:17,380 --> 00:00:18,940
+c'est lui que les loups veulent toucher !
+
+12
+00:00:19,430 --> 00:00:20,990
+Les loups se font des passes,
+
+13
+00:00:21,010 --> 00:00:22,445
+pour tirer sur l'agneau.
+
+14
+00:00:22,465 --> 00:00:24,965
+La chenille se déplace, pour protéger sa queue.
+
+15
+00:00:26,155 --> 00:00:27,375
+Cas numéro un :
+
+16
+00:00:27,395 --> 00:00:29,503
+le berger bloque le ballon avec ses mains.
+
+17
+00:00:29,523 --> 00:00:30,634
+Bien joué !
+
+18
+00:00:30,654 --> 00:00:33,085
+Cas numéro deux : l'agneau est touché.
+
+19
+00:00:33,105 --> 00:00:35,485
+Il est éliminé, et quitte la chenille.
+
+20
+00:00:36,855 --> 00:00:39,235
+Il te faut un ballon, et au moins dix joueurs.
+
+21
+00:00:40,535 --> 00:00:43,195
+À retenir : la chenille se tient par la taille.
+
+22
+00:00:43,215 --> 00:00:45,750
+Les loups visent le dernier, l'agneau.
+
+23
+00:00:45,770 --> 00:00:47,846
+Le berger peut bloquer avec les mains.
+
+24
+00:00:47,866 --> 00:00:49,766
+Et l'agneau touché est éliminé !
+
+25
+00:00:51,290 --> 00:00:52,580
+Enregistre cette vidéo pour
+
+26
+00:00:52,600 --> 00:00:54,160
+ta prochaine séance de sport,
+
+27
+00:00:54,180 --> 00:00:56,240
+et abonne-toi à Anim en poche !
