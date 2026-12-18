@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:01,160
+Les infectés !
+
+2
+00:00:02,020 --> 00:00:04,010
+Le but du jeu est d'être le dernier humain
+
+3
+00:00:04,030 --> 00:00:05,990
+à ne pas se faire toucher par les zombies.
+
+4
+00:00:06,290 --> 00:00:08,344
+On désigne deux joueurs : ce sont les zombies !
+
+5
+00:00:08,364 --> 00:00:09,744
+Tous les autres sont des humains,
+
+6
+00:00:09,764 --> 00:00:10,964
+dispersés dans le terrain.
+
+7
+00:00:11,520 --> 00:00:13,450
+Les deux zombies se font des passes avec le ballon,
+
+8
+00:00:13,470 --> 00:00:14,870
+pour se rapprocher des humains.
+
+9
+00:00:15,510 --> 00:00:17,570
+Quand un zombie a le ballon en main,
+
+10
+00:00:17,590 --> 00:00:19,525
+il peut toucher un humain à sa portée.
+
+11
+00:00:19,545 --> 00:00:21,905
+L'humain touché devient zombie à son tour !
+
+12
+00:00:22,450 --> 00:00:23,150
+Attention :
+
+13
+00:00:23,170 --> 00:00:25,710
+on ne lance jamais le ballon sur un humain,
+
+14
+00:00:25,730 --> 00:00:26,714
+ça ne compte pas !
+
+15
+00:00:26,734 --> 00:00:28,334
+On touche toujours ballon en main.
+
+16
+00:00:28,910 --> 00:00:30,915
+Et si un zombie court avec le ballon ?
+
+17
+00:00:30,935 --> 00:00:31,470
+Stop !
+
+18
+00:00:31,490 --> 00:00:33,890
+Interdit de se déplacer en tenant le ballon.
+
+19
+00:00:33,910 --> 00:00:35,730
+Pour avancer, il faut faire une passe !
+
+20
+00:00:36,792 --> 00:00:38,112
+Les zombies doivent se coordonner :
+
+21
+00:00:38,132 --> 00:00:39,372
+ils encerclent un humain,
+
+22
+00:00:39,392 --> 00:00:41,192
+puis se passent le ballon pour le toucher.
+
+23
+00:00:42,292 --> 00:00:43,182
+Petit à petit,
+
+24
+00:00:43,202 --> 00:00:45,054
+les humains deviennent tous des zombies.
+
+25
+00:00:45,074 --> 00:00:46,814
+Le dernier humain libre a gagné !
+
+26
+00:00:47,732 --> 00:00:48,452
+Variante :
+
+27
+00:00:48,472 --> 00:00:51,499
+le zombie qui tient le ballon peut faire trois pas.
+
+28
+00:00:51,519 --> 00:00:54,279
+Un, deux, trois, et il touche !
+
+29
+00:00:55,600 --> 00:00:57,920
+Il te faut un seul ballon, tout ton groupe,
+
+30
+00:00:57,940 --> 00:00:59,920
+et deux joueurs pour commencer en zombies.
+
+31
+00:01:00,880 --> 00:01:02,980
+À retenir : les zombies se font des passes,
+
+32
+00:01:03,000 --> 00:01:04,340
+touchent ballon en main,
+
+33
+00:01:04,360 --> 00:01:05,971
+et ne bougent jamais avec le ballon.
+
+34
+00:01:05,991 --> 00:01:07,991
+Le dernier humain libre gagne !
+
+35
+00:01:08,570 --> 00:01:10,580
+Enregistre cette vidéo pour ta prochaine récré,
+
+36
+00:01:10,600 --> 00:01:12,520
+et abonne-toi à Anim en poche !
