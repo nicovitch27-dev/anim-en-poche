@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:01,170
+La balle nommée !
+
+2
+00:00:01,990 --> 00:00:03,300
+Le but du jeu est d'attraper le
+
+3
+00:00:03,320 --> 00:00:04,800
+ballon quand ton prénom est crié,
+
+4
+00:00:04,820 --> 00:00:06,720
+puis de viser un joueur pour l'éliminer.
+
+5
+00:00:06,980 --> 00:00:08,905
+Trace un grand cercle au sol.
+
+6
+00:00:08,925 --> 00:00:11,332
+Les joueurs se placent tout autour, sur la ligne.
+
+7
+00:00:11,352 --> 00:00:13,732
+Un lanceur se met au milieu, avec le ballon.
+
+8
+00:00:14,220 --> 00:00:14,921
+Le principe ?
+
+9
+00:00:14,941 --> 00:00:16,381
+Le lanceur crie un prénom,
+
+10
+00:00:16,401 --> 00:00:18,881
+et seul ce joueur a le droit d'attraper le ballon.
+
+11
+00:00:19,310 --> 00:00:21,420
+Le lanceur envoie le ballon très haut,
+
+12
+00:00:21,440 --> 00:00:22,583
+et crie : Léa !
+
+13
+00:00:22,603 --> 00:00:23,363
+Elle fonce,
+
+14
+00:00:23,383 --> 00:00:24,523
+les autres s'enfuient… et elle
+
+15
+00:00:24,543 --> 00:00:26,183
+l'attrape après le premier rebond !
+
+16
+00:00:27,070 --> 00:00:29,439
+Dès qu'elle a le ballon, elle crie : STOP !
+
+17
+00:00:29,459 --> 00:00:31,439
+Tout le monde se fige, comme une statue.
+
+18
+00:00:32,090 --> 00:00:34,181
+Léa a droit à trois pas : un, deux, trois !
+
+19
+00:00:34,201 --> 00:00:36,141
+Puis elle lance le ballon sur un joueur.
+
+20
+00:00:36,161 --> 00:00:36,906
+Touché ?
+
+21
+00:00:36,926 --> 00:00:38,246
+Il est éliminé !
+
+22
+00:00:39,476 --> 00:00:40,816
+Et si elle rate ?
+
+23
+00:00:40,836 --> 00:00:42,016
+Personne n'est éliminé :
+
+24
+00:00:42,036 --> 00:00:43,696
+tout le monde revient sur le cercle,
+
+25
+00:00:43,716 --> 00:00:45,676
+et on relance une nouvelle balle !
+
+26
+00:00:46,966 --> 00:00:47,436
+Pour jouer,
+
+27
+00:00:47,456 --> 00:00:48,456
+il te faut un seul ballon… et un
+
+28
+00:00:48,476 --> 00:00:49,996
+groupe de cinq ou six joueurs.
+
+29
+00:00:50,856 --> 00:00:51,736
+À retenir :
+
+30
+00:00:51,756 --> 00:00:54,157
+on lance le ballon très haut en criant un prénom.
+
+31
+00:00:54,177 --> 00:00:55,497
+Seul le joueur appelé l'attrape,
+
+32
+00:00:55,517 --> 00:00:56,527
+les autres s'enfuient.
+
+33
+00:00:56,547 --> 00:00:58,287
+Au STOP, tout le monde se fige.
+
+34
+00:00:58,307 --> 00:01:00,447
+Trois pas, on vise : touché, c'est éliminé !
+
+35
+00:01:00,936 --> 00:01:02,186
+Enregistre cette vidéo pour
+
+36
+00:01:02,206 --> 00:01:03,566
+ta prochaine séance de sport,
+
+37
+00:01:03,586 --> 00:01:05,626
+et abonne-toi à Anim en poche !
