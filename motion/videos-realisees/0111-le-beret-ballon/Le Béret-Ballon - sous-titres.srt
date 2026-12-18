@@ -1,0 +1,147 @@
+1
+00:00:00,030 --> 00:00:01,090
+Le béret-ballon !
+
+2
+00:00:01,930 --> 00:00:04,380
+Le but du jeu est de finir ta ronde en premier,
+
+3
+00:00:04,400 --> 00:00:05,820
+quand ton numéro est appelé.
+
+4
+00:00:06,030 --> 00:00:08,009
+Chaque équipe forme un grand cercle.
+
+5
+00:00:08,029 --> 00:00:08,749
+Au centre,
+
+6
+00:00:08,769 --> 00:00:11,190
+on pose un cerceau avec le ballon de l'équipe.
+
+7
+00:00:11,210 --> 00:00:12,430
+Chaque joueur a un numéro,
+
+8
+00:00:12,450 --> 00:00:14,390
+et les deux équipes ont les mêmes numéros.
+
+9
+00:00:14,870 --> 00:00:16,410
+L'animateur appelle un numéro.
+
+10
+00:00:16,430 --> 00:00:17,610
+Numéro trois !
+
+11
+00:00:17,630 --> 00:00:18,730
+Les deux joueurs numéro trois
+
+12
+00:00:18,750 --> 00:00:20,270
+foncent au centre de leur cercle,
+
+13
+00:00:20,290 --> 00:00:21,410
+et ramassent leur ballon.
+
+14
+00:00:21,840 --> 00:00:24,230
+Du centre, il fait une passe à chaque coéquipier,
+
+15
+00:00:24,250 --> 00:00:25,669
+dans l'ordre du cercle.
+
+16
+00:00:25,689 --> 00:00:27,469
+Le coéquipier lui renvoie le ballon,
+
+17
+00:00:27,489 --> 00:00:28,849
+et on passe au suivant.
+
+18
+00:00:29,730 --> 00:00:30,920
+Tout le monde a eu le ballon ?
+
+19
+00:00:30,940 --> 00:00:32,300
+Alors il le repose dans le cerceau,
+
+20
+00:00:32,320 --> 00:00:33,995
+et retourne vite à sa place.
+
+21
+00:00:34,015 --> 00:00:36,235
+Le premier qui a fini sa ronde gagne !
+
+22
+00:00:37,300 --> 00:00:39,270
+Attention : on n'oublie personne !
+
+23
+00:00:39,290 --> 00:00:40,310
+Si on saute un coéquipier,
+
+24
+00:00:40,330 --> 00:00:41,210
+la ronde n'est pas finie :
+
+25
+00:00:41,230 --> 00:00:42,251
+il faut lui faire la passe.
+
+26
+00:00:42,271 --> 00:00:43,831
+Et si on revient à sa place avec le ballon,
+
+27
+00:00:43,851 --> 00:00:44,611
+ce n'est pas terminé :
+
+28
+00:00:44,631 --> 00:00:46,651
+on le repose d'abord dans le cerceau !
+
+29
+00:00:48,332 --> 00:00:49,612
+Il te faut deux ballons,
+
+30
+00:00:49,632 --> 00:00:51,552
+deux cerceaux, et deux équipes.
+
+31
+00:00:52,822 --> 00:00:54,672
+À retenir : à l'appel de ton numéro,
+
+32
+00:00:54,692 --> 00:00:55,572
+tu prends ton ballon.
+
+33
+00:00:55,592 --> 00:00:57,628
+Tu fais une passe à chaque coéquipier, dans l'ordre.
+
+34
+00:00:57,648 --> 00:00:59,828
+Tu reposes le ballon dans le cerceau,
+
+35
+00:00:59,848 --> 00:01:01,788
+et le premier qui a fini sa ronde gagne !
+
+36
+00:01:02,332 --> 00:01:04,342
+Enregistre cette vidéo pour ta prochaine récré,
+
+37
+00:01:04,362 --> 00:01:06,282
+et abonne-toi à Anim en poche !
