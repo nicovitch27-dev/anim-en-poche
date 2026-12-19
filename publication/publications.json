@@ -4877,6 +4877,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0064-la-piraterie/La%20Piraterie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0064-la-piraterie.jpg\n3. **Titre** : `La Piraterie : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/la-piraterie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Piraterie, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Les pirates doivent traverser la mer pour atteindre le trésor, mais l'eau est pleine de requins ! Chaque équipe n'a que deux radeaux, deux tapis qu'il faut faire avancer l'un devant l'autre. Toute l'équipe doit rester dessus et atteindre l'île. Un défi de coopération et d'équilibre. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0065-factory-line": {
+      "date": "2026-12-19",
+      "creneau": 18,
+      "titre": "Factory Line",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "lia8-1RGgCg",
+          "lien": "https://youtu.be/lia8-1RGgCg",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "BLY-ZUKk5LE",
+          "lien": "https://youtu.be/BLY-ZUKk5LE",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7721062689161955331",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« Factory Line » : jeu coopératif pour enfants, tous âges.\nDes objets sont à déplacer de la zone A à la zone B. Contrainte : les objets ne peuvent être transmis qu'avec les pieds et les jambes (aucune main, aucun bras). Les joueurs en ligne se passent les objets avec les…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18141003179500393",
+          "lien": "https://www.instagram.com/reel/DhI1FKlhVHW/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "3364460823762698",
+          "lien": "https://www.facebook.com/reel/3364460823762698",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0065-factory-line/Factory%20Line%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0065-factory-line.jpg\n3. **Titre** : `Factory Line : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/factory-line`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nFactory Line, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des objets sont à déplacer de la zone A à la zone B. Contrainte : les objets ne peuvent être transmis qu'avec les pieds et les jambes (aucune main, aucun bras). Les joueurs en ligne se passent les objets avec les pieds, allongés, assis ou accroupis selon les objets. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
