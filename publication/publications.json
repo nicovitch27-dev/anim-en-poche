@@ -4918,6 +4918,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0065-factory-line/Factory%20Line%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0065-factory-line.jpg\n3. **Titre** : `Factory Line : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/factory-line`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nFactory Line, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des objets sont à déplacer de la zone A à la zone B. Contrainte : les objets ne peuvent être transmis qu'avec les pieds et les jambes (aucune main, aucun bras). Les joueurs en ligne se passent les objets avec les pieds, allongés, assis ou accroupis selon les objets. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0066-le-point-en-commun": {
+      "date": "2026-12-20",
+      "creneau": 12,
+      "titre": "Le point En Commun",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "fgKdrMhxsZg",
+          "lien": "https://youtu.be/fgKdrMhxsZg",
+          "note": "(miniature ok) (playlist « Jeux de connaissance pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "TQKWRwTOCzo",
+          "lien": "https://youtu.be/TQKWRwTOCzo",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7721340605582608406",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de connaissance sans matériel, prêt en 30 secondes 👇\n« Le point En Commun » : jeu de connaissance pour enfants, tous âges, sans matériel.\nEn cercle, chaque joueur observe son voisin de droite et trouve un point commun VISIBLE avec lui (couleur de vêtements, accessoire...). Il le présente. Deuxième tour : trouver un point commun NON visible (goût…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #briseglace #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18105006218539714",
+          "lien": "https://www.instagram.com/reel/DhKwlRZAxX8/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "992831383684189",
+          "lien": "https://www.facebook.com/reel/992831383684189",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0066-le-point-en-commun/Le%20point%20En%20Commun%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0066-le-point-en-commun.jpg\n3. **Titre** : `Le point En Commun : jeu de connaissance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-connaissance/le-point-en-commun`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe point En Commun, jeu de connaissance pour enfants, tous âges, sans matériel : la règle du jeu expliquée en vidéo. En cercle, chaque joueur observe son voisin de droite et trouve un point commun VISIBLE avec lui (couleur de vêtements, accessoire...). Il le présente. Deuxième tour : trouver un point commun NON visible (goût, habitude, vécu...). Découverte mutuelle et sens de l'observation. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -5009,6 +5050,12 @@
       "date": "2026-12-14",
       "titre": "8 autres bricolages de Noël 🎄",
       "id": "p_inbox_url~v2.7719114876282931222",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "tour-du-monde-1": {
+      "date": "2026-12-20",
+      "titre": "8 bricolages du tour du monde faciles 🌍",
+      "id": "p_inbox_url~v2.7721341639700318230",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
