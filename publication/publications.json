@@ -5041,6 +5041,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0069-la-foret-magique/La%20for%C3%AAt%20Magique%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0069-la-foret-magique.jpg\n3. **Titre** : `La forêt Magique : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/la-foret-magique`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa forêt Magique, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur tient un bâton vertical (le doigt posé sur l'extrémité supérieure). Au signal, chacun lâche son bâton et se déplace d'un pas vers la droite pour attraper le bâton de son voisin avant qu'il ne touche le sol. Tous les bâtons doivent être rattrapés simultanément. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0070-les-ours-polaires": {
+      "date": "2026-12-21",
+      "creneau": 18,
+      "titre": "Les Ours Polaires",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "G9f4MikFlMs",
+          "lien": "https://youtu.be/G9f4MikFlMs",
+          "note": "(miniature ok) (playlist « Jeux dynamiques pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "PwaJtaPyaWg",
+          "lien": "https://youtu.be/PwaJtaPyaWg",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7721805199685355542",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu dynamique à tester avec ton groupe 👇\n« Les Ours Polaires » : jeu dynamique pour enfants, tous âges.\nDes cerceaux (les banquises) sont au sol. Les ours polaires circulent entre eux. Quand l'animateur crie Vague !, tous courent vers une banquise. Pas de place de libre = on partage. Après chaque vague, l'animateur…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdynamiques #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18131535098038297",
+          "lien": "https://www.instagram.com/reel/DhN-xgwPhxr/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "29579975888320959",
+          "lien": "https://www.facebook.com/reel/29579975888320959",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0070-les-ours-polaires/Les%20Ours%20Polaires%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0070-les-ours-polaires.jpg\n3. **Titre** : `Les Ours Polaires : jeu dynamique pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-dynamiques/les-ours-polaires`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes Ours Polaires, jeu dynamique pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des cerceaux (les banquises) sont au sol. Les ours polaires circulent entre eux. Quand l'animateur crie Vague !, tous courent vers une banquise. Pas de place de libre = on partage. Après chaque vague, l'animateur retire un cerceau. La banquise rétrécit mais personne n'est éliminé. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
