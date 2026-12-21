@@ -5000,6 +5000,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0068-les-statues-au-musee/Les%20statues%20Au%20Mus%C3%A9e%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0068-les-statues-au-musee.jpg\n3. **Titre** : `Les statues Au Musée : jeu d'expression pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-d-expression/les-statues-au-musee`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes statues Au Musée, jeu d'expression pour enfants, tous âges : la règle du jeu expliquée en vidéo. Un parleur décrit la position exacte d'une statue (un joueur posé dans une position précise) à un autre joueur qui a les yeux bandés. L'aveugle doit reproduire exactement la même pose. Description très précise des angles des bras, des jambes, de la tête... Puis on compare. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0069-la-foret-magique": {
+      "date": "2026-12-21",
+      "creneau": 12,
+      "titre": "La forêt Magique",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "wPYYI05A0iA",
+          "lien": "https://youtu.be/wPYYI05A0iA",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "u_ELTpoEGHY",
+          "lien": "https://youtu.be/u_ELTpoEGHY",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7721712786955110422",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« La forêt Magique » : jeu coopératif pour enfants, tous âges.\nChaque joueur tient un bâton vertical (le doigt posé sur l'extrémité supérieure). Au signal, chacun lâche son bâton et se déplace d'un pas vers la droite pour attraper le bâton de son voisin avant qu'il ne touche le…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18119926016151171",
+          "lien": "https://www.instagram.com/reel/DhNVv8ku3ql/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1153946527519135",
+          "lien": "https://www.facebook.com/reel/1153946527519135",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0069-la-foret-magique/La%20for%C3%AAt%20Magique%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0069-la-foret-magique.jpg\n3. **Titre** : `La forêt Magique : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/la-foret-magique`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa forêt Magique, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Chaque joueur tient un bâton vertical (le doigt posé sur l'extrémité supérieure). Au signal, chacun lâche son bâton et se déplace d'un pas vers la droite pour attraper le bâton de son voisin avant qu'il ne touche le sol. Tous les bâtons doivent être rattrapés simultanément. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
