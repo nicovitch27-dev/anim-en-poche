@@ -1,0 +1,123 @@
+1
+00:00:00,100 --> 00:00:00,980
+La calculette :
+
+2
+00:00:01,000 --> 00:00:03,060
+un nombre secret voyage dans la colonne,
+
+3
+00:00:03,080 --> 00:00:04,180
+sans un seul mot !
+
+4
+00:00:04,857 --> 00:00:05,637
+Le but du jeu :
+
+5
+00:00:05,657 --> 00:00:07,257
+transmettre un nombre à trois chiffres,
+
+6
+00:00:07,277 --> 00:00:09,057
+du dernier joueur jusqu'au premier !
+
+7
+00:00:10,557 --> 00:00:11,497
+Pas de matériel :
+
+8
+00:00:11,517 --> 00:00:14,717
+juste un groupe de joueurs concentrés, dès huit ans.
+
+9
+00:00:15,641 --> 00:00:17,741
+Les joueurs se placent en colonne,
+
+10
+00:00:17,761 --> 00:00:19,401
+les uns derrière les autres.
+
+11
+00:00:20,861 --> 00:00:22,561
+L'animateur donne un nombre en
+
+12
+00:00:22,581 --> 00:00:24,561
+secret au dernier de la colonne :
+
+13
+00:00:24,581 --> 00:00:25,881
+deux cent trente et un.
+
+14
+00:00:26,412 --> 00:00:27,172
+Sans parler,
+
+15
+00:00:27,192 --> 00:00:29,212
+il tape sur l'épaule gauche du joueur de devant :
+
+16
+00:00:29,232 --> 00:00:30,872
+deux fois, pour les centaines.
+
+17
+00:00:31,508 --> 00:00:33,308
+Puis il tape doucement sur la tête :
+
+18
+00:00:33,328 --> 00:00:35,548
+trois fois, pour les dizaines.
+
+19
+00:00:36,189 --> 00:00:38,089
+Et enfin sur l'épaule droite :
+
+20
+00:00:38,109 --> 00:00:40,209
+une seule fois, pour les unités.
+
+21
+00:00:40,808 --> 00:00:44,248
+Celui qui a reçu le message le transmet à son tour,
+
+22
+00:00:44,268 --> 00:00:46,948
+et le nombre remonte toute la colonne.
+
+23
+00:00:47,474 --> 00:00:50,538
+Le premier annonce le nombre à voix haute.
+
+24
+00:00:50,558 --> 00:00:51,538
+Est-ce le bon ?
+
+25
+00:00:53,141 --> 00:00:55,301
+Conseil : restez bien concentrés,
+
+26
+00:00:55,321 --> 00:00:57,121
+et tapez toujours tout doucement !
+
+27
+00:00:57,715 --> 00:01:00,435
+À retenir : épaule gauche, les centaines,
+
+28
+00:01:00,455 --> 00:01:03,855
+la tête, les dizaines, épaule droite, les unités !
+
+29
+00:01:05,245 --> 00:01:06,585
+Enregistre cette vidéo pour
+
+30
+00:01:06,605 --> 00:01:07,805
+ta prochaine séance de sport,
+
+31
+00:01:07,825 --> 00:01:09,645
+et abonne-toi à Anim en poche !
