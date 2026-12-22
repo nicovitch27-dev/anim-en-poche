@@ -1,0 +1,119 @@
+1
+00:00:00,100 --> 00:00:01,760
+La machine à laver : appuie sur le bouton,
+
+2
+00:00:01,780 --> 00:00:03,460
+et trouve celle qui est en panne !
+
+3
+00:00:03,651 --> 00:00:04,531
+Le but du jeu :
+
+4
+00:00:04,551 --> 00:00:06,651
+le réparateur doit trouver la machine cassée,
+
+5
+00:00:06,671 --> 00:00:07,731
+en trois essais !
+
+6
+00:00:09,676 --> 00:00:11,776
+Pas de matériel : juste un groupe d'enfants,
+
+7
+00:00:11,796 --> 00:00:13,456
+en cercle, dès six ans.
+
+8
+00:00:14,450 --> 00:00:16,390
+Les enfants forment un cercle :
+
+9
+00:00:16,410 --> 00:00:17,870
+ce sont des machines à laver !
+
+10
+00:00:18,487 --> 00:00:20,807
+Ils placent une main au-dessus de l'autre,
+
+11
+00:00:20,827 --> 00:00:22,027
+devant le torse.
+
+12
+00:00:22,707 --> 00:00:25,007
+Le nez, c'est le bouton : quand on appuie dessus,
+
+13
+00:00:25,027 --> 00:00:26,707
+les bras tournent, la machine fonctionne !
+
+14
+00:00:27,484 --> 00:00:29,564
+Un réparateur sort de la salle.
+
+15
+00:00:29,584 --> 00:00:33,364
+En secret, le groupe choisit la machine cassée.
+
+16
+00:00:33,928 --> 00:00:36,248
+Quand on appuiera sur son nez, elle ne tournera pas,
+
+17
+00:00:36,268 --> 00:00:37,608
+ou fera n'importe quoi :
+
+18
+00:00:37,628 --> 00:00:40,208
+des bruits bizarres, des tremblements !
+
+19
+00:00:40,786 --> 00:00:41,906
+Le réparateur revient,
+
+20
+00:00:41,926 --> 00:00:44,269
+et teste les machines en appuyant sur les nez.
+
+21
+00:00:44,289 --> 00:00:46,129
+Il a trois chances pour trouver !
+
+22
+00:00:47,943 --> 00:00:51,003
+Ensuite, la machine cassée devient réparateur,
+
+23
+00:00:51,023 --> 00:00:53,363
+et le groupe choisit une nouvelle panne.
+
+24
+00:00:53,963 --> 00:00:56,143
+Conseil : encouragez les bruitages,
+
+25
+00:00:56,163 --> 00:00:58,823
+et les pannes les plus originales !
+
+26
+00:00:59,343 --> 00:01:02,083
+À retenir : on appuie sur le nez, les bras tournent,
+
+27
+00:01:02,103 --> 00:01:04,163
+et le réparateur a trois chances !
+
+28
+00:01:05,683 --> 00:01:07,023
+Enregistre cette vidéo pour
+
+29
+00:01:07,043 --> 00:01:08,243
+ta prochaine séance de sport,
+
+30
+00:01:08,263 --> 00:01:10,083
+et abonne-toi à Anim en poche !
