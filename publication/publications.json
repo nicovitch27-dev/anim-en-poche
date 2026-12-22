@@ -5123,6 +5123,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0071-le-chien-et-l-aveugle/Le%20chien%20Et%20L%27aveugle%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0071-le-chien-et-l-aveugle.jpg\n3. **Titre** : `Le chien Et L'aveugle : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/le-chien-et-l-aveugle`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe chien Et L'aveugle, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Par deux. L'aveugle (yeux bandés) et le chien (yeux ouverts) élaborent ensemble un code sonore secret : 1 claquement = tourner à droite, 2 = à gauche, sifflement = stop... Le chien guide l'aveugle à travers un espace ou un parcours uniquement avec ce code. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0072-les-animaux-de-la-ferme": {
+      "date": "2026-12-22",
+      "creneau": 18,
+      "titre": "Les animaux de la Ferme",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "zQr6dMMkIro",
+          "lien": "https://youtu.be/zQr6dMMkIro",
+          "note": "(miniature ok) (playlist « Jeux de confiance pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "GE2Qc2A_46w",
+          "lien": "https://youtu.be/GE2Qc2A_46w",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7722176793075599363",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de confiance à tester avec ton groupe 👇\n« Les animaux de la Ferme » : jeu de confiance pour enfants, tous âges.\nLe fermier (yeux bandés) est placé au centre d'un large cercle. Chaque joueur du cercle a reçu secrètement le nom d'un animal de ferme et doit en imiter le cri. Le fermier tourne et s'approche des cris. Il doit trouver…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxdeconfiance #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18217295185365260",
+          "lien": "https://www.instagram.com/reel/DhQjw7ABZrb/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1180414964633130",
+          "lien": "https://www.facebook.com/reel/1180414964633130",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0072-les-animaux-de-la-ferme/Les%20animaux%20de%20la%20Ferme%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0072-les-animaux-de-la-ferme.jpg\n3. **Titre** : `Les animaux de la Ferme : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/les-animaux-de-la-ferme`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes animaux de la Ferme, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Le fermier (yeux bandés) est placé au centre d'un large cercle. Chaque joueur du cercle a reçu secrètement le nom d'un animal de ferme et doit en imiter le cri. Le fermier tourne et s'approche des cris. Il doit trouver son animal attitré (accord préalable) parmi tous les cris. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
