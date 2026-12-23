@@ -1,0 +1,56 @@
+name: Miniatures des vidéos en ligne
+
+# Lancement à la main : pose les miniatures illustrées sur les vidéos déjà publiées (YouTube, Short, Facebook)
+on:
+  workflow_dispatch:
+    inputs:
+      dossiers:
+        description: "Dossiers à traiter, séparés par des virgules (vide = toutes les vidéos restantes)"
+        type: string
+        default: ""
+      reseaux:
+        description: "Réseaux, séparés par des virgules"
+        type: string
+        default: "youtube,youtube_short,facebook"
+      max_youtube:
+        description: "Nombre maximum de miniatures YouTube (quota du jour)"
+        type: string
+        default: "110"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: miniatures
+  cancel-in-progress: false
+
+jobs:
+  miniatures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Poser les miniatures
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DOSSIERS: ${{ inputs.dossiers }}
+          RESEAUX: ${{ inputs.reseaux }}
+          MAX_YT: ${{ inputs.max_youtube }}
+        run: python publication/miniatures_maj.py --dossiers "$DOSSIERS" --reseaux "$RESEAUX" --max-youtube "$MAX_YT"
+      - name: Enregistrer ce qui est fait
+        if: always()
+        run: |
+          git config user.name "anim-en-poche-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publication/miniatures_posees.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Miniatures posées sur les vidéos en ligne" && git pull --rebase -q && git push)
