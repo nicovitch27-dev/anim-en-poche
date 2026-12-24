@@ -5246,6 +5246,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0074-les-freres-siamois/Les%20Fr%C3%A8res%20Siamois%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0074-les-freres-siamois.jpg\n3. **Titre** : `Les Frères Siamois : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/les-freres-siamois`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes Frères Siamois, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Les frères siamois avancent face à face, un rouleau d'essuie-tout coincé entre leurs ventres. Ils doivent faire un slalom aller et retour sans toucher le rouleau avec les mains et sans le faire tomber. Un défi de coordination à deux, très drôle à regarder. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0075-le-co-pilote": {
+      "date": "2026-12-24",
+      "creneau": 12,
+      "titre": "Le Co-Pilote",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "VSUKbb4nsGc",
+          "lien": "https://youtu.be/VSUKbb4nsGc",
+          "note": "(miniature ok) (playlist « Jeux de confiance pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "cx2JObtmkek",
+          "lien": "https://youtu.be/cx2JObtmkek",
+          "note": "(miniature refusée : {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"The user has uploaded too many thumbnails recently. Please try the request again later.\",\n    \"errors\")"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7722825810138220566",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de confiance à tester avec ton groupe 👇\n« Le Co-Pilote » : jeu de confiance pour enfants, tous âges.\nPar deux. Le guide se place derrière son partenaire aveugle (yeux bandés) et le tient par les épaules. Il oriente les épaules à droite ou gauche pour tourner, pousse doucement pour avancer, appuie des deux côtés pour…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxdeconfiance #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17919095850585298",
+          "lien": "https://www.instagram.com/reel/DhVEAvAACVg/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1945944293063404",
+          "lien": "https://www.facebook.com/reel/1945944293063404",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0075-le-co-pilote/Le%20Co-Pilote%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0075-le-co-pilote.jpg\n3. **Titre** : `Le Co-Pilote : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/le-co-pilote`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Co-Pilote, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Par deux. Le guide se place derrière son partenaire aveugle (yeux bandés) et le tient par les épaules. Il oriente les épaules à droite ou gauche pour tourner, pousse doucement pour avancer, appuie des deux côtés pour stopper. Parcours d'obstacles. Aucune parole : communication uniquement par les… Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim'…\n```"
+        }
+      }
     }
   },
   "carrousels": {
