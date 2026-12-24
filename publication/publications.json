@@ -5287,6 +5287,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0075-le-co-pilote/Le%20Co-Pilote%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0075-le-co-pilote.jpg\n3. **Titre** : `Le Co-Pilote : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/le-co-pilote`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Co-Pilote, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Par deux. Le guide se place derrière son partenaire aveugle (yeux bandés) et le tient par les épaules. Il oriente les épaules à droite ou gauche pour tourner, pousse doucement pour avancer, appuie des deux côtés pour stopper. Parcours d'obstacles. Aucune parole : communication uniquement par les… Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim'…\n```"
         }
       }
+    },
+    "0076-le-train-de-nuit": {
+      "date": "2026-12-24",
+      "creneau": 18,
+      "titre": "Le train De Nuit",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "wsag4lhIfcA",
+          "lien": "https://youtu.be/wsag4lhIfcA",
+          "note": "(miniature ok) (playlist « Jeux de confiance pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "T_JibTc9JzA",
+          "lien": "https://youtu.be/T_JibTc9JzA",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7722918623995496471",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de confiance à tester avec ton groupe 👇\n« Le train De Nuit » : jeu de confiance pour enfants, tous âges.\nUne locomotive (yeux ouverts) est en tête de file. Tous les autres (train, yeux bandés) se tiennent par les épaules. La locomotive guide le train oralement à travers un parcours : droite, gauche, stop, accélérer... Le…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxdeconfiance #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17919086454590022",
+          "lien": "https://www.instagram.com/reel/DhVtMMihy_C/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1843852926832178",
+          "lien": "https://www.facebook.com/reel/1843852926832178",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0076-le-train-de-nuit/Le%20train%20De%20Nuit%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0076-le-train-de-nuit.jpg\n3. **Titre** : `Le train De Nuit : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/le-train-de-nuit`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe train De Nuit, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Une locomotive (yeux ouverts) est en tête de file. Tous les autres (train, yeux bandés) se tiennent par les épaules. La locomotive guide le train oralement à travers un parcours : droite, gauche, stop, accélérer... Le train doit lui faire confiance aveuglément pour éviter les obstacles. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
+        }
+      }
     }
   },
   "carrousels": {
