@@ -5369,6 +5369,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0077-la-queue-du-dragon/La%20queue%20Du%20Dragon%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0077-la-queue-du-dragon.jpg\n3. **Titre** : `La queue Du Dragon : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-dragon`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa queue Du Dragon, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Deux files indiennes se font face. Chaque file forme un dragon (joueurs tenant les épaules). La tête de chaque dragon essaie de toucher la queue (dernier joueur) du dragon adverse. Les corps forment des barrières naturelles. La queue touchée = le dragon perd un anneau (le dernier joueur sort). Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
         }
       }
+    },
+    "0078-la-toupie": {
+      "date": "2026-12-25",
+      "creneau": 18,
+      "titre": "La Toupie",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "AajYE6s9u-Y",
+          "lien": "https://youtu.be/AajYE6s9u-Y",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "36Cb2Ohj-lo",
+          "lien": "https://youtu.be/36Cb2Ohj-lo",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7723289639284508694",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« La Toupie » : jeu de poursuite pour enfants, tous âges.\nLes joueurs forment un cercle (la toupie) en se tenant par les épaules. Un foulard dépasse dans le dos du dernier joueur. Un chasseur extérieur tente d'attraper ce foulard. La toupie tourne et se déplace collectivement…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17913649650334267",
+          "lien": "https://www.instagram.com/reel/DhYR9DEOr9H/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1057236850766409",
+          "lien": "https://www.facebook.com/reel/1057236850766409",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0078-la-toupie/La%20Toupie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0078-la-toupie.jpg\n3. **Titre** : `La Toupie : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-toupie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Toupie, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Les joueurs forment un cercle (la toupie) en se tenant par les épaules. Un foulard dépasse dans le dos du dernier joueur. Un chasseur extérieur tente d'attraper ce foulard. La toupie tourne et se déplace collectivement pour que le foulard reste inaccessible. Le chasseur a 2 minutes. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
