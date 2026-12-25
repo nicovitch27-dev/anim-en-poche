@@ -5328,6 +5328,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0076-le-train-de-nuit/Le%20train%20De%20Nuit%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0076-le-train-de-nuit.jpg\n3. **Titre** : `Le train De Nuit : jeu de confiance pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-confiance/le-train-de-nuit`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe train De Nuit, jeu de confiance pour enfants, tous âges : la règle du jeu expliquée en vidéo. Une locomotive (yeux ouverts) est en tête de file. Tous les autres (train, yeux bandés) se tiennent par les épaules. La locomotive guide le train oralement à travers un parcours : droite, gauche, stop, accélérer... Le train doit lui faire confiance aveuglément pour éviter les obstacles. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
         }
       }
+    },
+    "0077-la-queue-du-dragon": {
+      "date": "2026-12-25",
+      "creneau": 12,
+      "titre": "La queue Du Dragon",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "BfsZn9pTMaU",
+          "lien": "https://youtu.be/BfsZn9pTMaU",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "jnJawMJ2_cc",
+          "lien": "https://youtu.be/jnJawMJ2_cc",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7723196790715222039",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« La queue Du Dragon » : jeu de poursuite pour enfants, tous âges.\nDeux files indiennes se font face. Chaque file forme un dragon (joueurs tenant les épaules). La tête de chaque dragon essaie de toucher la queue (dernier joueur) du dragon adverse. Les corps forment des barrières…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18006760988812658",
+          "lien": "https://www.instagram.com/reel/DhXo2trhyXL/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1215729164206235",
+          "lien": "https://www.facebook.com/reel/1215729164206235",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0077-la-queue-du-dragon/La%20queue%20Du%20Dragon%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0077-la-queue-du-dragon.jpg\n3. **Titre** : `La queue Du Dragon : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-dragon`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa queue Du Dragon, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Deux files indiennes se font face. Chaque file forme un dragon (joueurs tenant les épaules). La tête de chaque dragon essaie de toucher la queue (dernier joueur) du dragon adverse. Les corps forment des barrières naturelles. La queue touchée = le dragon perd un anneau (le dernier joueur sort). Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
+        }
+      }
     }
   },
   "carrousels": {
