@@ -5410,6 +5410,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0078-la-toupie/La%20Toupie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0078-la-toupie.jpg\n3. **Titre** : `La Toupie : jeu de poursuite pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-toupie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Toupie, jeu de poursuite pour enfants, tous âges : la règle du jeu expliquée en vidéo. Les joueurs forment un cercle (la toupie) en se tenant par les épaules. Un foulard dépasse dans le dos du dernier joueur. Un chasseur extérieur tente d'attraper ce foulard. La toupie tourne et se déplace collectivement pour que le foulard reste inaccessible. Le chasseur a 2 minutes. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0079-planete-en-folie": {
+      "date": "2026-12-26",
+      "creneau": 12,
+      "titre": "Planète En Folie",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "jkRt4gec00c",
+          "lien": "https://youtu.be/jkRt4gec00c",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "u3igSSMK5_M",
+          "lien": "https://youtu.be/u3igSSMK5_M",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7723567515447805955",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« Planète En Folie » : jeu coopératif pour enfants, tous âges.\nTous les joueurs forment un cercle en se tenant les mains. Un cerceau est passé dans les bras de l'un d'eux. Il doit faire le tour complet du cercle sans que personne ne lâche les mains : les joueurs passent à travers…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18003668061021113",
+          "lien": "https://www.instagram.com/reel/DhaN13VSXK2/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2293490074544865",
+          "lien": "https://www.facebook.com/reel/2293490074544865",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0079-planete-en-folie/Plan%C3%A8te%20En%20Folie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0079-planete-en-folie.jpg\n3. **Titre** : `Planète En Folie : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/planete-en-folie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPlanète En Folie, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Tous les joueurs forment un cercle en se tenant les mains. Un cerceau est passé dans les bras de l'un d'eux. Il doit faire le tour complet du cercle sans que personne ne lâche les mains : les joueurs passent à travers le cerceau en ondulant du corps. Chronométré. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -5507,6 +5548,12 @@
       "date": "2026-12-20",
       "titre": "8 bricolages du tour du monde faciles 🌍",
       "id": "p_inbox_url~v2.7721341639700318230",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "artistes-1": {
+      "date": "2026-12-26",
+      "titre": "8 bricolages à la manière des artistes faciles 🎨",
+      "id": "p_inbox_url~v2.7723569150437836822",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
