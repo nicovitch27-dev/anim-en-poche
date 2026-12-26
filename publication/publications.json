@@ -5451,6 +5451,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0079-planete-en-folie/Plan%C3%A8te%20En%20Folie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0079-planete-en-folie.jpg\n3. **Titre** : `Planète En Folie : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/planete-en-folie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPlanète En Folie, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Tous les joueurs forment un cercle en se tenant les mains. Un cerceau est passé dans les bras de l'un d'eux. Il doit faire le tour complet du cercle sans que personne ne lâche les mains : les joueurs passent à travers le cerceau en ondulant du corps. Chronométré. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0080-la-course-au-lego": {
+      "date": "2026-12-26",
+      "creneau": 18,
+      "titre": "La course Au Lego",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "pNqFcpBuxzQ",
+          "lien": "https://youtu.be/pNqFcpBuxzQ",
+          "note": "(miniature ok) (playlist « Jeux de relais pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "VHlBw4T-QL0",
+          "lien": "https://youtu.be/VHlBw4T-QL0",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7723660839341230102",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« La course Au Lego » : jeu de relais pour enfants, tous âges.\nUne construction en briques est cachée au bout du terrain. Le messager de chaque équipe court l'observer, revient et explique à ses coéquipiers comment la reproduire, sans toucher aux briques. Allers-retours autorisés.…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18105440579545387",
+          "lien": "https://www.instagram.com/reel/Dha23b-ODA2/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "3667239140109459",
+          "lien": "https://www.facebook.com/reel/3667239140109459",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0080-la-course-au-lego/La%20course%20Au%20Lego%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0080-la-course-au-lego.jpg\n3. **Titre** : `La course Au Lego : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/la-course-au-lego`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa course Au Lego, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Une construction en briques est cachée au bout du terrain. Le messager de chaque équipe court l'observer, revient et explique à ses coéquipiers comment la reproduire, sans toucher aux briques. Allers-retours autorisés. L'équipe dont la copie est la plus fidèle gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
