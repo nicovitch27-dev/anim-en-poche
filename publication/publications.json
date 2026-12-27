@@ -5531,6 +5531,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0081-memory-coop/Memory%20Coop%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0081-memory-coop.jpg\n3. **Titre** : `Memory Coop : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/memory-coop`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nMemory Coop, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des paires de cartes (memory) sont retournées à 10 mètres. Par deux, les joueurs courent ensemble, retournent 2 cartes simultanément. Si c'est une paire, ils la ramènent dans leur camp. Sinon, ils la remettent face cachée et cèdent la place à une autre paire. L'équipe avec le plus de paires gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
         }
       }
+    },
+    "0082-tornado": {
+      "date": "2026-12-27",
+      "creneau": 18,
+      "titre": "Tornado",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "wdIzhrrID3U",
+          "lien": "https://youtu.be/wdIzhrrID3U",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "E1k0jP_78U0",
+          "lien": "https://youtu.be/E1k0jP_78U0",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7724031780139042838",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« Tornado » : jeu coopératif pour enfants, tous âges.\nDes cerceaux sont distribués, un par joueur. Chaque joueur le tient devant lui. Le premier passe son cerceau au suivant qui le fait remonter le long de son corps (de bas en haut) sans lâcher ses mains. Puis il le passe…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18159437791556329",
+          "lien": "https://www.instagram.com/reel/DhdbijzzqER/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1169028469235406",
+          "lien": "https://www.facebook.com/reel/1169028469235406",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0082-tornado/Tornado%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0082-tornado.jpg\n3. **Titre** : `Tornado : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/tornado`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nTornado, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des cerceaux sont distribués, un par joueur. Chaque joueur le tient devant lui. Le premier passe son cerceau au suivant qui le fait remonter le long de son corps (de bas en haut) sans lâcher ses mains. Puis il le passe au suivant. La vague de cerceaux doit parcourir tout le groupe. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
