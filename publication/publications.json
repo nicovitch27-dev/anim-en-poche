@@ -5492,6 +5492,45 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0080-la-course-au-lego/La%20course%20Au%20Lego%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0080-la-course-au-lego.jpg\n3. **Titre** : `La course Au Lego : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/la-course-au-lego`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa course Au Lego, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Une construction en briques est cachée au bout du terrain. Le messager de chaque équipe court l'observer, revient et explique à ses coéquipiers comment la reproduire, sans toucher aux briques. Allers-retours autorisés. L'équipe dont la copie est la plus fidèle gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0081-memory-coop": {
+      "date": "2026-12-27",
+      "creneau": 12,
+      "titre": "Memory Coop",
+      "resultats": {
+        "youtube": {
+          "ok": false,
+          "erreur": "409 Client Error: Conflict for url: https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "-v3Soh85N9Y",
+          "lien": "https://youtu.be/-v3Soh85N9Y",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7723939609121441814",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« Memory Coop » : jeu de relais pour enfants, tous âges.\nDes paires de cartes (memory) sont retournées à 10 mètres. Par deux, les joueurs courent ensemble, retournent 2 cartes simultanément. Si c'est une paire, ils la ramènent dans leur camp. Sinon, ils la remettent face…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18114939629624846",
+          "lien": "https://www.instagram.com/reel/DhcyooRswEE/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "4411935072451426",
+          "lien": "https://www.facebook.com/reel/4411935072451426",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0081-memory-coop/Memory%20Coop%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0081-memory-coop.jpg\n3. **Titre** : `Memory Coop : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/memory-coop`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nMemory Coop, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des paires de cartes (memory) sont retournées à 10 mètres. Par deux, les joueurs courent ensemble, retournent 2 cartes simultanément. Si c'est une paire, ils la ramènent dans leur camp. Sinon, ils la remettent face cachée et cèdent la place à une autre paire. L'équipe avec le plus de paires gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
+        }
+      }
     }
   },
   "carrousels": {
