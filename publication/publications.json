@@ -5613,6 +5613,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0083-pipeline/Pipeline%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0083-pipeline.jpg\n3. **Titre** : `Pipeline : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/pipeline`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPipeline, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des tubes de papier roulé forment un pipeline. Une balle de ping-pong est placée au début. Les joueurs s'enchaînent en tenant chacun un tube. La balle doit glisser de tube en tube sans jamais être touchée avec les mains. Quand la balle sort du tube tenu, ce joueur se place au bout de la chaîne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0084-zig-zag-challenge": {
+      "date": "2026-12-28",
+      "creneau": 18,
+      "titre": "ZIG ZAG Challenge",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "gga9bxsRf3g",
+          "lien": "https://youtu.be/gga9bxsRf3g",
+          "note": "(miniature ok) (playlist « Jeux de relais pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "tLYBfJsoX8E",
+          "lien": "https://youtu.be/tLYBfJsoX8E",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7724403107656108054",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« ZIG ZAG Challenge » : jeu de relais pour enfants, tous âges.\nLes joueurs sont alignés en file. Le premier slalome en zigzag entre ses coéquipiers assis ou debout, puis passe un objet vers l'arrière de main en main ou en zigzag. L'objet doit atteindre le dernier. Puis le dernier…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18063887996813236",
+          "lien": "https://www.instagram.com/reel/DhgAeH6h9bC/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1196532319572695",
+          "lien": "https://www.facebook.com/reel/1196532319572695",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0084-zig-zag-challenge/ZIG%20ZAG%20Challenge%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0084-zig-zag-challenge.jpg\n3. **Titre** : `ZIG ZAG Challenge : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/zig-zag-challenge`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nZIG ZAG Challenge, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Les joueurs sont alignés en file. Le premier slalome en zigzag entre ses coéquipiers assis ou debout, puis passe un objet vers l'arrière de main en main ou en zigzag. L'objet doit atteindre le dernier. Puis le dernier redevient premier. L'équipe qui a avancé le plus vite gagne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
