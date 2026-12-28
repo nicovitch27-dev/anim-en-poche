@@ -5572,6 +5572,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0082-tornado/Tornado%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0082-tornado.jpg\n3. **Titre** : `Tornado : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/tornado`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nTornado, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des cerceaux sont distribués, un par joueur. Chaque joueur le tient devant lui. Le premier passe son cerceau au suivant qui le fait remonter le long de son corps (de bas en haut) sans lâcher ses mains. Puis il le passe au suivant. La vague de cerceaux doit parcourir tout le groupe. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0083-pipeline": {
+      "date": "2026-12-28",
+      "creneau": 12,
+      "titre": "Pipeline",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "V4Trd-QxlQ8",
+          "lien": "https://youtu.be/V4Trd-QxlQ8",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "9dAcxHxAwAM",
+          "lien": "https://youtu.be/9dAcxHxAwAM",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7724310348936775702",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« Pipeline » : jeu coopératif pour enfants, tous âges.\nDes tubes de papier roulé forment un pipeline. Une balle de ping-pong est placée au début. Les joueurs s'enchaînent en tenant chacun un tube. La balle doit glisser de tube en tube sans jamais être touchée avec les…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18103778975400160",
+          "lien": "https://www.instagram.com/reel/DhfXRTpp_d9/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1546743870684655",
+          "lien": "https://www.facebook.com/reel/1546743870684655",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0083-pipeline/Pipeline%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0083-pipeline.jpg\n3. **Titre** : `Pipeline : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/pipeline`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPipeline, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des tubes de papier roulé forment un pipeline. Une balle de ping-pong est placée au début. Les joueurs s'enchaînent en tenant chacun un tube. La balle doit glisser de tube en tube sans jamais être touchée avec les mains. Quand la balle sort du tube tenu, ce joueur se place au bout de la chaîne. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
