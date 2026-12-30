@@ -5736,6 +5736,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0086-puissance-4/Puissance%204%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0086-puissance-4.jpg\n3. **Titre** : `Puissance 4 : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/puissance-4`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nPuissance 4, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Sur un terrain divisé en grille, des cerceaux jouent le rôle des cases. Deux équipes s'affrontent. A tour de rôle, un joueur de chaque équipe court occuper un cerceau libre. L'objectif : aligner 4 joueurs de la même équipe horizontalement, verticalement ou en diagonale. Stratégie et rapidité. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en…\n```"
         }
       }
+    },
+    "0087-le-snake-cerceaux": {
+      "date": "2026-12-30",
+      "creneau": 12,
+      "titre": "Le Snake (Cerceaux)",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "WH0yFJgVvfU",
+          "lien": "https://youtu.be/WH0yFJgVvfU",
+          "note": "(miniature ok) (playlist « Jeux coopératifs pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "n9MSRe_UYFA",
+          "lien": "https://youtu.be/n9MSRe_UYFA",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7725052485295114262",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu coopératif à tester avec ton groupe 👇\n« Le Snake (Cerceaux) » : jeu coopératif pour enfants, tous âges.\nDes cerceaux sont alignés en serpent (un serpent de cerceaux). Le joueur en queue du serpent saisit le cerceau arrière et le porte à l'avant de la file. Ainsi le serpent avance. L'objectif est de progresser jusqu'à une…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#jeu #animateur #bafa #animation #jeuxcooperatifs #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18046161368814632",
+          "lien": "https://www.instagram.com/reel/Dhkg3kAJ4c6/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1198847762604799",
+          "lien": "https://www.facebook.com/reel/1198847762604799",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0087-le-snake-cerceaux/Le%20Snake%20%28Cerceaux%29%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0087-le-snake-cerceaux.jpg\n3. **Titre** : `Le Snake (Cerceaux) : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/le-snake-cerceaux`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Snake (Cerceaux), jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des cerceaux sont alignés en serpent (un serpent de cerceaux). Le joueur en queue du serpent saisit le cerceau arrière et le porte à l'avant de la file. Ainsi le serpent avance. L'objectif est de progresser jusqu'à une zone cible en ramassant des objets au passage. Coordination collective. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim'…\n```"
+        }
+      }
     }
   },
   "carrousels": {
