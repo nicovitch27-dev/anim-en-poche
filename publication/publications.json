@@ -5777,6 +5777,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0087-le-snake-cerceaux/Le%20Snake%20%28Cerceaux%29%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0087-le-snake-cerceaux.jpg\n3. **Titre** : `Le Snake (Cerceaux) : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/le-snake-cerceaux`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLe Snake (Cerceaux), jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Des cerceaux sont alignés en serpent (un serpent de cerceaux). Le joueur en queue du serpent saisit le cerceau arrière et le porte à l'avant de la file. Ainsi le serpent avance. L'objectif est de progresser jusqu'à une zone cible en ramassant des objets au passage. Coordination collective. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim'…\n```"
         }
       }
+    },
+    "0088-relais-coop-variante": {
+      "date": "2026-12-30",
+      "creneau": 18,
+      "titre": "Relais Coop (Variante)",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "hMkeV1Sj-oE",
+          "lien": "https://youtu.be/hMkeV1Sj-oE",
+          "note": "(miniature ok) (playlist « Jeux de relais pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "83Mr5Fkqz-w",
+          "lien": "https://youtu.be/83Mr5Fkqz-w",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7725145302956738582",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« Relais Coop (Variante) » : jeu de relais pour enfants, tous âges.\nTrois joueurs courent ensemble en tenant un cerceau, font le tour d'un plot et posent le cerceau autour d'un piquet à l'arrivée. Ils reviennent chercher les 3 suivants. Une nouvelle équipe fait de même avec un nouveau…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18121758407188724",
+          "lien": "https://www.instagram.com/reel/DhlKE4-vfEH/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1742783537396400",
+          "lien": "https://www.facebook.com/reel/1742783537396400",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0088-relais-coop-variante/Relais%20Coop%20%28Variante%29%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0088-relais-coop-variante.jpg\n3. **Titre** : `Relais Coop (Variante) : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/relais-coop-variante`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nRelais Coop (Variante), jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Trois joueurs courent ensemble en tenant un cerceau, font le tour d'un plot et posent le cerceau autour d'un piquet à l'arrivée. Ils reviennent chercher les 3 suivants. Une nouvelle équipe fait de même avec un nouveau cerceau. Tous les cerceaux posés = fin de course. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
