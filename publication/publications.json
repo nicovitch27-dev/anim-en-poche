@@ -5818,6 +5818,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0088-relais-coop-variante/Relais%20Coop%20%28Variante%29%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0088-relais-coop-variante.jpg\n3. **Titre** : `Relais Coop (Variante) : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/relais-coop-variante`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nRelais Coop (Variante), jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Trois joueurs courent ensemble en tenant un cerceau, font le tour d'un plot et posent le cerceau autour d'un piquet à l'arrivée. Ils reviennent chercher les 3 suivants. Une nouvelle équipe fait de même avec un nouveau cerceau. Tous les cerceaux posés = fin de course. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0089-les-athletes": {
+      "date": "2026-12-31",
+      "creneau": 12,
+      "titre": "Les Athlètes",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "7sXjZHfdVNg",
+          "lien": "https://youtu.be/7sXjZHfdVNg",
+          "note": "(miniature ok) (playlist « Jeux de relais pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "fbJ3VANwkfo",
+          "lien": "https://youtu.be/fbJ3VANwkfo",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7725423580934555670",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de relais à tester avec ton groupe 👇\n« Les Athlètes » : jeu de relais pour enfants, tous âges.\nDeux joueurs (un duo) transportent ensemble des cerceaux d'une zone A à une zone B. Ils passent les cerceaux à un nouveau duo qui les transporte à une zone C, etc. La chaîne humaine de duos fait progresser les cerceaux…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxderelais #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18083770421427372",
+          "lien": "https://www.instagram.com/reel/DhnFqmpPAUv/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "4721925521417741",
+          "lien": "https://www.facebook.com/reel/4721925521417741",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0089-les-athletes/Les%20Athl%C3%A8tes%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0089-les-athletes.jpg\n3. **Titre** : `Les Athlètes : jeu de relais pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-relais/les-athletes`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes Athlètes, jeu de relais pour enfants, tous âges : la règle du jeu expliquée en vidéo. Deux joueurs (un duo) transportent ensemble des cerceaux d'une zone A à une zone B. Ils passent les cerceaux à un nouveau duo qui les transporte à une zone C, etc. La chaîne humaine de duos fait progresser les cerceaux jusqu'à la destination finale. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
