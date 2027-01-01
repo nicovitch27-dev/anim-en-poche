@@ -53,7 +53,10 @@ GROUPES = {
     "emotions": ("VIVRE ENSEMBLE", "sur les émotions et l'amitié", "💛", ["emotions", "amitie", "differences", "cinq-sens", "droits-de-l-enfant"], None, "happy", "#emotions #amitie"),
     "jeux-maison": ("JEUX MAISON", "de jeux à fabriquer", "🎯", ["fete-foraine", "jeux-olympiques"], None, "game", "#jeux #faitmaison"),
     "peinture": ("ARTS", "de peinture et d'arts plastiques", "🎨", ["artistes", "couleurs", "ecologie-et-recyclage"], None, "art", "#art #peinture"),
+    "mercredi": ("MERCREDI", "pour le mercredi", "✂️", [], None, "happy", "#mercredi #ideeactivite"),
 }
+# Bricolages mal placés par leur thème
+DEPLACES = {"horloge-assiette": "mercredi"}
 FETES = list(GROUPES)[:5]
 TITRES = ["{n} nouveaux bricolages {t}", "{n} autres nouveaux bricolages {t}", "Encore {n} idées de bricolages {t}", "{n} bricolages {t} à tester", "{n} bricolages {t} pour ton groupe"]
 
@@ -212,7 +215,7 @@ def main():
         gs = [groupe_de[t] for t in b["th"] if t in groupe_de]
         if not gs:
             sys.exit(f"{b['s']} : aucun groupe pour {b['th']}")
-        par[next((g for g in gs if g in FETES), gs[0])].append(b)
+        par[DEPLACES.get(b["s"]) or next((g for g in gs if g in FETES), gs[0])].append(b)
     # Un reste trop petit pour faire un carrousel va compléter un autre thème de la fiche, s'il en manque là-bas
     for g in list(GROUPES):
         r = len(par[g]) % 8
@@ -231,7 +234,11 @@ def main():
             k += 1
         # paquets de 8 au plus ; le reste trop petit attend le prochain lot de fiches
         paquets = [b[i * 8:(i + 1) * 8] for i in range(k)]
-        restes += b[k * 8:]
+        # Les restes sans saison forment la série « pour le mercredi » (dernier groupe, traité en fin de boucle)
+        if g != "mercredi" and not GROUPES[g][4]:
+            par["mercredi"] += b[k * 8:]
+        else:
+            restes += b[k * 8:]
         faits = [json.loads((d / "infos.json").read_text())["numero"] for d in CARROUSELS.glob(f"{g}-[0-9]*")]
         base = max(faits, default=0)
         jobs += [(f"{g}-{base + i}", g, base + i, base + k, ordre, p) for i, p in enumerate(paquets, 1)]
