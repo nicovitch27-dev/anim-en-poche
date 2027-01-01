@@ -5900,6 +5900,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0090-oh-hisse/Oh%21%20Hisse%20%21%21%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0090-oh-hisse.jpg\n3. **Titre** : `Oh! Hisse !! : jeu coopératif pour enfants (tous âges), règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-cooperatifs/oh-hisse`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nOh! Hisse !!, jeu coopératif pour enfants, tous âges : la règle du jeu expliquée en vidéo. Assis sur les fesses en file serrée. Des cerceaux sont à l'avant. Les joueurs doivent faire passer le cerceau par-dessus leur tête vers l'arrière en basculant en arrière (sur le dos) pour le faire glisser. Sans les mains. Le cerceau doit parcourir tout le groupe d'avant en arrière. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0093-les-sorciers": {
+      "date": "2027-01-01",
+      "creneau": 12,
+      "titre": "Les Sorciers",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "wJlXIzRLO4c",
+          "lien": "https://youtu.be/wJlXIzRLO4c",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "8yaAO8qNonE",
+          "lien": "https://youtu.be/8yaAO8qNonE",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7725794452693960726",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« Les Sorciers » : jeu de poursuite pour enfants.\nUn ou deux sorciers poursuivent les joueurs. Quand un joueur est touché, il est transformé en statue (immobile). Une statue peut être délivrée si un joueur libre lui touche la main. Le sorcier gagne quand toutes les…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18025675940975184",
+          "lien": "https://www.instagram.com/reel/DhpqbQmOv_D/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "2122684709101279",
+          "lien": "https://www.facebook.com/reel/2122684709101279",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0093-les-sorciers/Les%20Sorciers%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0093-les-sorciers.jpg\n3. **Titre** : `Les Sorciers : jeu de poursuite pour enfants, règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/les-sorciers`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes Sorciers, jeu de poursuite pour enfants : la règle du jeu expliquée en vidéo. Un ou deux sorciers poursuivent les joueurs. Quand un joueur est touché, il est transformé en statue (immobile). Une statue peut être délivrée si un joueur libre lui touche la main. Le sorcier gagne quand toutes les statues sont figées en même temps. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -6003,6 +6044,12 @@
       "date": "2026-12-26",
       "titre": "8 bricolages à la manière des artistes faciles 🎨",
       "id": "p_inbox_url~v2.7723569150437836822",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "grand-froid-1": {
+      "date": "2027-01-01",
+      "titre": "8 nouveaux bricolages d'hiver et du Grand Nord ❄️",
+      "id": "p_inbox_url~v2.7725795205009541142",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
