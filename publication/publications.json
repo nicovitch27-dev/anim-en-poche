@@ -5982,6 +5982,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0094-les-herissons/Les%20H%C3%A9rissons%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0094-les-herissons.jpg\n3. **Titre** : `Les Hérissons : jeu de poursuite pour enfants, règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/les-herissons`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLes Hérissons, jeu de poursuite pour enfants : la règle du jeu expliquée en vidéo. Des hérissons (joueurs) sont poursuivis par un chien (chat). Un hérisson peut se mettre en boule (s'accroupir, bras croisés) : le chien ne peut alors pas le toucher. Mais un hérisson en boule ne peut y rester que 5 secondes. Le chien gagne quand tous sont touchés. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0095-la-queue-du-diable": {
+      "date": "2027-01-02",
+      "creneau": 12,
+      "titre": "La Queue du Diable",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "GDn3mXrg14o",
+          "lien": "https://youtu.be/GDn3mXrg14o",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "TwRlGBNU26M",
+          "lien": "https://youtu.be/TwRlGBNU26M",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7726165546013657110",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« La Queue du Diable » : jeu de poursuite pour enfants.\nUn diable porte un foulard à sa ceinture (sa queue). Les autres joueurs tentent d'attraper sa queue sans se faire toucher par lui. S'ils y parviennent, ils deviennent le diable. Si le diable touche un joueur avant…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "17936673183182916",
+          "lien": "https://www.instagram.com/reel/DhsPK7BBDtU/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "1070405779450457",
+          "lien": "https://www.facebook.com/reel/1070405779450457",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0095-la-queue-du-diable/La%20Queue%20du%20Diable%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0095-la-queue-du-diable.jpg\n3. **Titre** : `La Queue du Diable : jeu de poursuite pour enfants, règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-diable`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Queue du Diable, jeu de poursuite pour enfants : la règle du jeu expliquée en vidéo. Un diable porte un foulard à sa ceinture (sa queue). Les autres joueurs tentent d'attraper sa queue sans se faire toucher par lui. S'ils y parviennent, ils deviennent le diable. Si le diable touche un joueur avant qu'il attrape la queue, ce joueur est éliminé 30 secondes. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
+        }
+      }
     }
   },
   "carrousels": {
@@ -6091,6 +6132,12 @@
       "date": "2027-01-01",
       "titre": "8 nouveaux bricolages d'hiver et du Grand Nord ❄️",
       "id": "p_inbox_url~v2.7725795205009541142",
+      "statut": "SEND_TO_USER_INBOX"
+    },
+    "ferme-1": {
+      "date": "2027-01-02",
+      "titre": "8 nouveaux bricolages sur les animaux de la ferme 🐮",
+      "id": "p_inbox_url~v2.7726166258592401430",
       "statut": "SEND_TO_USER_INBOX"
     }
   }
