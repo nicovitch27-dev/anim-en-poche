@@ -6023,6 +6023,47 @@
           "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0095-la-queue-du-diable/La%20Queue%20du%20Diable%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0095-la-queue-du-diable.jpg\n3. **Titre** : `La Queue du Diable : jeu de poursuite pour enfants, règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/la-queue-du-diable`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nLa Queue du Diable, jeu de poursuite pour enfants : la règle du jeu expliquée en vidéo. Un diable porte un foulard à sa ceinture (sa queue). Les autres joueurs tentent d'attraper sa queue sans se faire toucher par lui. S'ils y parviennent, ils deviennent le diable. Si le diable touche un joueur avant qu'il attrape la queue, ce joueur est éliminé 30 secondes. Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur Anim' en poche.\n```"
         }
       }
+    },
+    "0096-minuit-dans-la-bergerie": {
+      "date": "2027-01-02",
+      "creneau": 18,
+      "titre": "Minuit dans la bergerie",
+      "resultats": {
+        "youtube": {
+          "ok": true,
+          "id": "_8UGlohXSvM",
+          "lien": "https://youtu.be/_8UGlohXSvM",
+          "note": "(miniature ok) (playlist « Jeux de poursuite pour enfants : les règles en vidéo »)"
+        },
+        "youtube_short": {
+          "ok": true,
+          "id": "3UBiW8WBoYs",
+          "lien": "https://youtu.be/3UBiW8WBoYs",
+          "note": "(miniature ok)"
+        },
+        "tiktok": {
+          "ok": true,
+          "id": "v_inbox_url~v2.7726257518468466710",
+          "note": "(brouillon envoyé dans l'appli)",
+          "a_faire": "📱 **TikTok** : ouvre l'appli → boîte de réception → notification « brouillon » (elle peut arriver plus tard) → colle la légende puis Publier :\n```\nUn jeu de poursuite à tester avec ton groupe 👇\n« Minuit dans la bergerie » : jeu de poursuite pour enfants.\nLes moutons se promènent dans le pré pendant que le loup prépare ses habits. Le groupe demande Quelle heure est-il, Monsieur le loup ? Le loup répond une heure (3 heures, 7 heures...). Quand il répond MIDI, il se…\n📌 Enregistre-la pour ta prochaine animation !\nFiche complète gratuite sur animenpoche.fr (lien en bio)\n#challenge #animateur #bafa #animation #jeuxdecour #centredeloisirs\n```"
+        },
+        "instagram": {
+          "ok": true,
+          "id": "18490917826115501",
+          "lien": "https://www.instagram.com/reel/Dhs4AAGJjd7/"
+        },
+        "facebook": {
+          "ok": true,
+          "id": "29213908824976521",
+          "lien": "https://www.facebook.com/reel/29213908824976521",
+          "note": "(couverture ok)"
+        },
+        "pinterest": {
+          "ok": true,
+          "note": "(manuel : kit envoyé sur Discord)",
+          "a_faire": "📌 **Pinterest** (à poster à la main, 2 min) :\n1. Télécharge la vidéo : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/claude/confident-archimedes-d6w5qr/motion/videos-realisees/0096-minuit-dans-la-bergerie/Minuit%20dans%20la%20bergerie%20-%20TIKTOK.mp4\n2. Appli Pinterest → **+** → **Épingle** → choisis la vidéo\n   Couverture à choisir : https://raw.githubusercontent.com/nicovitch27-dev/anim-en-poche/main/publication/miniatures/0096-minuit-dans-la-bergerie.jpg\n3. **Titre** : `Minuit dans la bergerie : jeu de poursuite pour enfants, règle du jeu`\n4. **Lien** : `https://animenpoche.fr/jeux/jeux-de-poursuite/minuit-dans-la-bergerie`\n5. **Description** : colle le bloc ci-dessous, choisis le tableau, puis **Publier**\n```\nMinuit dans la bergerie, jeu de poursuite pour enfants : la règle du jeu expliquée en vidéo. Les moutons se promènent dans le pré pendant que le loup prépare ses habits. Le groupe demande Quelle heure est-il, Monsieur le loup ? Le loup répond une heure (3 heures, 7 heures...). Quand il répond MIDI, il se retourne et court après les moutons. Ceux touchés avant d'atteindre la bergerie sont… Idéal en accueil de loisirs, en périscolaire, à l'école ou en colo. Fiche gratuite avec variantes sur…\n```"
+        }
+      }
     }
   },
   "carrousels": {
